@@ -54,18 +54,18 @@ Vendor-backed and high-signal MCP servers. Full list index: [README](../README.m
   `remote https://xquik.com/mcp`
 - [Ekwo OS — Open Source Accounting: Ledger, Invoices And VAT On Your Own Supabase Or Postgres](https://plugmcp.ai/mcp/ai.ekwo-mcp) · [repo](https://github.com/Ekwo-ai/ekwo-os) — The core — schema, posting rules, taxes, reports, financial statements,. A country pack for every country listed below, each a versioned. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.ekwo.ai/mcp`
-- [PlaywrightGen](https://plugmcp.ai/mcp/com.playwrightgen-playwrightgen) · [repo](https://github.com/hmamut39/playwrightgen) — Prompt → Playwright test generation. Component → Playwright test generation. Component → unit test generation · official, remote, Cursor, Claude, VS Code
-  `remote https://playwrightgen.com/api/mcp`
 - [ElevenLabs](https://plugmcp.ai/mcp/io.elevenlabs-mcp) · [repo](https://github.com/elevenlabs/plugin) — Manage ElevenLabs voice agents and generate speech, music, sound effects, images, and video. · official, remote, Cursor, Claude, VS Code
   `remote https://api.us.elevenlabs.io/v1/mcp`
+- [PlaywrightGen](https://plugmcp.ai/mcp/com.playwrightgen-playwrightgen) · [repo](https://github.com/hmamut39/playwrightgen) — Prompt → Playwright test generation. Component → Playwright test generation. Component → unit test generation · official, remote, Cursor, Claude, VS Code
+  `remote https://playwrightgen.com/api/mcp`
 - [MCP Server For OSCAL](https://plugmcp.ai/mcp/io.github.awslabs-mcp-server-for-oscal) · [repo](https://github.com/awslabs/mcp-server-for-oscal) — [pypi-badge]: https://img.shields.io/pypi/v/mcp-server-for-oscal.svg [pypi-url]: https://pypi.org/project/mcp-server-for-oscal/. · official, local, Cursor, Claude, VS Code
   `uvx mcp-server-for-oscal==0.4.0`
 - [Openstatus](https://plugmcp.ai/mcp/dev.openstatus-mcp) · [repo](https://github.com/openstatusHQ/openstatus) — openstatus The open-source status page, incident response and uptime monitoring platform. Learn more » Documentation · Website · Discord · official, remote, Cursor, Claude, VS Code
   `remote https://api.openstatus.dev/mcp`
+- [WHOIS](https://plugmcp.ai/mcp/io.github.kincaidyang-whois) · [repo](https://github.com/KincaidYang/whois) — Query WHOIS/RDAP information for domains, IP addresses, CIDR prefixes and ASNs. Self-hostable. [![Go. · official, remote, Cursor, Claude, VS Code
+  `remote https://whois.ddnsip.cn/mcp`
 - [Korean Law MCP](https://plugmcp.ai/mcp/io.github.chrisryugj-korean-law-mcp) · [repo](https://github.com/chrisryugj/korean-law-mcp) — Korean law: statutes, precedents, ordinances, treaties and citation verification (법제처 API). # Korean Law MCP **법제처 42개 API를 10개 도구로.**. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.gomdori.app/law`
-- [Chrome Devtools](https://plugmcp.ai/mcp/chromedevtools-chrome-devtools-mcp-mcpso) · [repo](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Get performance insights: Uses [Chrome. Advanced browser debugging: Analyze network requests, take screenshots and. Reliable automation.. · official, local, Cursor, Claude
-  `npx -y chrome-devtools-mcp@1.12.0`
 - [Serena MCP: The IDE For Your Agent](https://plugmcp.ai/mcp/io.github.oraios-serena) · [repo](https://github.com/oraios/serena) — The IDE for Your Coding Agent Serena provides essential semantic code retrieval, editing, refactoring and debugging tools that are akin to. · official, local, Cursor, Claude
   `uvx serena-agent==1.5.3`
 - [AgentRQ](https://plugmcp.ai/mcp/io.github.agentrq-agentrq) · [repo](https://github.com/agentrq/agentrq) — Multi-Workspace Management: List, create, and update workspaces.. Global Task View: Fetch tasks from all workspaces in a single call. · official, remote, Cursor, Claude, VS Code

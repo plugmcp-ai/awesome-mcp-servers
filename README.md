@@ -13,7 +13,7 @@
   <a href="https://github.com/plugmcp-ai/awesome-mcp-servers/stargazers"><img src="https://img.shields.io/github/stars/plugmcp-ai/awesome-mcp-servers?style=flat" alt="GitHub stars" /></a>
   <a href="https://plugmcp.ai/mcp"><img src="https://img.shields.io/badge/directory-plugmcp.ai-111111" alt="PlugMCP directory" /></a>
   <a href="https://plugmcp.ai/mcp/submit"><img src="https://img.shields.io/badge/submit-server-0a7" alt="Submit a server" /></a>
-  <img src="https://img.shields.io/badge/updated-2026-11-29-informational" alt="Updated 2026-11-29" />
+  <img src="https://img.shields.io/badge/updated-2026-11-30-informational" alt="Updated 2026-11-30" />
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 Ranked MCP servers you can install in Cursor, Claude, and VS Code, checked against the PlugMCP directory. This repo keeps the usable shelf (~280 servers in markdown, 900 in the machine catalog, 400 skills). Search the full index at [plugmcp.ai/mcp](https://plugmcp.ai/mcp).
 
-Updated 2026-11-29. Submit on PlugMCP first, then open a catalog PR — see [CONTRIBUTING.md](CONTRIBUTING.md).
+Updated 2026-11-30. Submit on PlugMCP first, then open a catalog PR — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Start here
 
@@ -48,10 +48,10 @@ Servers people actually search for. Each row links to its PlugMCP page (install,
   `remote https://api.githubcopilot.com/mcp/`
 - [Mind Map MCP](https://plugmcp.ai/mcp/mindmap-mcp) · [repo](https://github.com/plugmcp-ai/mindmap-mcp) — Turn long answers into mind maps and flowcharts inside the chat. Edit, restyle and comment; the AI updates the same diagram. · local, Cursor, Claude, VS Code
   `npx -y mindmap-mcp`
-- [Filesystem](https://plugmcp.ai/mcp/modelcontextprotocol-server-filesystem) · [repo](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) — The reference filesystem server from the Model Context Protocol project. It reads and writes text and media files, edits files with diffs,. · local, Cursor, Claude
-  `npx -y @modelcontextprotocol/server-filesystem`
 - [Git](https://plugmcp.ai/mcp/modelcontextprotocol-server-git) · [repo](https://github.com/modelcontextprotocol/servers/tree/main/src/git) — The reference Git server from the Model Context Protocol project. It works on local repositories: it shows status, staged and unstaged. · local, Cursor, Claude
   `uvx mcp-server-git`
+- [Filesystem](https://plugmcp.ai/mcp/modelcontextprotocol-server-filesystem) · [repo](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) — The reference filesystem server from the Model Context Protocol project. It reads and writes text and media files, edits files with diffs,. · local, Cursor, Claude
+  `npx -y @modelcontextprotocol/server-filesystem`
 - [Memory](https://plugmcp.ai/mcp/modelcontextprotocol-server-memory) · [repo](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) — The reference memory server from the Model Context Protocol project. It keeps a knowledge graph in a local file: entities with. · local, Cursor, Claude
   `npx -y @modelcontextprotocol/server-memory`
 - [Firecrawl](https://plugmcp.ai/mcp/firecrawl-firecrawl-mcp-server) · [repo](https://github.com/firecrawl/firecrawl-mcp-server) — Search the web and get full page content. Search an index built for coding agents: GitHub issues, merged pull requests, READMEs, and docs.. · Cursor, Claude, VS Code
@@ -61,10 +61,10 @@ Servers people actually search for. Each row links to its PlugMCP page (install,
   `remote https://mcp.exa.ai/mcp`
 - [Time](https://plugmcp.ai/mcp/modelcontextprotocol-server-time) · [repo](https://github.com/modelcontextprotocol/servers/tree/main/src/time) — The reference time server from the Model Context Protocol project. It tells the agent the current time in any IANA timezone and converts a. · local, Cursor, Claude
   `uvx mcp-server-time`
-- [Fetch](https://plugmcp.ai/mcp/modelcontextprotocol-server-fetch) · [repo](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) — The reference fetch server from the Model Context Protocol project. Give it a URL and it fetches the page and converts the HTML to. · local, Cursor, Claude
-  `uvx mcp-server-fetch`
 - [Sequential Thinking](https://plugmcp.ai/mcp/modelcontextprotocol-server-sequential-thinking) · [repo](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) — The reference sequential thinking server from the Model Context Protocol project. It gives the agent one tool for working through a. · local, Cursor, Claude
   `npx -y @modelcontextprotocol/server-sequential-thinking`
+- [Fetch](https://plugmcp.ai/mcp/modelcontextprotocol-server-fetch) · [repo](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) — The reference fetch server from the Model Context Protocol project. Give it a URL and it fetches the page and converts the HTML to. · local, Cursor, Claude
+  `uvx mcp-server-fetch`
 - [Chrome DevTools MCP](https://plugmcp.ai/mcp/io.github.secforge-chrome-devtools-mcp) · [repo](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Get performance insights: Uses [Chrome. Advanced browser debugging: Analyze network requests, take screenshots and. Reliable automation.. · official, local, Cursor, Claude
   `npx -y @secforge/chrome-devtools-mcp@1.10.1004`
 - [Github](https://plugmcp.ai/mcp/github-github-mcp-server) · [repo](https://github.com/github/github-mcp-server) — GitHub's official MCP Server [![Go Report Card](https://goreportcard.com/badge/github.com/github/github-mcp-server/v2)](https://goreportcar. · Cursor, Claude, VS Code
@@ -118,21 +118,22 @@ Machine catalog: [catalog/servers.json](catalog/servers.json) · [catalog/skills
 ## New this week
 
 - [Theia](https://plugmcp.ai/mcp/eclipse-theia-theia) · [repo](https://github.com/eclipse-theia/theia) — Cloud & Desktop IDE Framework Eclipse Theia is an extensible framework to develop full-fledged multi-language Cloud & Desktop IDEs and. · Cursor, Claude
+- [AlphaSift](https://plugmcp.ai/mcp/io.github.zhulinsen-alphasift) · [repo](https://github.com/ZhuLinsen/alphasift) — 7-market quantitative stock screener & T+N ledger with 14 read-only STDIO MCP tools. <div align="center"> <a. · official, local, Cursor, Claude
+  `uvx alphasift==0.3.2`
 - [SurfSense](https://plugmcp.ai/mcp/modsetter-surfsense) · [repo](https://github.com/MODSetter/SurfSense) — Rationale and how to change it: plans/community-local/seo/06-repo-readme.md. Anything added replaces something (AGENTS.md). The agent copy. · Cursor, Claude
+- [OpenECraft](https://plugmcp.ai/mcp/io.github.nilres-openecraft) · [repo](https://github.com/nilres/OpenECraft) — Electrical CAE editor: draw, check and export schematics, panel layouts and reports # OpenECraft An open source electrical CAE editor. · official, local, Cursor, Claude
+  `mcpb https://github.com/nilres/OpenECraft/releases/download/v0.1.3/OpenECraft-MCP-0.1.3-linux-x86_64.mcpb`
 - [Jantt](https://plugmcp.ai/mcp/ahmadhassan-bted-jantt) · [repo](https://github.com/AhmadHassan-BTed/Jantt) — Create interactive Gantt charts with AI — no code required, free forever. Built-in BYOK AI Copilot (10 providers + Ollama), free cloud. · Cursor, Claude
 - [Poki](https://plugmcp.ai/mcp/josssphzhou-poki) · [repo](https://github.com/JosssphZhou/poki) — Copy this prompt and send it to your coding agent text Install Poki on my iPhone from https://github.com/JosssphZhou/poki Connect your. · Cursor, Claude
 - [Coral](https://plugmcp.ai/mcp/withcoral-coral) · [repo](https://github.com/withcoral/coral) — SRE. The agent investigates alerts. Custom tools let it roll back only. Customer support. The agent issues refunds, and escalates to a. · Cursor, Claude
+- [Aliens Eye](https://plugmcp.ai/mcp/arxhr007-aliens_eye) · [repo](https://github.com/arxhr007/Aliens_eye) — ALIENS EYE AI-OSINT Username Scanner Advanced AI-Powered Social Media Username Finder Scan 7,700+ platforms with ML-blended detection -->. · Cursor, Claude
 - [EnergyPlus](https://plugmcp.ai/mcp/lbnl-eta-energyplus-mcp) · [repo](https://github.com/LBNL-ETA/EnergyPlus-MCP) — The first open-source Model Context Protocol server enabling AI assistants and applications to interact programmatically with EnergyPlus. · Cursor, Claude
+- [F Ck Data Brokers](https://plugmcp.ai/mcp/gary23w-f-ck_data_brokers) · [repo](https://github.com/gary23w/f-ck_data_brokers) — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. <a. · Cursor, Claude
 - [Zigzag](https://plugmcp.ai/mcp/simpsoka-zigzag) · [repo](https://github.com/simpsoka/zigzag) — Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into machine embroidery, edit stitches visually, and create. · Cursor, Claude
+- [Dulus](https://plugmcp.ai/mcp/kevrojo-dulus) · [repo](https://github.com/KevRojo/Dulus) — Dulus Your AI teammate for the desktop and terminal. The part of Dulus you can't pip install . Download the app · Plans · Español Download. · Cursor, Claude
+- [Huatuo](https://plugmcp.ai/mcp/ccfos-huatuo) · [repo](https://github.com/ccfos/huatuo) — HUATUO 华佗 Kernel-wide Insight, Instant Observability, AutoTracing, Continuous Profiling 中文文档 · Quick Start · Documentation · --- · Cursor, Claude
+- [Captae](https://plugmcp.ai/mcp/sol1560-captae) · [repo](https://github.com/sol1560/Captae) — Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants # Captae. · Cursor, Claude
 - [Rowel](https://plugmcp.ai/mcp/fwdai-rowel) · [repo](https://github.com/fwdai/rowel) — Keep every password, passkey, card, ID, SSH key, .env file and more in one encrypted vault on your own devices. No account, no server, no. · Cursor, Claude
-- [Logchef](https://plugmcp.ai/mcp/mr-karan-logchef) · [repo](https://github.com/mr-karan/logchef) — The open-source log workspace for ClickHouse and VictoriaLogs. Search, live tail, dashboards, alerts, and access control in one. · Cursor, Claude
-- [KuroCat](https://plugmcp.ai/mcp/chanke17-kurocat) · [repo](https://github.com/chanke17/KuroCat) — KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台. · Cursor, Claude
-- [Hatamoto](https://plugmcp.ai/mcp/zen-labs-corp-hatamoto) · [repo](https://github.com/Zen-Labs-Corp/hatamoto) — Hatamoto Stand close. Serve well. The batteries-included CMS for the agentic era: builder, SEO, caching, forms, redirects, AI analytics,. · Cursor, Claude
-- [Opengeniemaster](https://plugmcp.ai/mcp/eust-w-opengeniemaster) · [repo](https://github.com/eust-w/opengeniemaster) — 中文 | OpenGenieMaster 是面向持续多机器人作业的开源具身持续 Harness，是对智元 AGIBOT 于 2026-10-27 发布的具身 Agent 框架 的独立开源复刻。 编码 Agent（Claude Code、Codex 或内置的 Claude. · Cursor, Claude
-- [Crab](https://plugmcp.ai/mcp/lemonadesaltbagel-crab) · [repo](https://github.com/lemonadesaltbagel/crab) — CRAB (Clean Rebuild of Anything's Behavior): rebuild software from behavior, not source code. An MCP-powered toolkit for black-box. · Cursor, Claude
-- [Openchatx](https://plugmcp.ai/mcp/wealthyv-openchatx-mcp) · [repo](https://github.com/WealthyV/openchatx-mcp) — OpenChatX English · 繁體中文 Build your own ChatGPT agent workflow — without building the agent runtime from scratch. OpenChatX is a. · local, Cursor, Claude
-  `npx -y openchatx-mcp@1.4.3`
-- [Auryn](https://plugmcp.ai/mcp/falkordb-auryn) · [repo](https://github.com/FalkorDB/Auryn) — Auryn turns your codebases into one codegraph in FalkorDB. Your coding agent queries it over MCP and traces calls across repos and. · Cursor, Claude
 
 ## Browse on PlugMCP
 

@@ -40,12 +40,14 @@ Hosted endpoints you can connect without a local install. Full list index: [READ
   `remote https://xquik.com/mcp`
 - [Ekwo OS — Open Source Accounting: Ledger, Invoices And VAT On Your Own Supabase Or Postgres](https://plugmcp.ai/mcp/ai.ekwo-mcp) · [repo](https://github.com/Ekwo-ai/ekwo-os) — The core — schema, posting rules, taxes, reports, financial statements,. A country pack for every country listed below, each a versioned. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.ekwo.ai/mcp`
-- [PlaywrightGen](https://plugmcp.ai/mcp/com.playwrightgen-playwrightgen) · [repo](https://github.com/hmamut39/playwrightgen) — Prompt → Playwright test generation. Component → Playwright test generation. Component → unit test generation · official, remote, Cursor, Claude, VS Code
-  `remote https://playwrightgen.com/api/mcp`
 - [ElevenLabs](https://plugmcp.ai/mcp/io.elevenlabs-mcp) · [repo](https://github.com/elevenlabs/plugin) — Manage ElevenLabs voice agents and generate speech, music, sound effects, images, and video. · official, remote, Cursor, Claude, VS Code
   `remote https://api.us.elevenlabs.io/v1/mcp`
+- [PlaywrightGen](https://plugmcp.ai/mcp/com.playwrightgen-playwrightgen) · [repo](https://github.com/hmamut39/playwrightgen) — Prompt → Playwright test generation. Component → Playwright test generation. Component → unit test generation · official, remote, Cursor, Claude, VS Code
+  `remote https://playwrightgen.com/api/mcp`
 - [Openstatus](https://plugmcp.ai/mcp/dev.openstatus-mcp) · [repo](https://github.com/openstatusHQ/openstatus) — openstatus The open-source status page, incident response and uptime monitoring platform. Learn more » Documentation · Website · Discord · official, remote, Cursor, Claude, VS Code
   `remote https://api.openstatus.dev/mcp`
+- [WHOIS](https://plugmcp.ai/mcp/io.github.kincaidyang-whois) · [repo](https://github.com/KincaidYang/whois) — Query WHOIS/RDAP information for domains, IP addresses, CIDR prefixes and ASNs. Self-hostable. [![Go. · official, remote, Cursor, Claude, VS Code
+  `remote https://whois.ddnsip.cn/mcp`
 - [Korean Law MCP](https://plugmcp.ai/mcp/io.github.chrisryugj-korean-law-mcp) · [repo](https://github.com/chrisryugj/korean-law-mcp) — Korean law: statutes, precedents, ordinances, treaties and citation verification (법제처 API). # Korean Law MCP **법제처 42개 API를 10개 도구로.**. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.gomdori.app/law`
 - [AgentRQ](https://plugmcp.ai/mcp/io.github.agentrq-agentrq) · [repo](https://github.com/agentrq/agentrq) — Multi-Workspace Management: List, create, and update workspaces.. Global Task View: Fetch tasks from all workspaces in a single call. · official, remote, Cursor, Claude, VS Code
@@ -60,12 +62,12 @@ Hosted endpoints you can connect without a local install. Full list index: [READ
   `remote https://financetoolkit.jeroenbouma.com/mcp`
 - [TradingMCP](https://plugmcp.ai/mcp/io.github.atilaahmettaner-tradingview-mcp) · [repo](https://github.com/atilaahmettaner/tradingview-mcp) — Real-time market data, screeners, technical analysis & backtesting for stocks, crypto and forex. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.tradingmcp.ai/mcp`
-- [Three.ws For Grok](https://plugmcp.ai/mcp/io.github.nirholas-threews-grok) · [repo](https://github.com/nirholas/three.ws) — Free text/image to 3D for Grok Bot, plus your three.ws agents once signed in. Never spends. # three.ws <!-- mcp-name:. · official, remote, Cursor, Claude, VS Code
-  `remote https://three.ws/api/mcp-grok`
 - [Three.ws Pump.fun MCP](https://plugmcp.ai/mcp/io.github.nirholas-threews-pumpfun) · [repo](https://github.com/nirholas/three.ws) — Free pump.fun and Solana token discovery and on-chain analysis tools, by three.ws. # three.ws <!-- mcp-name: io.github.nirholas/three.ws. · official, remote, Cursor, Claude, VS Code
   `remote https://three.ws/api/pump-fun-mcp`
 - [Three.ws 3D Studio (free)](https://plugmcp.ai/mcp/io.github.nirholas-threews-3d-studio-free) · [repo](https://github.com/nirholas/three.ws) — Free text/image → 3D: generate, rig, avatar-ify, and refine GLB models. No auth, no payment. # three.ws [**Website**](https://three.ws) ·. · official, remote, Cursor, Claude, VS Code
   `remote https://three.ws/api/mcp-studio`
+- [Three.ws For Grok](https://plugmcp.ai/mcp/io.github.nirholas-threews-grok) · [repo](https://github.com/nirholas/three.ws) — Free text/image to 3D for Grok Bot, plus your three.ws agents once signed in. Never spends. # three.ws <!-- mcp-name:. · official, remote, Cursor, Claude, VS Code
+  `remote https://three.ws/api/mcp-grok`
 - [Neon](https://plugmcp.ai/mcp/com.neon-mcp) · [repo](https://github.com/neondatabase/mcp-server-neon) — Official Neon MCP server for managing Neon projects and Lakebase Postgres databases. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.neon.tech/mcp`
 - [Solana MCP By Vybe](https://plugmcp.ai/mcp/io.github.vybenetwork-vybe-solana-api) · [repo](https://github.com/vybenetwork/solana-mcp-vybe) — Solana MCP for wallets, trades, markets, PnL, transfers, onchain data, signable swaps and API tools. # Solana MCP by Vybe Solana MCP by. · official, remote, Cursor, Claude, VS Code
@@ -80,5 +82,3 @@ Hosted endpoints you can connect without a local install. Full list index: [READ
   `remote https://mcp.tigerdata.com/docs`
 - [Pubmed](https://plugmcp.ai/mcp/io.github.cyanheads-pubmed-mcp-server) · [repo](https://github.com/cyanheads/pubmed-mcp-server) — @cyanheads/pubmed-mcp-server Search PubMed/Europe PMC, fetch articles and full text (PMC/EPMC/Unpaywall), citations, MeSH terms via MCP.. · official, remote, Cursor, Claude, VS Code
   `remote https://pubmed.caseyjhand.com/mcp`
-- [Livetennisapi](https://plugmcp.ai/mcp/io.github.livetennisapi-livetennisapi-mcp) · [repo](https://github.com/livetennisapi/livetennisapi-mcp) — Live tennis scores, players, rankings, odds and win-probability. ATP, WTA, Challenger, ITF, juniors. <div align="center"> <img. · official, remote, Cursor, Claude, VS Code
-  `remote https://mcp.livetennisapi.com/mcp`
