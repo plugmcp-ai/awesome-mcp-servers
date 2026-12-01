@@ -2,7 +2,7 @@
   "updated": "2026-12-01",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 900,
+  "count": 901,
   "servers": [
     {
       "name": "Context7",
@@ -11702,6 +11702,19 @@
       "remote": false,
       "stars": 69,
       "quality": 39,
+      "install": null
+    },
+    {
+      "name": "Arteon Tools",
+      "slug": "arteon-tools",
+      "shelf": "developer-tools",
+      "plugmcp_url": "https://plugmcp.ai/mcp/arteon-tools",
+      "github_url": "https://github.com/OskarWiktor/arteontools",
+      "blurb": "Free remote server to convert units, count words, score readability, check WCAG contrast and convert colors, no API key.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
       "install": null
     }
   ]
