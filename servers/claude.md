@@ -6,7 +6,7 @@ Strong picks for Claude. Full list index: [README](../README.md).
 - [Context7](https://plugmcp.ai/mcp/io.github.upstash-context7) · [repo](https://github.com/upstash/context7) — CLI + Skills — installs a skill that guides your agent to fetch docs using ctx7 CLI commands (no MCP required). MCP — registers a Context7. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.context7.com/mcp`
 - [Scrapling MCP Server](https://plugmcp.ai/mcp/io.github.d4vinci-scrapling) · [repo](https://github.com/D4Vinci/Scrapling) — Effortless Web Scraping for the Modern Web Selection methods &middot; Fetchers &middot; Spiders &middot; Proxy Rotation &middot; CLI. · official, local, Cursor, Claude, VS Code
-  `uvx scrapling==0.5.1`
+  `uvx scrapling==0.5.2`
 - [World Monitor](https://plugmcp.ai/mcp/app.worldmonitor-mcp) · [repo](https://github.com/koala73/worldmonitor) — Live markets, conflicts, country risk, chokepoints, energy, and China decision signals. 93 tools. · official, remote, Cursor, Claude, VS Code
   `remote https://worldmonitor.app/mcp`
 - [Chrome DevTools MCP](https://plugmcp.ai/mcp/io.github.chromedevtools-chrome-devtools-mcp) · [repo](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Get performance insights: Uses [Chrome. Advanced browser debugging: Analyze network requests, take screenshots and. Reliable automation.. · official, local, Cursor, Claude, VS Code
@@ -47,6 +47,8 @@ Strong picks for Claude. Full list index: [README](../README.md).
   `remote https://misakanet.org/mcp`
 - [Everything](https://plugmcp.ai/mcp/modelcontextprotocol-server-everything) · [repo](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) — The reference test server from the Model Context Protocol project. It implements every part of the protocol, including tools, resources,. · local, Cursor, Claude
   `npx -y @modelcontextprotocol/server-everything`
+- [COTAL Actions (cotal.ai)](https://plugmcp.ai/mcp/ai.cotal-cotal) · [repo](https://github.com/Cotal-AI/Cotal) — The open pub/sub standard for AI agents. Deploy any agent topology: DAGs, graphs, swarms, supervisor trees, pipelines, or any shape you. · official, remote, Cursor, Claude, VS Code
+  `remote https://cotal.ai/mcp`
 - [Github](https://plugmcp.ai/mcp/io.github.dave-london-github) · [repo](https://github.com/Dave-London/Pare) — Pare Reliable, structured CLI output for AI agents — no more parsing fragile terminal text. Pare provides servers that wrap common. · official, local, Cursor, Claude, VS Code
   `npx -y @paretools/github@0.7.1`
 - [GitHub](https://plugmcp.ai/mcp/io.github.aifity-omnigit-mcp) · [repo](https://github.com/aifity/omnigit-mcp) — Connect AI assistants to GitHub - manage repos, issues, PRs, workflows, and git operations. · official, local, Cursor, Claude, VS Code
@@ -66,8 +68,6 @@ Strong picks for Claude. Full list index: [README](../README.md).
 - [TrendRadar](https://plugmcp.ai/mcp/sansan0-trendradar) · [repo](https://github.com/sansan0/TrendRadar) — ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, and smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 +. · Cursor, Claude
 - [Chrome Devtools](https://plugmcp.ai/mcp/chromedevtools-chrome-devtools-mcp) · [repo](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Get performance insights: Uses [Chrome. Advanced browser debugging: Analyze network requests, take screenshots and. Reliable automation.. · Cursor, Claude
 - [Codebase Memory](https://plugmcp.ai/mcp/deusdata-codebase-memory-mcp) · [repo](https://github.com/DeusData/codebase-memory-mcp) — 162 languages: vendored tree-sitter grammars compiled into the binary. No separate parser installation.. About 120× fewer tokens in the. · Cursor, Claude
+- [ArifOS — Constitutional AI Governance](https://plugmcp.ai/mcp/io.github.ariffazil-arifosmcp) · [repo](https://github.com/ariffazil/arifosmcp) — Constitutional AI governance: 11 mega-tools, 13 floors, VAULT999 ledger. Human-in-loop by design. # arifosmcp — Constitutional MCP Server. · official, remote, Cursor, Claude, VS Code
+  `remote https://arifosmcp.arif-fazil.com/mcp`
 - [Agency Agents](https://plugmcp.ai/mcp/msitarzewski-agency-agents) · [repo](https://github.com/msitarzewski/agency-agents) — A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers.. · Cursor, Claude
-- [Figma MCP Server](https://plugmcp.ai/mcp/com.figma.mcp-mcp) · [repo](https://github.com/figma/mcp-server-guide) — Generate code from selected frames. Extract design context. Code smarter with Code Connect · official, remote, Cursor, Claude, VS Code
-  `remote https://mcp.figma.com/mcp`
-- [Firecrawl MCP Server](https://plugmcp.ai/mcp/io.github.firecrawl-firecrawl-mcp-server) · [repo](https://github.com/firecrawl/firecrawl-mcp-server.git) — Search the web, optionally with full page content for each result. Search indexes for developer sources (GitHub issues, merged pull. · official, remote, Cursor, Claude, VS Code
-  `remote https://mcp.firecrawl.dev/v2/mcp`

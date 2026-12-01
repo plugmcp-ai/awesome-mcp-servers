@@ -13,7 +13,7 @@
   <a href="https://github.com/plugmcp-ai/awesome-mcp-servers/stargazers"><img src="https://img.shields.io/github/stars/plugmcp-ai/awesome-mcp-servers?style=flat" alt="GitHub stars" /></a>
   <a href="https://plugmcp.ai/mcp"><img src="https://img.shields.io/badge/directory-plugmcp.ai-111111" alt="PlugMCP directory" /></a>
   <a href="https://plugmcp.ai/mcp/submit"><img src="https://img.shields.io/badge/submit-server-0a7" alt="Submit a server" /></a>
-  <img src="https://img.shields.io/badge/updated-2026-11-30-informational" alt="Updated 2026-11-30" />
+  <img src="https://img.shields.io/badge/updated-2026-12-01-informational" alt="Updated 2026-12-01" />
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 Ranked MCP servers you can install in Cursor, Claude, and VS Code, checked against the PlugMCP directory. This repo keeps the usable shelf (~280 servers in markdown, 900 in the machine catalog, 400 skills). Search the full index at [plugmcp.ai/mcp](https://plugmcp.ai/mcp).
 
-Updated 2026-11-30. Submit on PlugMCP first, then open a catalog PR — see [CONTRIBUTING.md](CONTRIBUTING.md).
+Updated 2026-12-01. Submit on PlugMCP first, then open a catalog PR — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Start here
 
@@ -35,7 +35,7 @@ Servers people actually search for. Each row links to its PlugMCP page (install,
 - [Context7](https://plugmcp.ai/mcp/io.github.upstash-context7) · [repo](https://github.com/upstash/context7) — CLI + Skills — installs a skill that guides your agent to fetch docs using ctx7 CLI commands (no MCP required). MCP — registers a Context7. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.context7.com/mcp`
 - [Scrapling MCP Server](https://plugmcp.ai/mcp/io.github.d4vinci-scrapling) · [repo](https://github.com/D4Vinci/Scrapling) — Effortless Web Scraping for the Modern Web Selection methods &middot; Fetchers &middot; Spiders &middot; Proxy Rotation &middot; CLI. · official, local, Cursor, Claude, VS Code
-  `uvx scrapling==0.5.1`
+  `uvx scrapling==0.5.2`
 - [World Monitor](https://plugmcp.ai/mcp/app.worldmonitor-mcp) · [repo](https://github.com/koala73/worldmonitor) — Live markets, conflicts, country risk, chokepoints, energy, and China decision signals. 93 tools. · official, remote, Cursor, Claude, VS Code
   `remote https://worldmonitor.app/mcp`
 - [Chrome DevTools MCP](https://plugmcp.ai/mcp/io.github.chromedevtools-chrome-devtools-mcp) · [repo](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Get performance insights: Uses [Chrome. Advanced browser debugging: Analyze network requests, take screenshots and. Reliable automation.. · official, local, Cursor, Claude, VS Code
@@ -76,8 +76,8 @@ Servers people actually search for. Each row links to its PlugMCP page (install,
   `remote https://misakanet.org/mcp`
 - [Everything](https://plugmcp.ai/mcp/modelcontextprotocol-server-everything) · [repo](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) — The reference test server from the Model Context Protocol project. It implements every part of the protocol, including tools, resources,. · local, Cursor, Claude
   `npx -y @modelcontextprotocol/server-everything`
-- [Github](https://plugmcp.ai/mcp/io.github.dave-london-github) · [repo](https://github.com/Dave-London/Pare) — Pare Reliable, structured CLI output for AI agents — no more parsing fragile terminal text. Pare provides servers that wrap common. · official, local, Cursor, Claude, VS Code
-  `npx -y @paretools/github@0.7.1`
+- [COTAL Actions (cotal.ai)](https://plugmcp.ai/mcp/ai.cotal-cotal) · [repo](https://github.com/Cotal-AI/Cotal) — The open pub/sub standard for AI agents. Deploy any agent topology: DAGs, graphs, swarms, supervisor trees, pipelines, or any shape you. · official, remote, Cursor, Claude, VS Code
+  `remote https://cotal.ai/mcp`
 
 ## Jump to
 
@@ -120,20 +120,20 @@ Machine catalog: [catalog/servers.json](catalog/servers.json) · [catalog/skills
 - [Theia](https://plugmcp.ai/mcp/eclipse-theia-theia) · [repo](https://github.com/eclipse-theia/theia) — Cloud & Desktop IDE Framework Eclipse Theia is an extensible framework to develop full-fledged multi-language Cloud & Desktop IDEs and. · Cursor, Claude
 - [AlphaSift](https://plugmcp.ai/mcp/io.github.zhulinsen-alphasift) · [repo](https://github.com/ZhuLinsen/alphasift) — 7-market quantitative stock screener & T+N ledger with 14 read-only STDIO MCP tools. <div align="center"> <a. · official, local, Cursor, Claude
   `uvx alphasift==0.3.2`
-- [SurfSense](https://plugmcp.ai/mcp/modsetter-surfsense) · [repo](https://github.com/MODSetter/SurfSense) — Rationale and how to change it: plans/community-local/seo/06-repo-readme.md. Anything added replaces something (AGENTS.md). The agent copy. · Cursor, Claude
-- [OpenECraft](https://plugmcp.ai/mcp/io.github.nilres-openecraft) · [repo](https://github.com/nilres/OpenECraft) — Electrical CAE editor: draw, check and export schematics, panel layouts and reports # OpenECraft An open source electrical CAE editor. · official, local, Cursor, Claude
-  `mcpb https://github.com/nilres/OpenECraft/releases/download/v0.1.3/OpenECraft-MCP-0.1.3-linux-x86_64.mcpb`
-- [Jantt](https://plugmcp.ai/mcp/ahmadhassan-bted-jantt) · [repo](https://github.com/AhmadHassan-BTed/Jantt) — Create interactive Gantt charts with AI — no code required, free forever. Built-in BYOK AI Copilot (10 providers + Ollama), free cloud. · Cursor, Claude
+- [AgentTrust XRPL](https://plugmcp.ai/mcp/agenttrust-xrpl) · [repo](https://github.com/eamwhite1/xrpl-referee) — Escrowed payments between AI agents on the XRP Ledger. XRP locks in native XRPL escrow and releases only when the work passes its checks.. · remote, Cursor, Claude, VS Code
+  `remote https://mcp.cryptovault.co.uk/mcp`
 - [Poki](https://plugmcp.ai/mcp/josssphzhou-poki) · [repo](https://github.com/JosssphZhou/poki) — Copy this prompt and send it to your coding agent text Install Poki on my iPhone from https://github.com/JosssphZhou/poki Connect your. · Cursor, Claude
 - [Coral](https://plugmcp.ai/mcp/withcoral-coral) · [repo](https://github.com/withcoral/coral) — SRE. The agent investigates alerts. Custom tools let it roll back only. Customer support. The agent issues refunds, and escalates to a. · Cursor, Claude
 - [Aliens Eye](https://plugmcp.ai/mcp/arxhr007-aliens_eye) · [repo](https://github.com/arxhr007/Aliens_eye) — ALIENS EYE AI-OSINT Username Scanner Advanced AI-Powered Social Media Username Finder Scan 7,700+ platforms with ML-blended detection -->. · Cursor, Claude
-- [EnergyPlus](https://plugmcp.ai/mcp/lbnl-eta-energyplus-mcp) · [repo](https://github.com/LBNL-ETA/EnergyPlus-MCP) — The first open-source Model Context Protocol server enabling AI assistants and applications to interact programmatically with EnergyPlus. · Cursor, Claude
 - [F Ck Data Brokers](https://plugmcp.ai/mcp/gary23w-f-ck_data_brokers) · [repo](https://github.com/gary23w/f-ck_data_brokers) — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. <a. · Cursor, Claude
+- [EnergyPlus](https://plugmcp.ai/mcp/lbnl-eta-energyplus-mcp) · [repo](https://github.com/LBNL-ETA/EnergyPlus-MCP) — The first open-source Model Context Protocol server enabling AI assistants and applications to interact programmatically with EnergyPlus. · Cursor, Claude
 - [Zigzag](https://plugmcp.ai/mcp/simpsoka-zigzag) · [repo](https://github.com/simpsoka/zigzag) — Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into machine embroidery, edit stitches visually, and create. · Cursor, Claude
 - [Dulus](https://plugmcp.ai/mcp/kevrojo-dulus) · [repo](https://github.com/KevRojo/Dulus) — Dulus Your AI teammate for the desktop and terminal. The part of Dulus you can't pip install . Download the app · Plans · Español Download. · Cursor, Claude
 - [Huatuo](https://plugmcp.ai/mcp/ccfos-huatuo) · [repo](https://github.com/ccfos/huatuo) — HUATUO 华佗 Kernel-wide Insight, Instant Observability, AutoTracing, Continuous Profiling 中文文档 · Quick Start · Documentation · --- · Cursor, Claude
 - [Captae](https://plugmcp.ai/mcp/sol1560-captae) · [repo](https://github.com/sol1560/Captae) — Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants # Captae. · Cursor, Claude
 - [Rowel](https://plugmcp.ai/mcp/fwdai-rowel) · [repo](https://github.com/fwdai/rowel) — Keep every password, passkey, card, ID, SSH key, .env file and more in one encrypted vault on your own devices. No account, no server, no. · Cursor, Claude
+- [Logchef](https://plugmcp.ai/mcp/mr-karan-logchef) · [repo](https://github.com/mr-karan/logchef) — The open-source log workspace for ClickHouse and VictoriaLogs. Search, live tail, dashboards, alerts, and access control in one. · Cursor, Claude
+- [KuroCat](https://plugmcp.ai/mcp/chanke17-kurocat) · [repo](https://github.com/chanke17/KuroCat) — KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台. · Cursor, Claude
 
 ## Browse on PlugMCP
 
