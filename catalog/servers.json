@@ -11703,6 +11703,19 @@
       "stars": 69,
       "quality": 39,
       "install": null
+    },
+    {
+      "name": "Revenue Scout",
+      "slug": "revenue-scout",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/revenue-scout",
+      "github_url": "https://github.com/akii-technologies/revenue-scout-plugins",
+      "blurb": "Review saved sales leads and their original public sources in your AI assistant with an authorized Revenue Scout account.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": null
     }
   ]
 }
