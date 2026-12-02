@@ -13,7 +13,7 @@
   <a href="https://github.com/plugmcp-ai/awesome-mcp-servers/stargazers"><img src="https://img.shields.io/github/stars/plugmcp-ai/awesome-mcp-servers?style=flat" alt="GitHub stars" /></a>
   <a href="https://plugmcp.ai/mcp"><img src="https://img.shields.io/badge/directory-plugmcp.ai-111111" alt="PlugMCP directory" /></a>
   <a href="https://plugmcp.ai/mcp/submit"><img src="https://img.shields.io/badge/submit-server-0a7" alt="Submit a server" /></a>
-  <img src="https://img.shields.io/badge/updated-2026-12-01-informational" alt="Updated 2026-12-01" />
+  <img src="https://img.shields.io/badge/updated-2026-12-02-informational" alt="Updated 2026-12-02" />
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 Ranked MCP servers you can install in Cursor, Claude, and VS Code, checked against the PlugMCP directory. This repo keeps the usable shelf (~280 servers in markdown, 900 in the machine catalog, 400 skills). Search the full index at [plugmcp.ai/mcp](https://plugmcp.ai/mcp).
 
-Updated 2026-12-01. Submit on PlugMCP first, then open a catalog PR — see [CONTRIBUTING.md](CONTRIBUTING.md).
+Updated 2026-12-02. Submit on PlugMCP first, then open a catalog PR — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Start here
 
@@ -132,8 +132,8 @@ Machine catalog: [catalog/servers.json](catalog/servers.json) · [catalog/skills
 - [Huatuo](https://plugmcp.ai/mcp/ccfos-huatuo) · [repo](https://github.com/ccfos/huatuo) — HUATUO 华佗 Kernel-wide Insight, Instant Observability, AutoTracing, Continuous Profiling 中文文档 · Quick Start · Documentation · --- · Cursor, Claude
 - [Captae](https://plugmcp.ai/mcp/sol1560-captae) · [repo](https://github.com/sol1560/Captae) — Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants # Captae. · Cursor, Claude
 - [Rowel](https://plugmcp.ai/mcp/fwdai-rowel) · [repo](https://github.com/fwdai/rowel) — Keep every password, passkey, card, ID, SSH key, .env file and more in one encrypted vault on your own devices. No account, no server, no. · Cursor, Claude
-- [Logchef](https://plugmcp.ai/mcp/mr-karan-logchef) · [repo](https://github.com/mr-karan/logchef) — The open-source log workspace for ClickHouse and VictoriaLogs. Search, live tail, dashboards, alerts, and access control in one. · Cursor, Claude
 - [KuroCat](https://plugmcp.ai/mcp/chanke17-kurocat) · [repo](https://github.com/chanke17/KuroCat) — KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台. · Cursor, Claude
+- [Logchef](https://plugmcp.ai/mcp/mr-karan-logchef) · [repo](https://github.com/mr-karan/logchef) — The open-source log workspace for ClickHouse and VictoriaLogs. Search, live tail, dashboards, alerts, and access control in one. · Cursor, Claude
 
 ## Browse on PlugMCP
 
