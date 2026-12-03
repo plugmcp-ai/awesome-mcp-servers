@@ -9,7 +9,7 @@ Published by the product they connect to. Full list index: [README](../README.md
 - [World Monitor](https://plugmcp.ai/mcp/app.worldmonitor-mcp) · [repo](https://github.com/koala73/worldmonitor) — Live markets, conflicts, country risk, chokepoints, energy, and China decision signals. 93 tools. · official, remote, Cursor, Claude, VS Code
   `remote https://worldmonitor.app/mcp`
 - [Chrome DevTools MCP](https://plugmcp.ai/mcp/io.github.chromedevtools-chrome-devtools-mcp) · [repo](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Get performance insights: Uses [Chrome. Advanced browser debugging: Analyze network requests, take screenshots and. Reliable automation.. · official, local, Cursor, Claude, VS Code
-  `npx -y chrome-devtools-mcp@1.13.0`
+  `npx -y chrome-devtools-mcp@1.15.0`
 - [Codebase Memory](https://plugmcp.ai/mcp/io.github.deusdata-codebase-memory-mcp) · [repo](https://github.com/DeusData/codebase-memory-mcp) — 162 languages: vendored tree-sitter grammars compiled into the binary. No separate parser installation.. About 120× fewer tokens in the. · official, local, Cursor, Claude, VS Code
   `npx -y codebase-memory-mcp@0.12.1`
 - [Reactive Resume](https://plugmcp.ai/mcp/io.github.amruthpillai-reactive-resume) · [repo](https://github.com/reactive-resume/reactive-resume) — > [!IMPORTANT] > Repository moved: Reactive Resume now lives at on GitHub. > Docker Hub stays at amruthpillai/reactive-resume. GHCR images. · official, remote, Cursor, Claude, VS Code
@@ -54,14 +54,16 @@ Published by the product they connect to. Full list index: [README](../README.md
   `remote https://oyabrowser.com/mcp/pool`
 - [Runx](https://plugmcp.ai/mcp/ai.runx-runx) · [repo](https://github.com/runxhq/runx) — runx The governed runtime for agent skills Quickstart · Workflows · Write a skill · Receipts · Build on Runx --- text A skill is a URL. A. · official, remote, Cursor, Claude, VS Code
   `remote https://api.runx.ai/mcp`
+- [Synap Memory](https://plugmcp.ai/mcp/ai.maximem-synap) · [repo](https://github.com/maximem-ai/maximem_synap_sdk) — This README is the SINGLE SOURCE OF TRUTH, maintained in the private monorepo at public_sdk/README.md and synced to the public repo root. · official, remote, Cursor, Claude, VS Code
+  `remote https://synap-mcp.maximem.ai/mcp`
 - [AI Game Developer: MCP For Unity, Unreal And Godot](https://plugmcp.ai/mcp/io.github.ivanmurzak-unity-mcp) · [repo](https://github.com/IvanMurzak/Unity-MCP) — AI Game Developer — Unity SKILLS, MCP | | Unity MCP is an AI-powered game development assistant for Editor & Runtime. Connect Claude,. · official, remote, Cursor, Claude, VS Code
   `remote https://ai-game.dev/mcp`
 - [X (Twitter) MCP Server By Xquik](https://plugmcp.ai/mcp/com.xquik-mcp) · [repo](https://github.com/Xquik-dev/x-twitter-scraper) — Structured X data with 1 API key. Server-side Tweet and profile filters. Per-result billing and pre-run estimates · official, remote, Cursor, Claude, VS Code
   `remote https://xquik.com/mcp`
-- [ElevenLabs](https://plugmcp.ai/mcp/io.elevenlabs-mcp) · [repo](https://github.com/elevenlabs/plugin) — Manage ElevenLabs voice agents and generate speech, music, sound effects, images, and video. · official, remote, Cursor, Claude, VS Code
-  `remote https://api.us.elevenlabs.io/v1/mcp`
 - [PlaywrightGen](https://plugmcp.ai/mcp/com.playwrightgen-playwrightgen) · [repo](https://github.com/hmamut39/playwrightgen) — Prompt → Playwright test generation. Component → Playwright test generation. Component → unit test generation · official, remote, Cursor, Claude, VS Code
   `remote https://playwrightgen.com/api/mcp`
+- [ElevenLabs](https://plugmcp.ai/mcp/io.elevenlabs-mcp) · [repo](https://github.com/elevenlabs/plugin) — Manage ElevenLabs voice agents and generate speech, music, sound effects, images, and video. · official, remote, Cursor, Claude, VS Code
+  `remote https://api.us.elevenlabs.io/v1/mcp`
 - [MCP Server For OSCAL](https://plugmcp.ai/mcp/io.github.awslabs-mcp-server-for-oscal) · [repo](https://github.com/awslabs/mcp-server-for-oscal) — [pypi-badge]: https://img.shields.io/pypi/v/mcp-server-for-oscal.svg [pypi-url]: https://pypi.org/project/mcp-server-for-oscal/. · official, local, Cursor, Claude, VS Code
   `uvx mcp-server-for-oscal==0.4.0`
 - [Openstatus](https://plugmcp.ai/mcp/dev.openstatus-mcp) · [repo](https://github.com/openstatusHQ/openstatus) — openstatus The open-source status page, incident response and uptime monitoring platform. Learn more » Documentation · Website · Discord · official, remote, Cursor, Claude, VS Code
@@ -80,5 +82,3 @@ Published by the product they connect to. Full list index: [README](../README.md
   `remote https://www.openaccountants.com/api/mcp`
 - [Zotero MCP](https://plugmcp.ai/mcp/io.github.54yyyu-zotero-mcp) · [repo](https://github.com/54yyyu/zotero-mcp) — Zotero MCP: Chat with your Research Library in Claude, ChatGPT, and more Your Zotero library, in every AI agent. Search, read, cite and. · official, local, Cursor, Claude, VS Code
   `uvx zotero-mcp-server==0.17.4`
-- [Strata](https://plugmcp.ai/mcp/ai.klavis-strata) · [repo](https://github.com/Klavis-AI/klavis) — MCP server for progressive tool usage at any scale (see https://klavis.ai) · official, remote, Cursor, Claude, VS Code
-  `remote https://strata.klavis.ai/mcp/`

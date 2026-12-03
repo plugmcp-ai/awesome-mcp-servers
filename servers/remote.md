@@ -40,14 +40,16 @@ Hosted endpoints you can connect without a local install. Full list index: [READ
   `remote https://oyabrowser.com/mcp/pool`
 - [Runx](https://plugmcp.ai/mcp/ai.runx-runx) · [repo](https://github.com/runxhq/runx) — runx The governed runtime for agent skills Quickstart · Workflows · Write a skill · Receipts · Build on Runx --- text A skill is a URL. A. · official, remote, Cursor, Claude, VS Code
   `remote https://api.runx.ai/mcp`
+- [Synap Memory](https://plugmcp.ai/mcp/ai.maximem-synap) · [repo](https://github.com/maximem-ai/maximem_synap_sdk) — This README is the SINGLE SOURCE OF TRUTH, maintained in the private monorepo at public_sdk/README.md and synced to the public repo root. · official, remote, Cursor, Claude, VS Code
+  `remote https://synap-mcp.maximem.ai/mcp`
 - [AI Game Developer: MCP For Unity, Unreal And Godot](https://plugmcp.ai/mcp/io.github.ivanmurzak-unity-mcp) · [repo](https://github.com/IvanMurzak/Unity-MCP) — AI Game Developer — Unity SKILLS, MCP | | Unity MCP is an AI-powered game development assistant for Editor & Runtime. Connect Claude,. · official, remote, Cursor, Claude, VS Code
   `remote https://ai-game.dev/mcp`
 - [X (Twitter) MCP Server By Xquik](https://plugmcp.ai/mcp/com.xquik-mcp) · [repo](https://github.com/Xquik-dev/x-twitter-scraper) — Structured X data with 1 API key. Server-side Tweet and profile filters. Per-result billing and pre-run estimates · official, remote, Cursor, Claude, VS Code
   `remote https://xquik.com/mcp`
-- [ElevenLabs](https://plugmcp.ai/mcp/io.elevenlabs-mcp) · [repo](https://github.com/elevenlabs/plugin) — Manage ElevenLabs voice agents and generate speech, music, sound effects, images, and video. · official, remote, Cursor, Claude, VS Code
-  `remote https://api.us.elevenlabs.io/v1/mcp`
 - [PlaywrightGen](https://plugmcp.ai/mcp/com.playwrightgen-playwrightgen) · [repo](https://github.com/hmamut39/playwrightgen) — Prompt → Playwright test generation. Component → Playwright test generation. Component → unit test generation · official, remote, Cursor, Claude, VS Code
   `remote https://playwrightgen.com/api/mcp`
+- [ElevenLabs](https://plugmcp.ai/mcp/io.elevenlabs-mcp) · [repo](https://github.com/elevenlabs/plugin) — Manage ElevenLabs voice agents and generate speech, music, sound effects, images, and video. · official, remote, Cursor, Claude, VS Code
+  `remote https://api.us.elevenlabs.io/v1/mcp`
 - [Openstatus](https://plugmcp.ai/mcp/dev.openstatus-mcp) · [repo](https://github.com/openstatusHQ/openstatus) — openstatus The open-source status page, incident response and uptime monitoring platform. Learn more » Documentation · Website · Discord · official, remote, Cursor, Claude, VS Code
   `remote https://api.openstatus.dev/mcp`
 - [WHOIS](https://plugmcp.ai/mcp/io.github.kincaidyang-whois) · [repo](https://github.com/KincaidYang/whois) — Query WHOIS/RDAP information for domains, IP addresses, CIDR prefixes and ASNs. Self-hostable. [![Go. · official, remote, Cursor, Claude, VS Code
@@ -66,12 +68,12 @@ Hosted endpoints you can connect without a local install. Full list index: [READ
   `remote https://financetoolkit.jeroenbouma.com/mcp`
 - [TradingMCP](https://plugmcp.ai/mcp/io.github.atilaahmettaner-tradingview-mcp) · [repo](https://github.com/atilaahmettaner/tradingview-mcp) — Real-time market data, screeners, technical analysis & backtesting for stocks, crypto and forex. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.tradingmcp.ai/mcp`
+- [Three.ws 3D Studio (free)](https://plugmcp.ai/mcp/io.github.nirholas-threews-3d-studio-free) · [repo](https://github.com/nirholas/three.ws) — Free text/image → 3D: generate, rig, avatar-ify, and refine GLB models. No auth, no payment. # three.ws [**Website**](https://three.ws) ·. · official, remote, Cursor, Claude, VS Code
+  `remote https://three.ws/api/mcp-studio`
 - [Three.ws For Grok](https://plugmcp.ai/mcp/io.github.nirholas-threews-grok) · [repo](https://github.com/nirholas/three.ws) — Free text/image to 3D for Grok Bot, plus your three.ws agents once signed in. Never spends. # three.ws <!-- mcp-name:. · official, remote, Cursor, Claude, VS Code
   `remote https://three.ws/api/mcp-grok`
 - [Three.ws Pump.fun MCP](https://plugmcp.ai/mcp/io.github.nirholas-threews-pumpfun) · [repo](https://github.com/nirholas/three.ws) — Free pump.fun and Solana token discovery and on-chain analysis tools, by three.ws. # three.ws <!-- mcp-name: io.github.nirholas/three.ws. · official, remote, Cursor, Claude, VS Code
   `remote https://three.ws/api/pump-fun-mcp`
-- [Three.ws 3D Studio (free)](https://plugmcp.ai/mcp/io.github.nirholas-threews-3d-studio-free) · [repo](https://github.com/nirholas/three.ws) — Free text/image → 3D: generate, rig, avatar-ify, and refine GLB models. No auth, no payment. # three.ws [**Website**](https://three.ws) ·. · official, remote, Cursor, Claude, VS Code
-  `remote https://three.ws/api/mcp-studio`
 - [Neon](https://plugmcp.ai/mcp/com.neon-mcp) · [repo](https://github.com/neondatabase/mcp-server-neon) — Official Neon MCP server for managing Neon projects and Lakebase Postgres databases. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.neon.tech/mcp`
 - [Solana MCP By Vybe](https://plugmcp.ai/mcp/io.github.vybenetwork-solana-mcp-vybe) · [repo](https://github.com/vybenetwork/solana-mcp-vybe) — Solana MCP developer toolkit: wallets, trades, markets, PnL, transfers, onchain, swaps & API tools. # Solana MCP by Vybe Solana MCP by. · official, remote, Cursor, Claude, VS Code
@@ -80,5 +82,3 @@ Hosted endpoints you can connect without a local install. Full list index: [READ
   `remote https://docs.vybenetwork.com/mcp`
 - [Hyperresearch Answers](https://plugmcp.ai/mcp/ai.hyperresearch-answers) · [repo](https://github.com/jordan-gibbs/hyperresearch-answers) — One question, one checked answer: quote-verified answers from the web and ~45 structured sources. # Hyperresearch Answers (MCP) <img. · official, remote, Cursor, Claude, VS Code
   `remote https://answers.hyperresearch.ai/mcp`
-- [SandBase](https://plugmcp.ai/mcp/io.github.sandbaseai-cli) · [repo](https://github.com/sandbaseai/cli) — @sandbaseai/cli Give your AI agent superpowers. One line. 2,000+ AI models and APIs. 100 free data API calls a day, then pay per call from. · official, remote, Cursor, Claude, VS Code
-  `remote https://api.sandbase.ai/v1/mcp`

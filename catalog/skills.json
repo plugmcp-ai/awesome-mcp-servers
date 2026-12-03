@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/skills",
   "count": 400,
@@ -10,7 +10,7 @@
       "plugmcp_url": "https://plugmcp.ai/skills/vercel-labs-agent-browser",
       "github_url": "https://github.com/vercel-labs/agent-browser",
       "blurb": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms,.",
-      "stars": 1735832
+      "stars": 1756701
     },
     {
       "name": "azure-aigateway",
@@ -18,7 +18,7 @@
       "plugmcp_url": "https://plugmcp.ai/skills/microsoft-azure-aigateway",
       "github_url": "https://github.com/microsoft/azure-skills",
       "blurb": "Configure Azure API Management as an AI Gateway for AI models, MCP tools, and agents. WHEN: semantic caching, token limit, content safety,.",
-      "stars": 790888
+      "stars": 800694
     },
     {
       "name": "azure-compute",
@@ -26,7 +26,7 @@
       "plugmcp_url": "https://plugmcp.ai/skills/microsoft-azure-compute",
       "github_url": "https://github.com/microsoft/azure-skills",
       "blurb": "Azure VM/VMSS router. WHEN: create / provision / deploy / spin-up VM, recommend VM size, compare VM pricing, VMSS, scale set, autoscale,.",
-      "stars": 747382
+      "stars": 757188
     },
     {
       "name": "supabase-postgres-best-practices",
@@ -34,14 +34,14 @@
       "plugmcp_url": "https://plugmcp.ai/skills/supabase-supabase-postgres-best-practices",
       "github_url": "https://github.com/supabase/agent-skills",
       "blurb": "Postgres best practices maintained by Supabase, for Postgres running anywhere. Load this skill BEFORE writing or changing anything that.",
-      "stars": 505259
+      "stars": 505901
     },
     {
-      "name": "reverse-engineer-anything",
-      "slug": "morluto-reverse-engineer-anything-reverse-engineer-anything",
-      "plugmcp_url": "https://plugmcp.ai/skills/morluto-reverse-engineer-anything-reverse-engineer-anything",
+      "name": "rea-tool-design",
+      "slug": "morluto-rea-tool-design-rea-tool-design",
+      "plugmcp_url": "https://plugmcp.ai/skills/morluto-rea-tool-design-rea-tool-design",
       "github_url": "https://github.com/morluto/rea",
-      "blurb": "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments.",
+      "blurb": "Audit, investigate, design, or change REA investigation tools, CLI/MCP contracts, provider capabilities, and Evidence semantics.",
       "stars": 486374
     },
     {
@@ -53,33 +53,9 @@
       "stars": 486374
     },
     {
-      "name": "rea-analysis-optimization",
-      "slug": "morluto-rea-analysis-optimization-rea-analysis-optimization",
-      "plugmcp_url": "https://plugmcp.ai/skills/morluto-rea-analysis-optimization-rea-analysis-optimization",
-      "github_url": "https://github.com/morluto/rea",
-      "blurb": "Optimize REA providers and shared analysis workflows for agent context, latency, CPU, and memory while preserving correctness and.",
-      "stars": 486374
-    },
-    {
-      "name": "rea-tool-design",
-      "slug": "morluto-rea-tool-design-rea-tool-design",
-      "plugmcp_url": "https://plugmcp.ai/skills/morluto-rea-tool-design-rea-tool-design",
-      "github_url": "https://github.com/morluto/rea",
-      "blurb": "Audit, investigate, design, or change REA investigation tools, CLI/MCP contracts, provider capabilities, and Evidence semantics.",
-      "stars": 486374
-    },
-    {
-      "name": "rea-bug-fix",
-      "slug": "morluto-rea-bug-fix-rea-bug-fix",
-      "plugmcp_url": "https://plugmcp.ai/skills/morluto-rea-bug-fix-rea-bug-fix",
-      "github_url": "https://github.com/morluto/rea",
-      "blurb": "Fix a reproduced REA defect at its owning boundary; use when a tool, contract, recovery, lifecycle, or result is wrong, not for new.",
-      "stars": 486374
-    },
-    {
       "name": "reverse-engineer-anything",
-      "slug": "morluto-reverse-engineer-anything-reverse-engineer-anything-2",
-      "plugmcp_url": "https://plugmcp.ai/skills/morluto-reverse-engineer-anything-reverse-engineer-anything-2",
+      "slug": "morluto-reverse-engineer-anything-reverse-engineer-anything",
+      "plugmcp_url": "https://plugmcp.ai/skills/morluto-reverse-engineer-anything-reverse-engineer-anything",
       "github_url": "https://github.com/morluto/rea",
       "blurb": "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments.",
       "stars": 486374
@@ -93,12 +69,36 @@
       "stars": 486374
     },
     {
+      "name": "rea-bug-fix",
+      "slug": "morluto-rea-bug-fix-rea-bug-fix",
+      "plugmcp_url": "https://plugmcp.ai/skills/morluto-rea-bug-fix-rea-bug-fix",
+      "github_url": "https://github.com/morluto/rea",
+      "blurb": "Fix a reproduced REA defect at its owning boundary; use when a tool, contract, recovery, lifecycle, or result is wrong, not for new.",
+      "stars": 486374
+    },
+    {
+      "name": "rea-analysis-optimization",
+      "slug": "morluto-rea-analysis-optimization-rea-analysis-optimization",
+      "plugmcp_url": "https://plugmcp.ai/skills/morluto-rea-analysis-optimization-rea-analysis-optimization",
+      "github_url": "https://github.com/morluto/rea",
+      "blurb": "Optimize REA providers and shared analysis workflows for agent context, latency, CPU, and memory while preserving correctness and.",
+      "stars": 486374
+    },
+    {
+      "name": "reverse-engineer-anything",
+      "slug": "morluto-reverse-engineer-anything-reverse-engineer-anything-2",
+      "plugmcp_url": "https://plugmcp.ai/skills/morluto-reverse-engineer-anything-reverse-engineer-anything-2",
+      "github_url": "https://github.com/morluto/rea",
+      "blurb": "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments.",
+      "stars": 486374
+    },
+    {
       "name": "prisma-cli",
       "slug": "prisma-prisma-cli",
       "plugmcp_url": "https://plugmcp.ai/skills/prisma-prisma-cli",
       "github_url": "https://github.com/prisma/skills",
       "blurb": "Prisma ORM 7 CLI reference for existing Prisma 7 applications or explicitly selected Prisma 7 workflows. Covers prisma init, generate,.",
-      "stars": 456605
+      "stars": 458918
     },
     {
       "name": "prisma-postgres",
@@ -106,7 +106,7 @@
       "plugmcp_url": "https://plugmcp.ai/skills/prisma-prisma-postgres",
       "github_url": "https://github.com/prisma/skills",
       "blurb": "Deprecated compatibility name for prisma-postgres-setup. Use only when a user or existing integration explicitly invokes prisma-postgres;.",
-      "stars": 449141
+      "stars": 451416
     },
     {
       "name": "prisma-postgres-setup",
@@ -114,7 +114,7 @@
       "plugmcp_url": "https://plugmcp.ai/skills/prisma-prisma-postgres-setup",
       "github_url": "https://github.com/prisma/skills",
       "blurb": "Obtain or reuse a Prisma Postgres database and connect an application. Use when the user needs a database and has none configured (\"I need.",
-      "stars": 443777
+      "stars": 446046
     },
     {
       "name": "supabase",
@@ -122,7 +122,7 @@
       "plugmcp_url": "https://plugmcp.ai/skills/supabase-supabase",
       "github_url": "https://github.com/supabase/agent-skills",
       "blurb": "Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron,.",
-      "stars": 380452
+      "stars": 380866
     },
     {
       "name": "rea",
@@ -133,12 +133,20 @@
       "stars": 285959
     },
     {
+      "name": "ui-design",
+      "slug": "uxpilot-ai-ui-design",
+      "plugmcp_url": "https://plugmcp.ai/skills/uxpilot-ai-ui-design",
+      "github_url": "https://github.com/uxpilot-ai/frontend-design-skill",
+      "blurb": "Design real UI screens before building them, then build them in the user's code. Use when someone asks to design, redesign or improve the.",
+      "stars": 236483
+    },
+    {
       "name": "playwright-cli",
       "slug": "microsoft-playwright-cli",
       "plugmcp_url": "https://plugmcp.ai/skills/microsoft-playwright-cli",
       "github_url": "https://github.com/microsoft/playwright-cli",
       "blurb": "Automate browser interactions, test web pages and work with Playwright tests.",
-      "stars": 234002
+      "stars": 235179
     },
     {
       "name": "webapp-testing",
@@ -146,110 +154,14 @@
       "plugmcp_url": "https://plugmcp.ai/skills/anthropics-webapp-testing",
       "github_url": "https://github.com/anthropics/skills",
       "blurb": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI.",
-      "stars": 220017
+      "stars": 221380
     },
     {
-      "name": "ui-design",
-      "slug": "uxpilot-ai-ui-design",
-      "plugmcp_url": "https://plugmcp.ai/skills/uxpilot-ai-ui-design",
-      "github_url": "https://github.com/uxpilot-ai/frontend-design-skill",
-      "blurb": "Design real UI screens before building them, then build them in the user's code. Use when someone asks to design, redesign or improve the.",
-      "stars": 212007
-    },
-    {
-      "name": "xlsx",
-      "slug": "anthropics-xlsx-xlsx",
-      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-xlsx-xlsx",
+      "name": "canvas-design",
+      "slug": "anthropics-canvas-design-canvas-design",
+      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-canvas-design-canvas-design",
       "github_url": "https://github.com/anthropics/skills",
-      "blurb": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit,.",
-      "stars": 203355
-    },
-    {
-      "name": "brand-guidelines",
-      "slug": "anthropics-brand-guidelines-brand-guidelines",
-      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-brand-guidelines-brand-guidelines",
-      "github_url": "https://github.com/anthropics/skills",
-      "blurb": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel..",
-      "stars": 203355
-    },
-    {
-      "name": "internal-comms",
-      "slug": "anthropics-internal-comms-internal-comms",
-      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-internal-comms-internal-comms",
-      "github_url": "https://github.com/anthropics/skills",
-      "blurb": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should.",
-      "stars": 203355
-    },
-    {
-      "name": "pdf",
-      "slug": "anthropics-pdf-pdf",
-      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-pdf-pdf",
-      "github_url": "https://github.com/anthropics/skills",
-      "blurb": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining.",
-      "stars": 203355
-    },
-    {
-      "name": "web-artifacts-builder",
-      "slug": "anthropics-web-artifacts-builder-web-artifacts-builder",
-      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-web-artifacts-builder-web-artifacts-builder",
-      "github_url": "https://github.com/anthropics/skills",
-      "blurb": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind.",
-      "stars": 203355
-    },
-    {
-      "name": "algorithmic-art",
-      "slug": "anthropics-algorithmic-art-algorithmic-art",
-      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-algorithmic-art-algorithmic-art",
-      "github_url": "https://github.com/anthropics/skills",
-      "blurb": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating.",
-      "stars": 203355
-    },
-    {
-      "name": "webapp-testing",
-      "slug": "anthropics-webapp-testing-webapp-testing",
-      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-webapp-testing-webapp-testing",
-      "github_url": "https://github.com/anthropics/skills",
-      "blurb": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI.",
-      "stars": 203355
-    },
-    {
-      "name": "skill-creator",
-      "slug": "anthropics-skill-creator-skill-creator",
-      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-skill-creator-skill-creator",
-      "github_url": "https://github.com/anthropics/skills",
-      "blurb": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch,.",
-      "stars": 203355
-    },
-    {
-      "name": "theme-factory",
-      "slug": "anthropics-theme-factory-theme-factory",
-      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-theme-factory-theme-factory",
-      "github_url": "https://github.com/anthropics/skills",
-      "blurb": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set.",
-      "stars": 203355
-    },
-    {
-      "name": "slack-gif-creator",
-      "slug": "anthropics-slack-gif-creator-slack-gif-creator",
-      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-slack-gif-creator-slack-gif-creator",
-      "github_url": "https://github.com/anthropics/skills",
-      "blurb": "Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts..",
-      "stars": 203355
-    },
-    {
-      "name": "pptx",
-      "slug": "anthropics-pptx-pptx",
-      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-pptx-pptx",
-      "github_url": "https://github.com/anthropics/skills",
-      "blurb": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks,.",
-      "stars": 203355
-    },
-    {
-      "name": "mcp-builder",
-      "slug": "anthropics-mcp-builder-mcp-builder",
-      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-mcp-builder-mcp-builder",
-      "github_url": "https://github.com/anthropics/skills",
-      "blurb": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through.",
+      "blurb": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a.",
       "stars": 203355
     },
     {
@@ -261,6 +173,22 @@
       "stars": 203355
     },
     {
+      "name": "web-artifacts-builder",
+      "slug": "anthropics-web-artifacts-builder-web-artifacts-builder",
+      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-web-artifacts-builder-web-artifacts-builder",
+      "github_url": "https://github.com/anthropics/skills",
+      "blurb": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind.",
+      "stars": 203355
+    },
+    {
+      "name": "pdf",
+      "slug": "anthropics-pdf-pdf",
+      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-pdf-pdf",
+      "github_url": "https://github.com/anthropics/skills",
+      "blurb": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining.",
+      "stars": 203355
+    },
+    {
       "name": "template-skill",
       "slug": "anthropics-template-skill-template",
       "plugmcp_url": "https://plugmcp.ai/skills/anthropics-template-skill-template",
@@ -269,19 +197,19 @@
       "stars": 203355
     },
     {
-      "name": "docx",
-      "slug": "anthropics-docx-docx",
-      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-docx-docx",
+      "name": "brand-guidelines",
+      "slug": "anthropics-brand-guidelines-brand-guidelines",
+      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-brand-guidelines-brand-guidelines",
       "github_url": "https://github.com/anthropics/skills",
-      "blurb": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files)..",
+      "blurb": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel..",
       "stars": 203355
     },
     {
-      "name": "canvas-design",
-      "slug": "anthropics-canvas-design-canvas-design",
-      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-canvas-design-canvas-design",
+      "name": "skill-creator",
+      "slug": "anthropics-skill-creator-skill-creator",
+      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-skill-creator-skill-creator",
       "github_url": "https://github.com/anthropics/skills",
-      "blurb": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a.",
+      "blurb": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch,.",
       "stars": 203355
     },
     {
@@ -293,20 +221,76 @@
       "stars": 203355
     },
     {
-      "name": "ponytail-gain",
-      "slug": "dietrichgebert-ponytail-gain-ponytail-gain",
-      "plugmcp_url": "https://plugmcp.ai/skills/dietrichgebert-ponytail-gain-ponytail-gain",
-      "github_url": "https://github.com/DietrichGebert/ponytail",
-      "blurb": "Show ponytail measured impact as a scoreboard: less code, less cost, more speed, from the agentic benchmark averages. One-shot display.",
-      "stars": 197026
+      "name": "slack-gif-creator",
+      "slug": "anthropics-slack-gif-creator-slack-gif-creator",
+      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-slack-gif-creator-slack-gif-creator",
+      "github_url": "https://github.com/anthropics/skills",
+      "blurb": "Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts..",
+      "stars": 203355
     },
     {
-      "name": "ponytail-help",
-      "slug": "dietrichgebert-ponytail-help-ponytail-help",
-      "plugmcp_url": "https://plugmcp.ai/skills/dietrichgebert-ponytail-help-ponytail-help",
-      "github_url": "https://github.com/DietrichGebert/ponytail",
-      "blurb": "Quick reference for ponytail's modes, skills, and commands. One-shot display.",
-      "stars": 197026
+      "name": "mcp-builder",
+      "slug": "anthropics-mcp-builder-mcp-builder",
+      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-mcp-builder-mcp-builder",
+      "github_url": "https://github.com/anthropics/skills",
+      "blurb": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through.",
+      "stars": 203355
+    },
+    {
+      "name": "xlsx",
+      "slug": "anthropics-xlsx-xlsx",
+      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-xlsx-xlsx",
+      "github_url": "https://github.com/anthropics/skills",
+      "blurb": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit,.",
+      "stars": 203355
+    },
+    {
+      "name": "docx",
+      "slug": "anthropics-docx-docx",
+      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-docx-docx",
+      "github_url": "https://github.com/anthropics/skills",
+      "blurb": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files)..",
+      "stars": 203355
+    },
+    {
+      "name": "webapp-testing",
+      "slug": "anthropics-webapp-testing-webapp-testing",
+      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-webapp-testing-webapp-testing",
+      "github_url": "https://github.com/anthropics/skills",
+      "blurb": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI.",
+      "stars": 203355
+    },
+    {
+      "name": "pptx",
+      "slug": "anthropics-pptx-pptx",
+      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-pptx-pptx",
+      "github_url": "https://github.com/anthropics/skills",
+      "blurb": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks,.",
+      "stars": 203355
+    },
+    {
+      "name": "theme-factory",
+      "slug": "anthropics-theme-factory-theme-factory",
+      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-theme-factory-theme-factory",
+      "github_url": "https://github.com/anthropics/skills",
+      "blurb": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set.",
+      "stars": 203355
+    },
+    {
+      "name": "internal-comms",
+      "slug": "anthropics-internal-comms-internal-comms",
+      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-internal-comms-internal-comms",
+      "github_url": "https://github.com/anthropics/skills",
+      "blurb": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should.",
+      "stars": 203355
+    },
+    {
+      "name": "algorithmic-art",
+      "slug": "anthropics-algorithmic-art-algorithmic-art",
+      "plugmcp_url": "https://plugmcp.ai/skills/anthropics-algorithmic-art-algorithmic-art",
+      "github_url": "https://github.com/anthropics/skills",
+      "blurb": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating.",
+      "stars": 203355
     },
     {
       "name": "ponytail-review",
@@ -325,11 +309,19 @@
       "stars": 197026
     },
     {
-      "name": "ponytail-audit",
-      "slug": "dietrichgebert-ponytail-audit-ponytail-audit",
-      "plugmcp_url": "https://plugmcp.ai/skills/dietrichgebert-ponytail-audit-ponytail-audit",
+      "name": "ponytail-help",
+      "slug": "dietrichgebert-ponytail-help-ponytail-help",
+      "plugmcp_url": "https://plugmcp.ai/skills/dietrichgebert-ponytail-help-ponytail-help",
       "github_url": "https://github.com/DietrichGebert/ponytail",
-      "blurb": "Quality audit of the whole repo: bugs, security, real load, missing tests, speed, and what to delete. Most important first.",
+      "blurb": "Quick reference for ponytail's modes, skills, and commands. One-shot display.",
+      "stars": 197026
+    },
+    {
+      "name": "ponytail-gain",
+      "slug": "dietrichgebert-ponytail-gain-ponytail-gain",
+      "plugmcp_url": "https://plugmcp.ai/skills/dietrichgebert-ponytail-gain-ponytail-gain",
+      "github_url": "https://github.com/DietrichGebert/ponytail",
+      "blurb": "Show ponytail measured impact as a scoreboard: less code, less cost, more speed, from the agentic benchmark averages. One-shot display.",
       "stars": 197026
     },
     {
@@ -341,6 +333,22 @@
       "stars": 197026
     },
     {
+      "name": "ponytail-audit",
+      "slug": "dietrichgebert-ponytail-audit-ponytail-audit",
+      "plugmcp_url": "https://plugmcp.ai/skills/dietrichgebert-ponytail-audit-ponytail-audit",
+      "github_url": "https://github.com/DietrichGebert/ponytail",
+      "blurb": "Quality audit of the whole repo: bugs, security, real load, missing tests, speed, and what to delete. Most important first.",
+      "stars": 197026
+    },
+    {
+      "name": "anti-detect-browser",
+      "slug": "antibrow-anti-detect-browser",
+      "plugmcp_url": "https://plugmcp.ai/skills/antibrow-anti-detect-browser",
+      "github_url": "https://github.com/antibrow/anti-detect-browser-skills",
+      "blurb": "Drive Chromium from standard Playwright APIs with a real-device fingerprint applied in the kernel, one persistent isolated profile per.",
+      "stars": 181781
+    },
+    {
       "name": "skills",
       "slug": "anthropics-skills-skill",
       "plugmcp_url": "https://plugmcp.ai/skills/anthropics-skills-skill",
@@ -349,20 +357,12 @@
       "stars": 181538
     },
     {
-      "name": "anti-detect-browser",
-      "slug": "antibrow-anti-detect-browser",
-      "plugmcp_url": "https://plugmcp.ai/skills/antibrow-anti-detect-browser",
-      "github_url": "https://github.com/antibrow/anti-detect-browser-skills",
-      "blurb": "Drive Chromium from standard Playwright APIs with a real-device fingerprint applied in the kernel, one persistent isolated profile per.",
-      "stars": 180425
-    },
-    {
       "name": "mobile-native",
       "slug": "emilkowalski-mobile-native",
       "plugmcp_url": "https://plugmcp.ai/skills/emilkowalski-mobile-native",
       "github_url": "https://github.com/emilkowalski/skills",
       "blurb": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels.",
-      "stars": 172359
+      "stars": 175151
     },
     {
       "name": "ponytail",
@@ -386,7 +386,7 @@
       "plugmcp_url": "https://plugmcp.ai/skills/anthropics-mcp-builder",
       "github_url": "https://github.com/anthropics/skills",
       "blurb": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through.",
-      "stars": 150941
+      "stars": 151600
     },
     {
       "name": "browser-mcp-agent",
@@ -394,7 +394,7 @@
       "plugmcp_url": "https://plugmcp.ai/skills/antibrow-browser-mcp-agent",
       "github_url": "https://github.com/antibrow/anti-detect-browser-skills",
       "blurb": "Give an AI agent its own real browser over MCP tool calls - launch, navigate, click, fill, screenshot, extract text, run JS - with a.",
-      "stars": 149893
+      "stars": 151247
     },
     {
       "name": "multi-account-isolation",
@@ -402,7 +402,7 @@
       "plugmcp_url": "https://plugmcp.ai/skills/antibrow-multi-account-isolation",
       "github_url": "https://github.com/antibrow/anti-detect-browser-skills",
       "blurb": "Verify that browser profiles are actually isolated from one another instead of assuming it - confirm each profile's timezone agrees with.",
-      "stars": 149586
+      "stars": 150939
     },
     {
       "name": "self-hosted-funnel-launch",
@@ -410,7 +410,7 @@
       "plugmcp_url": "https://plugmcp.ai/skills/autonnel-self-hosted-funnel-launch",
       "github_url": "https://github.com/autonnel/autonnel-skills",
       "blurb": "Deploy a self-hosted funnel builder, take a funnel from empty install to published - landing page, checkout, one-click upsell, thank-you -.",
-      "stars": 146042
+      "stars": 146760
     },
     {
       "name": "browser-fingerprint-audit",
@@ -418,7 +418,7 @@
       "plugmcp_url": "https://plugmcp.ai/skills/liarjsdev-browser-fingerprint-audit",
       "github_url": "https://github.com/liarjsdev/liarjs-skills",
       "blurb": "Audit a browser fingerprint for internal contradictions with the liarjs CLI - canvas, WebGL, WebGL2, WebGPU, audio, 220 fonts, WebRTC and.",
-      "stars": 144112
+      "stars": 145359
     },
     {
       "name": "fingerprint-ci-gate",
@@ -426,102 +426,22 @@
       "plugmcp_url": "https://plugmcp.ai/skills/liarjsdev-fingerprint-ci-gate",
       "github_url": "https://github.com/liarjsdev/liarjs-skills",
       "blurb": "Gate a build on browser fingerprint regressions with liarjs - save a baseline scan as JSON, diff later runs against it, and fail the job.",
-      "stars": 143882
+      "stars": 145128
     },
     {
-      "name": "benchmark-models",
-      "slug": "garrytan-benchmark-models-benchmark-models",
-      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-benchmark-models-benchmark-models",
-      "github_url": "https://github.com/garrytan/gstack",
-      "blurb": "Cross-model benchmark for gstack skills. Use for: cross model benchmark, compare claude gpt gemini. (gstack)",
-      "stars": 143209
+      "name": "caveman-learn",
+      "slug": "juliusbrussee-caveman-learn",
+      "plugmcp_url": "https://plugmcp.ai/skills/juliusbrussee-caveman-learn",
+      "github_url": "https://github.com/juliusbrussee/caveman",
+      "blurb": "Act on a Caveman learn report - review the ranked token sinks, apply cost-lowering fixes with per-edit consent, and report what those.",
+      "stars": 144084
     },
     {
-      "name": "design-consultation",
-      "slug": "garrytan-design-consultation-design-consultation",
-      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-design-consultation-design-consultation",
+      "name": "context-restore",
+      "slug": "garrytan-context-restore-context-restore",
+      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-context-restore-context-restore",
       "github_url": "https://github.com/garrytan/gstack",
-      "blurb": "Design consultation: understands your product, researches the landscape, proposes a complete design system (aesthetic, typography, color,.",
-      "stars": 143209
-    },
-    {
-      "name": "context-save",
-      "slug": "garrytan-context-save-context-save",
-      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-context-save-context-save",
-      "github_url": "https://github.com/garrytan/gstack",
-      "blurb": "Save working context. Use for: save progress, save state, save my work, context save. (gstack)",
-      "stars": 143209
-    },
-    {
-      "name": "careful",
-      "slug": "garrytan-careful-careful",
-      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-careful-careful",
-      "github_url": "https://github.com/garrytan/gstack",
-      "blurb": "Safety guardrails for destructive commands. Use for: be careful, warn before destructive, safety mode. (gstack)",
-      "stars": 143209
-    },
-    {
-      "name": "design-motion",
-      "slug": "garrytan-design-motion-design-motion",
-      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-design-motion-design-motion",
-      "github_url": "https://github.com/garrytan/gstack",
-      "blurb": "Design motion: animate UI in code, or loop an approved design as MP4/GIF. Use for: animate this component, animate this design. (gstack)",
-      "stars": 143209
-    },
-    {
-      "name": "build-check",
-      "slug": "garrytan-build-check-build-check",
-      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-build-check-build-check",
-      "github_url": "https://github.com/garrytan/gstack",
-      "blurb": "Use when coding: run the checks and tests /gstack-ship picks until green. Use for: run the checks, make the tests pass, make it green..",
-      "stars": 143209
-    },
-    {
-      "name": "codex",
-      "slug": "garrytan-codex-codex",
-      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-codex-codex",
-      "github_url": "https://github.com/garrytan/gstack",
-      "blurb": "OpenAI Codex CLI wrapper — three modes. Use for: codex review, second opinion, outside voice challenge. (gstack)",
-      "stars": 143209
-    },
-    {
-      "name": "design-shotgun",
-      "slug": "garrytan-design-shotgun-design-shotgun",
-      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-design-shotgun-design-shotgun",
-      "github_url": "https://github.com/garrytan/gstack",
-      "blurb": "Design shotgun: generate multiple AI design variants, open a comparison board, collect structured feedback, and iterate. Use for: explore.",
-      "stars": 143209
-    },
-    {
-      "name": "autoplan",
-      "slug": "garrytan-autoplan-autoplan",
-      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-autoplan-autoplan",
-      "github_url": "https://github.com/garrytan/gstack",
-      "blurb": "Auto-review pipeline — runs the CEO, design, eng and DX reviews in order (lean run: one reviewer), auto-deciding. Use for: run all.",
-      "stars": 143209
-    },
-    {
-      "name": "hackernews-frontpage",
-      "slug": "garrytan-hackernews-frontpage-hackernews-frontpage",
-      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-hackernews-frontpage-hackernews-frontpage",
-      "github_url": "https://github.com/garrytan/gstack",
-      "blurb": "Scrape the Hacker News front page (titles, points, comment counts).",
-      "stars": 143209
-    },
-    {
-      "name": "design-html",
-      "slug": "garrytan-design-html-design-html",
-      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-design-html-design-html",
-      "github_url": "https://github.com/garrytan/gstack",
-      "blurb": "Design finalization: generates production-quality Pretext-native HTML/CSS. Use for: build the design, code the mockup, make design real..",
-      "stars": 143209
-    },
-    {
-      "name": "design-review",
-      "slug": "garrytan-design-review-design-review",
-      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-design-review-design-review",
-      "github_url": "https://github.com/garrytan/gstack",
-      "blurb": "Designer's eye QA: finds visual inconsistency, spacing issues, hierarchy problems, AI slop patterns, and slow interactions — then fixes.",
+      "blurb": "Restore working context saved earlier by /context-save. Use for: resume where i left off, restore context, where was i. (gstack)",
       "stars": 143209
     },
     {
@@ -533,11 +453,91 @@
       "stars": 143209
     },
     {
-      "name": "captain",
-      "slug": "garrytan-captain-captain",
-      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-captain-captain",
+      "name": "design-review",
+      "slug": "garrytan-design-review-design-review",
+      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-design-review-design-review",
       "github_url": "https://github.com/garrytan/gstack",
-      "blurb": "Run a crew of coding agents from one controller (also /crew): lanes send READY blocks and never merge; the controller merges through.",
+      "blurb": "Designer's eye QA: finds visual inconsistency, spacing issues, hierarchy problems, AI slop patterns, and slow interactions — then fixes.",
+      "stars": 143209
+    },
+    {
+      "name": "design-consultation",
+      "slug": "garrytan-design-consultation-design-consultation",
+      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-design-consultation-design-consultation",
+      "github_url": "https://github.com/garrytan/gstack",
+      "blurb": "Design consultation: understands your product, researches the landscape, proposes a complete design system (aesthetic, typography, color,.",
+      "stars": 143209
+    },
+    {
+      "name": "build-check",
+      "slug": "garrytan-build-check-build-check",
+      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-build-check-build-check",
+      "github_url": "https://github.com/garrytan/gstack",
+      "blurb": "Use when coding: run the checks and tests /gstack-ship picks until green. Use for: run the checks, make the tests pass, make it green..",
+      "stars": 143209
+    },
+    {
+      "name": "design-motion",
+      "slug": "garrytan-design-motion-design-motion",
+      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-design-motion-design-motion",
+      "github_url": "https://github.com/garrytan/gstack",
+      "blurb": "Design motion: animate UI in code, or loop an approved design as MP4/GIF. Use for: animate this component, animate this design. (gstack)",
+      "stars": 143209
+    },
+    {
+      "name": "hackernews-frontpage",
+      "slug": "garrytan-hackernews-frontpage-hackernews-frontpage",
+      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-hackernews-frontpage-hackernews-frontpage",
+      "github_url": "https://github.com/garrytan/gstack",
+      "blurb": "Scrape the Hacker News front page (titles, points, comment counts).",
+      "stars": 143209
+    },
+    {
+      "name": "autoplan",
+      "slug": "garrytan-autoplan-autoplan",
+      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-autoplan-autoplan",
+      "github_url": "https://github.com/garrytan/gstack",
+      "blurb": "Auto-review pipeline — runs the CEO, design, eng and DX reviews in order (lean run: one reviewer), auto-deciding. Use for: run all.",
+      "stars": 143209
+    },
+    {
+      "name": "gstack",
+      "slug": "garrytan-gstack",
+      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-gstack",
+      "github_url": "https://github.com/garrytan/gstack",
+      "blurb": "Picks the gstack skill that fits a request: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill,.",
+      "stars": 143209
+    },
+    {
+      "name": "context-save",
+      "slug": "garrytan-context-save-context-save",
+      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-context-save-context-save",
+      "github_url": "https://github.com/garrytan/gstack",
+      "blurb": "Save working context. Use for: save progress, save state, save my work, context save. (gstack)",
+      "stars": 143209
+    },
+    {
+      "name": "design-html",
+      "slug": "garrytan-design-html-design-html",
+      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-design-html-design-html",
+      "github_url": "https://github.com/garrytan/gstack",
+      "blurb": "Design finalization: generates production-quality Pretext-native HTML/CSS. Use for: build the design, code the mockup, make design real..",
+      "stars": 143209
+    },
+    {
+      "name": "design-shotgun",
+      "slug": "garrytan-design-shotgun-design-shotgun",
+      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-design-shotgun-design-shotgun",
+      "github_url": "https://github.com/garrytan/gstack",
+      "blurb": "Design shotgun: generate multiple AI design variants, open a comparison board, collect structured feedback, and iterate. Use for: explore.",
+      "stars": 143209
+    },
+    {
+      "name": "benchmark-models",
+      "slug": "garrytan-benchmark-models-benchmark-models",
+      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-benchmark-models-benchmark-models",
+      "github_url": "https://github.com/garrytan/gstack",
+      "blurb": "Cross-model benchmark for gstack skills. Use for: cross model benchmark, compare claude gpt gemini. (gstack)",
       "stars": 143209
     },
     {
@@ -546,14 +546,6 @@
       "plugmcp_url": "https://plugmcp.ai/skills/garrytan-gstack-gstack",
       "github_url": "https://github.com/garrytan/gstack",
       "blurb": "Install and use gstack in Capy and Claude Code. Load at session start to check this machine, and for gstack planning, code review,.",
-      "stars": 143209
-    },
-    {
-      "name": "canary",
-      "slug": "garrytan-canary-canary",
-      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-canary-canary",
-      "github_url": "https://github.com/garrytan/gstack",
-      "blurb": "Post-deploy canary monitoring. Use for: monitor after deploy, canary check. (gstack)",
       "stars": 143209
     },
     {
@@ -573,28 +565,36 @@
       "stars": 143209
     },
     {
-      "name": "gstack",
-      "slug": "garrytan-gstack",
-      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-gstack",
+      "name": "canary",
+      "slug": "garrytan-canary-canary",
+      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-canary-canary",
       "github_url": "https://github.com/garrytan/gstack",
-      "blurb": "Picks the gstack skill that fits a request: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill,.",
+      "blurb": "Post-deploy canary monitoring. Use for: monitor after deploy, canary check. (gstack)",
       "stars": 143209
     },
     {
-      "name": "context-restore",
-      "slug": "garrytan-context-restore-context-restore",
-      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-context-restore-context-restore",
+      "name": "codex",
+      "slug": "garrytan-codex-codex",
+      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-codex-codex",
       "github_url": "https://github.com/garrytan/gstack",
-      "blurb": "Restore working context saved earlier by /context-save. Use for: resume where i left off, restore context, where was i. (gstack)",
+      "blurb": "OpenAI Codex CLI wrapper — three modes. Use for: codex review, second opinion, outside voice challenge. (gstack)",
       "stars": 143209
     },
     {
-      "name": "caveman-learn",
-      "slug": "juliusbrussee-caveman-learn",
-      "plugmcp_url": "https://plugmcp.ai/skills/juliusbrussee-caveman-learn",
-      "github_url": "https://github.com/juliusbrussee/caveman",
-      "blurb": "Act on a Caveman learn report - review the ranked token sinks, apply cost-lowering fixes with per-edit consent, and report what those.",
-      "stars": 143023
+      "name": "captain",
+      "slug": "garrytan-captain-captain",
+      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-captain-captain",
+      "github_url": "https://github.com/garrytan/gstack",
+      "blurb": "Run a crew of coding agents from one controller (also /crew): lanes send READY blocks and never merge; the controller merges through.",
+      "stars": 143209
+    },
+    {
+      "name": "careful",
+      "slug": "garrytan-careful-careful",
+      "plugmcp_url": "https://plugmcp.ai/skills/garrytan-careful-careful",
+      "github_url": "https://github.com/garrytan/gstack",
+      "blurb": "Safety guardrails for destructive commands. Use for: be careful, warn before destructive, safety mode. (gstack)",
+      "stars": 143209
     },
     {
       "name": "web-artifacts-builder",
@@ -602,7 +602,7 @@
       "plugmcp_url": "https://plugmcp.ai/skills/anthropics-web-artifacts-builder",
       "github_url": "https://github.com/anthropics/skills",
       "blurb": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind.",
-      "stars": 126573
+      "stars": 127052
     },
     {
       "name": "cloudflare-one",
@@ -610,39 +610,7 @@
       "plugmcp_url": "https://plugmcp.ai/skills/cloudflare-cloudflare-one",
       "github_url": "https://github.com/cloudflare/skills",
       "blurb": "Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. Use cloudflare-one-migrations for migration.",
-      "stars": 125162
-    },
-    {
-      "name": "context-engineering",
-      "slug": "addyosmani-context-engineering-context-engineering",
-      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-context-engineering-context-engineering",
-      "github_url": "https://github.com/addyosmani/agent-skills",
-      "blurb": "Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when.",
-      "stars": 121907
-    },
-    {
-      "name": "observability-and-instrumentation",
-      "slug": "addyosmani-observability-and-instrumentation-observability-and-instrumentation",
-      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-observability-and-instrumentation-observability-and-instrumentation",
-      "github_url": "https://github.com/addyosmani/agent-skills",
-      "blurb": "Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when.",
-      "stars": 121907
-    },
-    {
-      "name": "deprecation-and-migration",
-      "slug": "addyosmani-deprecation-and-migration-deprecation-and-migration",
-      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-deprecation-and-migration-deprecation-and-migration",
-      "github_url": "https://github.com/addyosmani/agent-skills",
-      "blurb": "Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to.",
-      "stars": 121907
-    },
-    {
-      "name": "interview-me",
-      "slug": "addyosmani-interview-me-interview-me",
-      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-interview-me-interview-me",
-      "github_url": "https://github.com/addyosmani/agent-skills",
-      "blurb": "Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at-a-time interview.",
-      "stars": 121907
+      "stars": 126194
     },
     {
       "name": "documentation-and-adrs",
@@ -650,30 +618,6 @@
       "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-documentation-and-adrs-documentation-and-adrs",
       "github_url": "https://github.com/addyosmani/agent-skills",
       "blurb": "Records decisions and documentation, and detects when documentation has drifted from the code it describes. Use when you need to document.",
-      "stars": 121907
-    },
-    {
-      "name": "accessibility-engineering",
-      "slug": "addyosmani-accessibility-engineering-accessibility-engineering",
-      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-accessibility-engineering-accessibility-engineering",
-      "github_url": "https://github.com/addyosmani/agent-skills",
-      "blurb": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for.",
-      "stars": 121907
-    },
-    {
-      "name": "code-review-and-quality",
-      "slug": "addyosmani-code-review-and-quality-code-review-and-quality",
-      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-code-review-and-quality-code-review-and-quality",
-      "github_url": "https://github.com/addyosmani/agent-skills",
-      "blurb": "Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human..",
-      "stars": 121907
-    },
-    {
-      "name": "debugging-and-error-recovery",
-      "slug": "addyosmani-debugging-and-error-recovery-debugging-and-error-recovery",
-      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-debugging-and-error-recovery-debugging-and-error-recovery",
-      "github_url": "https://github.com/addyosmani/agent-skills",
-      "blurb": "Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match.",
       "stars": 121907
     },
     {
@@ -685,19 +629,11 @@
       "stars": 121907
     },
     {
-      "name": "performance-optimization",
-      "slug": "addyosmani-performance-optimization-performance-optimization",
-      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-performance-optimization-performance-optimization",
+      "name": "context-engineering",
+      "slug": "addyosmani-context-engineering-context-engineering",
+      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-context-engineering-context-engineering",
       "github_url": "https://github.com/addyosmani/agent-skills",
-      "blurb": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you.",
-      "stars": 121907
-    },
-    {
-      "name": "git-workflow-and-versioning",
-      "slug": "addyosmani-git-workflow-and-versioning-git-workflow-and-versioning",
-      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-git-workflow-and-versioning-git-workflow-and-versioning",
-      "github_url": "https://github.com/addyosmani/agent-skills",
-      "blurb": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting.",
+      "blurb": "Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when.",
       "stars": 121907
     },
     {
@@ -709,11 +645,59 @@
       "stars": 121907
     },
     {
-      "name": "incremental-implementation",
-      "slug": "addyosmani-incremental-implementation-incremental-implementation",
-      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-incremental-implementation-incremental-implementation",
+      "name": "performance-optimization",
+      "slug": "addyosmani-performance-optimization-performance-optimization",
+      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-performance-optimization-performance-optimization",
       "github_url": "https://github.com/addyosmani/agent-skills",
-      "blurb": "Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches more than one file, or.",
+      "blurb": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you.",
+      "stars": 121907
+    },
+    {
+      "name": "debugging-and-error-recovery",
+      "slug": "addyosmani-debugging-and-error-recovery-debugging-and-error-recovery",
+      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-debugging-and-error-recovery-debugging-and-error-recovery",
+      "github_url": "https://github.com/addyosmani/agent-skills",
+      "blurb": "Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match.",
+      "stars": 121907
+    },
+    {
+      "name": "code-review-and-quality",
+      "slug": "addyosmani-code-review-and-quality-code-review-and-quality",
+      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-code-review-and-quality-code-review-and-quality",
+      "github_url": "https://github.com/addyosmani/agent-skills",
+      "blurb": "Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human..",
+      "stars": 121907
+    },
+    {
+      "name": "git-workflow-and-versioning",
+      "slug": "addyosmani-git-workflow-and-versioning-git-workflow-and-versioning",
+      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-git-workflow-and-versioning-git-workflow-and-versioning",
+      "github_url": "https://github.com/addyosmani/agent-skills",
+      "blurb": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting.",
+      "stars": 121907
+    },
+    {
+      "name": "deprecation-and-migration",
+      "slug": "addyosmani-deprecation-and-migration-deprecation-and-migration",
+      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-deprecation-and-migration-deprecation-and-migration",
+      "github_url": "https://github.com/addyosmani/agent-skills",
+      "blurb": "Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to.",
+      "stars": 121907
+    },
+    {
+      "name": "doubt-driven-development",
+      "slug": "addyosmani-doubt-driven-development-doubt-driven-development",
+      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-doubt-driven-development-doubt-driven-development",
+      "github_url": "https://github.com/addyosmani/agent-skills",
+      "blurb": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption.",
+      "stars": 121907
+    },
+    {
+      "name": "interview-me",
+      "slug": "addyosmani-interview-me-interview-me",
+      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-interview-me-interview-me",
+      "github_url": "https://github.com/addyosmani/agent-skills",
+      "blurb": "Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at-a-time interview.",
       "stars": 121907
     },
     {
@@ -725,11 +709,11 @@
       "stars": 121907
     },
     {
-      "name": "doubt-driven-development",
-      "slug": "addyosmani-doubt-driven-development-doubt-driven-development",
-      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-doubt-driven-development-doubt-driven-development",
+      "name": "constraint-driven-development",
+      "slug": "addyosmani-constraint-driven-development-constraint-driven-development",
+      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-constraint-driven-development-constraint-driven-development",
       "github_url": "https://github.com/addyosmani/agent-skills",
-      "blurb": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption.",
+      "blurb": "Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on which dimensions.",
       "stars": 121907
     },
     {
@@ -749,6 +733,14 @@
       "stars": 121907
     },
     {
+      "name": "incremental-implementation",
+      "slug": "addyosmani-incremental-implementation-incremental-implementation",
+      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-incremental-implementation-incremental-implementation",
+      "github_url": "https://github.com/addyosmani/agent-skills",
+      "blurb": "Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches more than one file, or.",
+      "stars": 121907
+    },
+    {
       "name": "ci-cd-and-automation",
       "slug": "addyosmani-ci-cd-and-automation-ci-cd-and-automation",
       "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-ci-cd-and-automation-ci-cd-and-automation",
@@ -757,11 +749,19 @@
       "stars": 121907
     },
     {
-      "name": "constraint-driven-development",
-      "slug": "addyosmani-constraint-driven-development-constraint-driven-development",
-      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-constraint-driven-development-constraint-driven-development",
+      "name": "accessibility-engineering",
+      "slug": "addyosmani-accessibility-engineering-accessibility-engineering",
+      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-accessibility-engineering-accessibility-engineering",
       "github_url": "https://github.com/addyosmani/agent-skills",
-      "blurb": "Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on which dimensions.",
+      "blurb": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for.",
+      "stars": 121907
+    },
+    {
+      "name": "observability-and-instrumentation",
+      "slug": "addyosmani-observability-and-instrumentation-observability-and-instrumentation",
+      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-observability-and-instrumentation-observability-and-instrumentation",
+      "github_url": "https://github.com/addyosmani/agent-skills",
+      "blurb": "Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when.",
       "stars": 121907
     },
     {
@@ -773,11 +773,11 @@
       "stars": 121907
     },
     {
-      "name": "community-sweep",
-      "slug": "thedotmack-community-sweep-community-sweep",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-community-sweep-community-sweep",
+      "name": "backup-setup",
+      "slug": "thedotmack-backup-setup-backup-setup",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-backup-setup-backup-setup",
       "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Land community pull requests as the contributor and answer community issues on thedotmack/claude-mem. Takes stock of every open PR (the.",
+      "blurb": "Set up, check, or restore local claude-mem database snapshots. Use when the user says \"set up backups\", \"back up my memories\", \"backup.",
       "stars": 121235
     },
     {
@@ -789,43 +789,11 @@
       "stars": 121235
     },
     {
-      "name": "backup-setup",
-      "slug": "thedotmack-backup-setup-backup-setup",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-backup-setup-backup-setup",
-      "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Set up, check, or restore local claude-mem database snapshots. Use when the user says \"set up backups\", \"back up my memories\", \"backup.",
-      "stars": 121235
-    },
-    {
-      "name": "dashboard-chat-best-practices",
-      "slug": "thedotmack-dashboard-chat-best-practices-dashboard-chat-best-practices",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-dashboard-chat-best-practices-dashboard-chat-best-practices",
-      "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Apply dashboard-grade chat UX patterns in the Eve chat template. Use when changing Next.js Cache Components/PPR behavior, static shell.",
-      "stars": 121235
-    },
-    {
-      "name": "eve-chat-template-eve",
-      "slug": "thedotmack-eve-chat-template-eve-eve-chat-template-eve",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-eve-chat-template-eve-eve-chat-template-eve",
-      "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Work safely on Eve-specific internals in the Eve chat template. Use when changing the Eve agent, withEve routes, eveChannel auth,.",
-      "stars": 121235
-    },
-    {
       "name": "babysit",
       "slug": "thedotmack-babysit-babysit",
       "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-babysit-babysit",
       "github_url": "https://github.com/thedotmack/claude-mem",
       "blurb": "Watch a pull request or review cycle until it is ready to merge. Use when asked to babysit, monitor, or keep checking PR comments,.",
-      "stars": 121235
-    },
-    {
-      "name": "claude-mem",
-      "slug": "thedotmack-claude-mem-openclaw",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-claude-mem-openclaw",
-      "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and.",
       "stars": 121235
     },
     {
@@ -837,9 +805,89 @@
       "stars": 121235
     },
     {
+      "name": "community-sweep",
+      "slug": "thedotmack-community-sweep-community-sweep",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-community-sweep-community-sweep",
+      "github_url": "https://github.com/thedotmack/claude-mem",
+      "blurb": "Land community pull requests as the contributor and answer community issues on thedotmack/claude-mem. Takes stock of every open PR (the.",
+      "stars": 121235
+    },
+    {
+      "name": "eve-chat-template-eve",
+      "slug": "thedotmack-eve-chat-template-eve-eve-chat-template-eve",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-eve-chat-template-eve-eve-chat-template-eve",
+      "github_url": "https://github.com/thedotmack/claude-mem",
+      "blurb": "Work safely on Eve-specific internals in the Eve chat template. Use when changing the Eve agent, withEve routes, eveChannel auth,.",
+      "stars": 121235
+    },
+    {
+      "name": "claude-mem",
+      "slug": "thedotmack-claude-mem-openclaw",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-claude-mem-openclaw",
+      "github_url": "https://github.com/thedotmack/claude-mem",
+      "blurb": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and.",
+      "stars": 121235
+    },
+    {
+      "name": "dashboard-chat-best-practices",
+      "slug": "thedotmack-dashboard-chat-best-practices-dashboard-chat-best-practices",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-dashboard-chat-best-practices-dashboard-chat-best-practices",
+      "github_url": "https://github.com/thedotmack/claude-mem",
+      "blurb": "Apply dashboard-grade chat UX patterns in the Eve chat template. Use when changing Next.js Cache Components/PPR behavior, static shell.",
+      "stars": 121235
+    },
+    {
       "name": "impeccable",
-      "slug": "pbakaus-impeccable-impeccable-10",
-      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-10",
+      "slug": "pbakaus-impeccable-impeccable-2",
+      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-2",
+      "github_url": "https://github.com/pbakaus/impeccable",
+      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
+      "stars": 120458
+    },
+    {
+      "name": "impeccable",
+      "slug": "pbakaus-impeccable-impeccable-13",
+      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-13",
+      "github_url": "https://github.com/pbakaus/impeccable",
+      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
+      "stars": 120458
+    },
+    {
+      "name": "impeccable",
+      "slug": "pbakaus-impeccable-impeccable-9",
+      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-9",
+      "github_url": "https://github.com/pbakaus/impeccable",
+      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
+      "stars": 120458
+    },
+    {
+      "name": "impeccable",
+      "slug": "pbakaus-impeccable-impeccable-14",
+      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-14",
+      "github_url": "https://github.com/pbakaus/impeccable",
+      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
+      "stars": 120458
+    },
+    {
+      "name": "impeccable",
+      "slug": "pbakaus-impeccable-impeccable-7",
+      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-7",
+      "github_url": "https://github.com/pbakaus/impeccable",
+      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
+      "stars": 120458
+    },
+    {
+      "name": "impeccable",
+      "slug": "pbakaus-impeccable-impeccable-20",
+      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-20",
+      "github_url": "https://github.com/pbakaus/impeccable",
+      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
+      "stars": 120458
+    },
+    {
+      "name": "impeccable",
+      "slug": "pbakaus-impeccable-impeccable-5",
+      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-5",
       "github_url": "https://github.com/pbakaus/impeccable",
       "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
       "stars": 120458
@@ -862,72 +910,16 @@
     },
     {
       "name": "impeccable",
-      "slug": "pbakaus-impeccable-impeccable-16",
-      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-16",
+      "slug": "pbakaus-impeccable-impeccable-3",
+      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-3",
       "github_url": "https://github.com/pbakaus/impeccable",
-      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
-      "stars": 120458
-    },
-    {
-      "name": "impeccable",
-      "slug": "pbakaus-impeccable-impeccable-20",
-      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-20",
-      "github_url": "https://github.com/pbakaus/impeccable",
-      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
-      "stars": 120458
-    },
-    {
-      "name": "impeccable",
-      "slug": "pbakaus-impeccable-impeccable-2",
-      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-2",
-      "github_url": "https://github.com/pbakaus/impeccable",
-      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
-      "stars": 120458
-    },
-    {
-      "name": "impeccable",
-      "slug": "pbakaus-impeccable-impeccable-7",
-      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-7",
-      "github_url": "https://github.com/pbakaus/impeccable",
-      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
-      "stars": 120458
-    },
-    {
-      "name": "impeccable",
-      "slug": "pbakaus-impeccable-impeccable-12",
-      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-12",
-      "github_url": "https://github.com/pbakaus/impeccable",
-      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
+      "blurb": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native.",
       "stars": 120458
     },
     {
       "name": "impeccable",
       "slug": "pbakaus-impeccable-impeccable-15",
       "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-15",
-      "github_url": "https://github.com/pbakaus/impeccable",
-      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
-      "stars": 120458
-    },
-    {
-      "name": "impeccable",
-      "slug": "pbakaus-impeccable-impeccable-19",
-      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-19",
-      "github_url": "https://github.com/pbakaus/impeccable",
-      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
-      "stars": 120458
-    },
-    {
-      "name": "impeccable",
-      "slug": "pbakaus-impeccable-impeccable-13",
-      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-13",
-      "github_url": "https://github.com/pbakaus/impeccable",
-      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
-      "stars": 120458
-    },
-    {
-      "name": "impeccable",
-      "slug": "pbakaus-impeccable-impeccable-4",
-      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-4",
       "github_url": "https://github.com/pbakaus/impeccable",
       "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
       "stars": 120458
@@ -942,32 +934,16 @@
     },
     {
       "name": "impeccable",
-      "slug": "pbakaus-impeccable-impeccable-5",
-      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-5",
+      "slug": "pbakaus-impeccable-impeccable-19",
+      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-19",
       "github_url": "https://github.com/pbakaus/impeccable",
       "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
       "stars": 120458
     },
     {
       "name": "impeccable",
-      "slug": "pbakaus-impeccable-impeccable-3",
-      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-3",
-      "github_url": "https://github.com/pbakaus/impeccable",
-      "blurb": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native.",
-      "stars": 120458
-    },
-    {
-      "name": "impeccable",
-      "slug": "pbakaus-impeccable-impeccable-9",
-      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-9",
-      "github_url": "https://github.com/pbakaus/impeccable",
-      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
-      "stars": 120458
-    },
-    {
-      "name": "impeccable",
-      "slug": "pbakaus-impeccable-impeccable-17",
-      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-17",
+      "slug": "pbakaus-impeccable-impeccable-16",
+      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-16",
       "github_url": "https://github.com/pbakaus/impeccable",
       "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
       "stars": 120458
@@ -982,6 +958,38 @@
     },
     {
       "name": "impeccable",
+      "slug": "pbakaus-impeccable-impeccable-10",
+      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-10",
+      "github_url": "https://github.com/pbakaus/impeccable",
+      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
+      "stars": 120458
+    },
+    {
+      "name": "impeccable",
+      "slug": "pbakaus-impeccable-impeccable-4",
+      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-4",
+      "github_url": "https://github.com/pbakaus/impeccable",
+      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
+      "stars": 120458
+    },
+    {
+      "name": "impeccable",
+      "slug": "pbakaus-impeccable-impeccable-17",
+      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-17",
+      "github_url": "https://github.com/pbakaus/impeccable",
+      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
+      "stars": 120458
+    },
+    {
+      "name": "impeccable",
+      "slug": "pbakaus-impeccable-impeccable-12",
+      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-12",
+      "github_url": "https://github.com/pbakaus/impeccable",
+      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
+      "stars": 120458
+    },
+    {
+      "name": "impeccable",
       "slug": "pbakaus-impeccable-impeccable",
       "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable",
       "github_url": "https://github.com/pbakaus/impeccable",
@@ -989,51 +997,11 @@
       "stars": 120458
     },
     {
-      "name": "impeccable",
-      "slug": "pbakaus-impeccable-impeccable-14",
-      "plugmcp_url": "https://plugmcp.ai/skills/pbakaus-impeccable-impeccable-14",
-      "github_url": "https://github.com/pbakaus/impeccable",
-      "blurb": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend.",
-      "stars": 120458
-    },
-    {
-      "name": "add-product-e2e-eval",
-      "slug": "paperclipai-add-product-e2e-eval-add-product-e2e-eval",
-      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-add-product-e2e-eval-add-product-e2e-eval",
-      "github_url": "https://github.com/paperclipai/paperclip",
-      "blurb": "Add or extend a Paperclip full-stack runner E2E workflow, fixture, matcher, or report evidence path for local or Daytona execution.",
-      "stars": 118774
-    },
-    {
-      "name": "diagnose-why-work-stopped",
-      "slug": "paperclipai-diagnose-why-work-stopped-diagnose-why-work-stopped",
-      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-diagnose-why-work-stopped-diagnose-why-work-stopped",
-      "github_url": "https://github.com/paperclipai/paperclip",
-      "blurb": "Compatibility entry point for failed, stalled, looping, or over-recovered Paperclip work. Use fix-failed-paperclip-run for the full.",
-      "stars": 118774
-    },
-    {
-      "name": "create-case",
-      "slug": "paperclipai-create-case-create-case",
-      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-create-case-create-case",
-      "github_url": "https://github.com/paperclipai/paperclip",
-      "blurb": "Create and kick off a Paperclip case from a user request, with workflow instructions and an initial agent.",
-      "stars": 118774
-    },
-    {
       "name": "channels-queues-and-workflows",
       "slug": "paperclipai-channels-queues-and-workflows-channels-queues-and-workflows",
       "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-channels-queues-and-workflows-channels-queues-and-workflows",
       "github_url": "https://github.com/paperclipai/paperclip",
       "blurb": "Design and run Paperclip channel queues, inboxes, and multi-agent workflows with leases, assign, handoff, CAS labels, DAG deps, and human.",
-      "stars": 118774
-    },
-    {
-      "name": "fix-failed-paperclip-run",
-      "slug": "paperclipai-fix-failed-paperclip-run-fix-failed-paperclip-run",
-      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-fix-failed-paperclip-run-fix-failed-paperclip-run",
-      "github_url": "https://github.com/paperclipai/paperclip",
-      "blurb": "Diagnose and fix failed, stuck, slow, or incorrectly blocked Paperclip tasks and runs. Use with a task/run URL or failure report to trace.",
       "stars": 118774
     },
     {
@@ -1045,6 +1013,14 @@
       "stars": 118774
     },
     {
+      "name": "create-case",
+      "slug": "paperclipai-create-case-create-case",
+      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-create-case-create-case",
+      "github_url": "https://github.com/paperclipai/paperclip",
+      "blurb": "Create and kick off a Paperclip case from a user request, with workflow instructions and an initial agent.",
+      "stars": 118774
+    },
+    {
       "name": "create-verification-skill",
       "slug": "paperclipai-create-verification-skill-create-verification-skill",
       "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-create-verification-skill-create-verification-skill",
@@ -1053,11 +1029,35 @@
       "stars": 118774
     },
     {
+      "name": "fix-failed-paperclip-run",
+      "slug": "paperclipai-fix-failed-paperclip-run-fix-failed-paperclip-run",
+      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-fix-failed-paperclip-run-fix-failed-paperclip-run",
+      "github_url": "https://github.com/paperclipai/paperclip",
+      "blurb": "Diagnose and fix failed, stuck, slow, or incorrectly blocked Paperclip tasks and runs. Use with a task/run URL or failure report to trace.",
+      "stars": 118774
+    },
+    {
+      "name": "diagnose-why-work-stopped",
+      "slug": "paperclipai-diagnose-why-work-stopped-diagnose-why-work-stopped",
+      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-diagnose-why-work-stopped-diagnose-why-work-stopped",
+      "github_url": "https://github.com/paperclipai/paperclip",
+      "blurb": "Compatibility entry point for failed, stalled, looping, or over-recovered Paperclip work. Use fix-failed-paperclip-run for the full.",
+      "stars": 118774
+    },
+    {
       "name": "garden-inbox",
       "slug": "paperclipai-garden-inbox-garden-inbox",
       "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-garden-inbox-garden-inbox",
       "github_url": "https://github.com/paperclipai/paperclip",
       "blurb": "Scan a Paperclip user's Mine inbox, classify reversible archive candidates, request checkbox confirmation, and archive only accepted.",
+      "stars": 118774
+    },
+    {
+      "name": "add-product-e2e-eval",
+      "slug": "paperclipai-add-product-e2e-eval-add-product-e2e-eval",
+      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-add-product-e2e-eval-add-product-e2e-eval",
+      "github_url": "https://github.com/paperclipai/paperclip",
+      "blurb": "Add or extend a Paperclip full-stack runner E2E workflow, fixture, matcher, or report evidence path for local or Daytona execution.",
       "stars": 118774
     },
     {
@@ -1085,14 +1085,6 @@
       "stars": 118525
     },
     {
-      "name": "build",
-      "slug": "thedotmack-build-build",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-build-build",
-      "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Fully automate a coding task with make-plan, do, and babysit.",
-      "stars": 115922
-    },
-    {
       "name": "build-and-release",
       "slug": "thedotmack-build-and-release-build-and-release",
       "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-build-and-release-build-and-release",
@@ -1101,11 +1093,27 @@
       "stars": 115922
     },
     {
+      "name": "build",
+      "slug": "thedotmack-build-build",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-build-build",
+      "github_url": "https://github.com/thedotmack/claude-mem",
+      "blurb": "Fully automate a coding task with make-plan, do, and babysit.",
+      "stars": 115922
+    },
+    {
       "name": "sample-plugin",
       "slug": "nexu-io-sample-plugin-sample-plugin",
       "plugmcp_url": "https://plugmcp.ai/skills/nexu-io-sample-plugin-sample-plugin",
       "github_url": "https://github.com/nexu-io/open-design",
       "blurb": "Phase 1 sample plugin synthesizing a SKILL.md frontmatter for backwards-compat tests.",
+      "stars": 110642
+    },
+    {
+      "name": "aster-atelier",
+      "slug": "nexu-io-aster-atelier-aster-atelier",
+      "plugmcp_url": "https://plugmcp.ai/skills/nexu-io-aster-atelier-aster-atelier",
+      "github_url": "https://github.com/nexu-io/open-design",
+      "blurb": "Use this template when the user wants an artistic creative-studio website with classical imagery, cobalt skies, elegant serif typography.",
       "stars": 110642
     },
     {
@@ -1125,20 +1133,12 @@
       "stars": 110642
     },
     {
-      "name": "aster-atelier",
-      "slug": "nexu-io-aster-atelier-aster-atelier",
-      "plugmcp_url": "https://plugmcp.ai/skills/nexu-io-aster-atelier-aster-atelier",
-      "github_url": "https://github.com/nexu-io/open-design",
-      "blurb": "Use this template when the user wants an artistic creative-studio website with classical imagery, cobalt skies, elegant serif typography.",
-      "stars": 110642
-    },
-    {
       "name": "browser-act",
       "slug": "browser-act-browser-act",
       "plugmcp_url": "https://plugmcp.ai/skills/browser-act-browser-act",
       "github_url": "https://github.com/browser-act/skills",
       "blurb": "Browser automation CLI for AI agents. NEVER run browser-act commands directly via Bash — always invoke this skill first. Use browser-act.",
-      "stars": 108588
+      "stars": 108594
     },
     {
       "name": "agent-skills",
@@ -1149,11 +1149,19 @@
       "stars": 107276
     },
     {
-      "name": "using-agent-skills",
-      "slug": "addyosmani-using-agent-skills-using-agent-skills-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-using-agent-skills-using-agent-skills-skill",
+      "name": "source-driven-development",
+      "slug": "addyosmani-source-driven-development-source-driven-development-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-source-driven-development-source-driven-development-skill",
       "github_url": "https://github.com/addyosmani/agent-skills",
-      "blurb": "Discovers and invokes agent skills. Use when starting a session, or when you need to decide which skill or workflow applies to the piece.",
+      "blurb": "Grounds every implementation decision in official documentation. Use when you want to verify an approach against the official docs before.",
+      "stars": 107271
+    },
+    {
+      "name": "test-driven-development",
+      "slug": "addyosmani-test-driven-development-test-driven-development-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-test-driven-development-test-driven-development-skill",
+      "github_url": "https://github.com/addyosmani/agent-skills",
+      "blurb": "Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any.",
       "stars": 107271
     },
     {
@@ -1173,19 +1181,11 @@
       "stars": 107271
     },
     {
-      "name": "test-driven-development",
-      "slug": "addyosmani-test-driven-development-test-driven-development-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-test-driven-development-test-driven-development-skill",
+      "name": "using-agent-skills",
+      "slug": "addyosmani-using-agent-skills-using-agent-skills-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-using-agent-skills-using-agent-skills-skill",
       "github_url": "https://github.com/addyosmani/agent-skills",
-      "blurb": "Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any.",
-      "stars": 107271
-    },
-    {
-      "name": "source-driven-development",
-      "slug": "addyosmani-source-driven-development-source-driven-development-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-source-driven-development-source-driven-development-skill",
-      "github_url": "https://github.com/addyosmani/agent-skills",
-      "blurb": "Grounds every implementation decision in official documentation. Use when you want to verify an approach against the official docs before.",
+      "blurb": "Discovers and invokes agent skills. Use when starting a session, or when you need to decide which skill or workflow applies to the piece.",
       "stars": 107271
     },
     {
@@ -1194,7 +1194,7 @@
       "plugmcp_url": "https://plugmcp.ai/skills/coreyhaines31-directory-submissions",
       "github_url": "https://github.com/coreyhaines31/marketingskills",
       "blurb": "When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directories are worth it or whether.",
-      "stars": 105845
+      "stars": 106533
     },
     {
       "name": "paperclip",
@@ -1205,11 +1205,11 @@
       "stars": 103048
     },
     {
-      "name": "task-planning",
-      "slug": "paperclipai-task-planning-task-planning-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-task-planning-task-planning-skill",
+      "name": "wiki-lint",
+      "slug": "paperclipai-wiki-lint-wiki-lint-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-wiki-lint-wiki-lint-skill",
       "github_url": "https://github.com/paperclipai/paperclip",
-      "blurb": "Write or revise a useful Paperclip plan with a clear outcome and verification. Use when a plan is requested or uncertainty needs resolving.",
+      "blurb": "Use when an LLM Wiki operation issue is a lint or health check. Audit for contradictions, orphans, weak provenance, broken links, missing.",
       "stars": 103036
     },
     {
@@ -1221,59 +1221,11 @@
       "stars": 103036
     },
     {
-      "name": "review-storybook",
-      "slug": "paperclipai-review-storybook-review-storybook-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-review-storybook-review-storybook-skill",
-      "github_url": "https://github.com/paperclipai/paperclip",
-      "blurb": "Review Paperclip stories for a feature or change using the Storybook catalog, production source, and existing browser tests. Report.",
-      "stars": 103036
-    },
-    {
-      "name": "reflection-coach",
-      "slug": "paperclipai-reflection-coach-reflection-coach-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-reflection-coach-reflection-coach-skill",
-      "github_url": "https://github.com/paperclipai/paperclip",
-      "blurb": "Reflect on another agent's recent execution record and propose the smallest durable instruction, skill, or tool-description change. Use.",
-      "stars": 103036
-    },
-    {
-      "name": "wiki-ingest",
-      "slug": "paperclipai-wiki-ingest-wiki-ingest-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-wiki-ingest-wiki-ingest-skill",
-      "github_url": "https://github.com/paperclipai/paperclip",
-      "blurb": "Use when an operation issue asks to ingest a captured `raw/` source into the LLM Wiki, or the user says \"ingest <slug>\". Create durable.",
-      "stars": 103036
-    },
-    {
-      "name": "LLM Wiki Maintainer",
-      "slug": "paperclipai-llm-wiki-maintainer-wiki-maintainer-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-llm-wiki-maintainer-wiki-maintainer-skill",
-      "github_url": "https://github.com/paperclipai/paperclip",
-      "blurb": "Use the LLM Wiki plugin tools to maintain a cited local company wiki.",
-      "stars": 103036
-    },
-    {
-      "name": "wiki-lint",
-      "slug": "paperclipai-wiki-lint-wiki-lint-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-wiki-lint-wiki-lint-skill",
-      "github_url": "https://github.com/paperclipai/paperclip",
-      "blurb": "Use when an LLM Wiki operation issue is a lint or health check. Audit for contradictions, orphans, weak provenance, broken links, missing.",
-      "stars": 103036
-    },
-    {
       "name": "paperclip-distill",
       "slug": "paperclipai-paperclip-distill-paperclip-distill-skill",
       "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-paperclip-distill-paperclip-distill-skill",
       "github_url": "https://github.com/paperclipai/paperclip",
       "blurb": "Use when an operation issue is a Paperclip cursor-window, distill, or backfill. Turn source-bundled Paperclip activity into.",
-      "stars": 103036
-    },
-    {
-      "name": "paperclip-evals",
-      "slug": "paperclipai-paperclip-evals-paperclip-evals-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-paperclip-evals-paperclip-evals-skill",
-      "github_url": "https://github.com/paperclipai/paperclip",
-      "blurb": "Choose, inspect, validate, and report Paperclip Runner or Product E2E evaluations while preserving evidence, provenance, cost, and failure.",
       "stars": 103036
     },
     {
@@ -1285,11 +1237,35 @@
       "stars": 103036
     },
     {
+      "name": "maintain-verification-skill",
+      "slug": "paperclipai-maintain-verification-skill-maintain-verification-skill-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-maintain-verification-skill-maintain-verification-skill-skill",
+      "github_url": "https://github.com/paperclipai/paperclip",
+      "blurb": "Keep a project's verification skill and product/agent access maps aligned with current source and real evidence. Use for.",
+      "stars": 103036
+    },
+    {
       "name": "wiki-query",
       "slug": "paperclipai-wiki-query-wiki-query-skill",
       "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-wiki-query-wiki-query-skill",
       "github_url": "https://github.com/paperclipai/paperclip",
       "blurb": "Use when an LLM Wiki operation issue asks a question. Answer from wiki pages and raw sources with citations, name gaps plainly, and offer.",
+      "stars": 103036
+    },
+    {
+      "name": "reflection-coach",
+      "slug": "paperclipai-reflection-coach-reflection-coach-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-reflection-coach-reflection-coach-skill",
+      "github_url": "https://github.com/paperclipai/paperclip",
+      "blurb": "Reflect on another agent's recent execution record and propose the smallest durable instruction, skill, or tool-description change. Use.",
+      "stars": 103036
+    },
+    {
+      "name": "prepare-paperclip-pr",
+      "slug": "paperclipai-prepare-paperclip-pr-prepare-paperclip-pr-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-prepare-paperclip-pr-prepare-paperclip-pr-skill",
+      "github_url": "https://github.com/paperclipai/paperclip",
+      "blurb": "Prepare a Paperclip branch for PR with commits, template body, and checks.",
       "stars": 103036
     },
     {
@@ -1301,11 +1277,11 @@
       "stars": 103036
     },
     {
-      "name": "review-my-team",
-      "slug": "paperclipai-review-my-team-review-my-team-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-review-my-team-review-my-team-skill",
+      "name": "paperclip-task-bridge",
+      "slug": "paperclipai-paperclip-task-bridge-paperclip-task-bridge-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-paperclip-task-bridge-paperclip-task-bridge-skill",
       "github_url": "https://github.com/paperclipai/paperclip",
-      "blurb": "Review a connected Paperclip team's agents, tasks, blockers and pending approvals when the user asks for a team summary or what needs.",
+      "blurb": "Create, comment on, update, and list Paperclip tasks from Hermes using scoped Paperclip API credentials.",
       "stars": 103036
     },
     {
@@ -1317,11 +1293,59 @@
       "stars": 103036
     },
     {
-      "name": "paperclip-task-bridge",
-      "slug": "paperclipai-paperclip-task-bridge-paperclip-task-bridge-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-paperclip-task-bridge-paperclip-task-bridge-skill",
+      "name": "status-card-query",
+      "slug": "paperclipai-status-card-query-status-card-query-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-status-card-query-status-card-query-skill",
       "github_url": "https://github.com/paperclipai/paperclip",
-      "blurb": "Create, comment on, update, and list Paperclip tasks from Hermes using scoped Paperclip API credentials.",
+      "blurb": "Create and maintain agent-authored Paperclip status cards, or compile a prose interest prompt into bounded CompanySearchQuery objects and.",
+      "stars": 103036
+    },
+    {
+      "name": "task-planning",
+      "slug": "paperclipai-task-planning-task-planning-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-task-planning-task-planning-skill",
+      "github_url": "https://github.com/paperclipai/paperclip",
+      "blurb": "Write or revise a useful Paperclip plan with a clear outcome and verification. Use when a plan is requested or uncertainty needs resolving.",
+      "stars": 103036
+    },
+    {
+      "name": "LLM Wiki Maintainer",
+      "slug": "paperclipai-llm-wiki-maintainer-wiki-maintainer-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-llm-wiki-maintainer-wiki-maintainer-skill",
+      "github_url": "https://github.com/paperclipai/paperclip",
+      "blurb": "Use the LLM Wiki plugin tools to maintain a cited local company wiki.",
+      "stars": 103036
+    },
+    {
+      "name": "wiki-ingest",
+      "slug": "paperclipai-wiki-ingest-wiki-ingest-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-wiki-ingest-wiki-ingest-skill",
+      "github_url": "https://github.com/paperclipai/paperclip",
+      "blurb": "Use when an operation issue asks to ingest a captured `raw/` source into the LLM Wiki, or the user says \"ingest <slug>\". Create durable.",
+      "stars": 103036
+    },
+    {
+      "name": "qa-acceptance",
+      "slug": "paperclipai-qa-acceptance-qa-acceptance-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-qa-acceptance-qa-acceptance-skill",
+      "github_url": "https://github.com/paperclipai/paperclip",
+      "blurb": "Produce QA acceptance criteria and a manual validation plan for a feature change — golden path, edge cases, error states, performance.",
+      "stars": 103036
+    },
+    {
+      "name": "review-my-team",
+      "slug": "paperclipai-review-my-team-review-my-team-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-review-my-team-review-my-team-skill",
+      "github_url": "https://github.com/paperclipai/paperclip",
+      "blurb": "Review a connected Paperclip team's agents, tasks, blockers and pending approvals when the user asks for a team summary or what needs.",
+      "stars": 103036
+    },
+    {
+      "name": "review-storybook",
+      "slug": "paperclipai-review-storybook-review-storybook-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-review-storybook-review-storybook-skill",
+      "github_url": "https://github.com/paperclipai/paperclip",
+      "blurb": "Review Paperclip stories for a feature or change using the Storybook catalog, production source, and existing browser tests. Report.",
       "stars": 103036
     },
     {
@@ -1341,35 +1365,11 @@
       "stars": 103036
     },
     {
-      "name": "maintain-verification-skill",
-      "slug": "paperclipai-maintain-verification-skill-maintain-verification-skill-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-maintain-verification-skill-maintain-verification-skill-skill",
-      "github_url": "https://github.com/paperclipai/paperclip",
-      "blurb": "Keep a project's verification skill and product/agent access maps aligned with current source and real evidence. Use for.",
-      "stars": 103036
-    },
-    {
       "name": "verify-paperclip",
       "slug": "paperclipai-verify-paperclip-verify-paperclip-skill",
       "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-verify-paperclip-verify-paperclip-skill",
       "github_url": "https://github.com/paperclipai/paperclip",
       "blurb": "Verify Paperclip from a source checkout, published npm install, or existing staging or production stack. Select the environment, data.",
-      "stars": 103036
-    },
-    {
-      "name": "prepare-paperclip-pr",
-      "slug": "paperclipai-prepare-paperclip-pr-prepare-paperclip-pr-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-prepare-paperclip-pr-prepare-paperclip-pr-skill",
-      "github_url": "https://github.com/paperclipai/paperclip",
-      "blurb": "Prepare a Paperclip branch for PR with commits, template body, and checks.",
-      "stars": 103036
-    },
-    {
-      "name": "qa-acceptance",
-      "slug": "paperclipai-qa-acceptance-qa-acceptance-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-qa-acceptance-qa-acceptance-skill",
-      "github_url": "https://github.com/paperclipai/paperclip",
-      "blurb": "Produce QA acceptance criteria and a manual validation plan for a feature change — golden path, edge cases, error states, performance.",
       "stars": 103036
     },
     {
@@ -1389,20 +1389,12 @@
       "stars": 103036
     },
     {
-      "name": "status-card-query",
-      "slug": "paperclipai-status-card-query-status-card-query-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-status-card-query-status-card-query-skill",
+      "name": "paperclip-evals",
+      "slug": "paperclipai-paperclip-evals-paperclip-evals-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/paperclipai-paperclip-evals-paperclip-evals-skill",
       "github_url": "https://github.com/paperclipai/paperclip",
-      "blurb": "Create and maintain agent-authored Paperclip status cards, or compile a prose interest prompt into bounded CompanySearchQuery objects and.",
+      "blurb": "Choose, inspect, validate, and report Paperclip Runner or Product E2E evaluations while preserving evidence, provenance, cost, and failure.",
       "stars": 103036
-    },
-    {
-      "name": "test-value",
-      "slug": "tt-a1i-test-value-test-value",
-      "plugmcp_url": "https://plugmcp.ai/skills/tt-a1i-test-value-test-value",
-      "github_url": "https://github.com/tt-a1i/archify",
-      "blurb": "Improve test value and feedback cost when auditing slow, flaky, redundant or brittle tests; choosing tests during implementation; or.",
-      "stars": 102233
     },
     {
       "name": "archify",
@@ -1410,22 +1402,6 @@
       "plugmcp_url": "https://plugmcp.ai/skills/tt-a1i-archify-archify",
       "github_url": "https://github.com/tt-a1i/archify",
       "blurb": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as.",
-      "stars": 102233
-    },
-    {
-      "name": "archify-tuning",
-      "slug": "tt-a1i-archify-tuning-archify-tuning",
-      "plugmcp_url": "https://plugmcp.ai/skills/tt-a1i-archify-tuning-archify-tuning",
-      "github_url": "https://github.com/tt-a1i/archify",
-      "blurb": "Improve Archify diagram accuracy, visual quality and complete authoring speed with fewer repairs. Use for generation experiments or.",
-      "stars": 102233
-    },
-    {
-      "name": "simplify-codebase",
-      "slug": "tt-a1i-simplify-codebase-simplify-codebase",
-      "plugmcp_url": "https://plugmcp.ai/skills/tt-a1i-simplify-codebase-simplify-codebase",
-      "github_url": "https://github.com/tt-a1i/archify",
-      "blurb": "Simplification audit or authorized codebase simplification whose stated objective is to remove accidental complexity. Use for.",
       "stars": 102233
     },
     {
@@ -1437,11 +1413,35 @@
       "stars": 102233
     },
     {
+      "name": "test-value",
+      "slug": "tt-a1i-test-value-test-value",
+      "plugmcp_url": "https://plugmcp.ai/skills/tt-a1i-test-value-test-value",
+      "github_url": "https://github.com/tt-a1i/archify",
+      "blurb": "Improve test value and feedback cost when auditing slow, flaky, redundant or brittle tests; choosing tests during implementation; or.",
+      "stars": 102233
+    },
+    {
+      "name": "archify-tuning",
+      "slug": "tt-a1i-archify-tuning-archify-tuning",
+      "plugmcp_url": "https://plugmcp.ai/skills/tt-a1i-archify-tuning-archify-tuning",
+      "github_url": "https://github.com/tt-a1i/archify",
+      "blurb": "Improve Archify diagram accuracy, visual quality and complete authoring speed with fewer repairs. Use for generation experiments or.",
+      "stars": 102233
+    },
+    {
       "name": "archify-pr",
       "slug": "tt-a1i-archify-pr-archify-pr",
       "plugmcp_url": "https://plugmcp.ai/skills/tt-a1i-archify-pr-archify-pr",
       "github_url": "https://github.com/tt-a1i/archify",
       "blurb": "Explain git branch changes, diffs, and GitHub pull requests or GitLab merge requests with visual architecture, workflow, sequence, ERD, or.",
+      "stars": 102233
+    },
+    {
+      "name": "simplify-codebase",
+      "slug": "tt-a1i-simplify-codebase-simplify-codebase",
+      "plugmcp_url": "https://plugmcp.ai/skills/tt-a1i-simplify-codebase-simplify-codebase",
+      "github_url": "https://github.com/tt-a1i/archify",
+      "blurb": "Simplification audit or authorized codebase simplification whose stated objective is to remove accidental complexity. Use for.",
       "stars": 102233
     },
     {
@@ -1477,67 +1477,11 @@
       "stars": 101191
     },
     {
-      "name": "pathfinder",
-      "slug": "thedotmack-pathfinder-pathfinder-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-pathfinder-pathfinder-skill",
-      "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Map a codebase into feature-grouped flowcharts, identify duplicated concerns across features, and propose a unified architecture. Use when.",
-      "stars": 101189
-    },
-    {
-      "name": "learn-codebase",
-      "slug": "thedotmack-learn-codebase-learn-codebase-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-learn-codebase-learn-codebase-skill",
-      "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Prime a codebase by reading every source file in full. Use when starting work on a new or unfamiliar project, or when the user asks to.",
-      "stars": 101189
-    },
-    {
-      "name": "what-the",
-      "slug": "thedotmack-what-the-what-the-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-what-the-what-the-skill",
-      "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "What the? Use when the user wants a plain-English breakdown of something technical — the who, what, where, why, and when.",
-      "stars": 101189
-    },
-    {
-      "name": "handoff",
-      "slug": "thedotmack-handoff-handoff-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-handoff-handoff-skill",
-      "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Generate a HANDOFF.md that captures goal, current state, files touched, failed attempts, and next steps — so a fresh Claude session can.",
-      "stars": 101189
-    },
-    {
       "name": "cloud-sync",
       "slug": "thedotmack-cloud-sync-cloud-sync-skill",
       "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-cloud-sync-cloud-sync-skill",
       "github_url": "https://github.com/thedotmack/claude-mem",
       "blurb": "Set up or check claude-mem cloud sync with cmem.ai Pro. Use when the user says \"set up cloud sync\", \"sync my memories\", \"cmem pro\", \"cloud.",
-      "stars": 101189
-    },
-    {
-      "name": "smart-explore",
-      "slug": "thedotmack-smart-explore-smart-explore-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-smart-explore-smart-explore-skill",
-      "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Token-optimized structural code search using tree-sitter AST parsing. Use instead of reading full files when you need to understand code.",
-      "stars": 101189
-    },
-    {
-      "name": "weekly-digests",
-      "slug": "thedotmack-weekly-digests-weekly-digests-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-weekly-digests-weekly-digests-skill",
-      "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Generate a serial week-by-week narrative digest of a project's full claude-mem timeline. Splits the timeline into per-ISO-week files, then.",
-      "stars": 101189
-    },
-    {
-      "name": "oh-my-issues",
-      "slug": "thedotmack-oh-my-issues-oh-my-issues-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-oh-my-issues-oh-my-issues-skill",
-      "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Cluster a GitHub issue backlog by root cause into a small set of plan-master issues, redirect children with a standardized comment, and.",
       "stars": 101189
     },
     {
@@ -1549,43 +1493,19 @@
       "stars": 101189
     },
     {
-      "name": "wowerpoint",
-      "slug": "thedotmack-wowerpoint-wowerpoint-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-wowerpoint-wowerpoint-skill",
+      "name": "how-it-works",
+      "slug": "thedotmack-how-it-works-how-it-works-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-how-it-works-how-it-works-skill",
       "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Turn one document into a kawaii NotebookLM slide deck. Use for \"wowerpoint this\", \"make a deck about <file>\", \"turn this report into.",
+      "blurb": "Explain how claude-mem captures observations, when memory injection kicks in, and where data lives. Use when the user asks \"how does.",
       "stars": 101189
     },
     {
-      "name": "timeline-report",
-      "slug": "thedotmack-timeline-report-timeline-report-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-timeline-report-timeline-report-skill",
+      "name": "learn-codebase",
+      "slug": "thedotmack-learn-codebase-learn-codebase-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-learn-codebase-learn-codebase-skill",
       "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Generate a \"Journey Into [Project]\" narrative report analyzing a project's entire development history from claude-mem's timeline. Use when.",
-      "stars": 101189
-    },
-    {
-      "name": "standup",
-      "slug": "thedotmack-standup-standup-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-standup-standup-skill",
-      "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Facilitate a read-only standup across git worktrees, branches, or PRs to compare changes and produce one consolidation plan.",
-      "stars": 101189
-    },
-    {
-      "name": "ccs-align",
-      "slug": "thedotmack-ccs-align-ccs-align-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-ccs-align-ccs-align-skill",
-      "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Run the CCS Align seat's hourly breathing cycle — prove the local claude-mem worker is healthy, pull needle observations through search →.",
-      "stars": 101189
-    },
-    {
-      "name": "mode-creator",
-      "slug": "thedotmack-mode-creator-mode-creator-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-mode-creator-mode-creator-skill",
-      "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Interactively create, install, activate, and verify custom claude-mem modes, including domain-specific observation types, concept tags,.",
+      "blurb": "Prime a codebase by reading every source file in full. Use when starting work on a new or unfamiliar project, or when the user asks to.",
       "stars": 101189
     },
     {
@@ -1597,11 +1517,11 @@
       "stars": 101189
     },
     {
-      "name": "design-is",
-      "slug": "thedotmack-design-is-design-is-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-design-is-design-is-skill",
+      "name": "mode-creator",
+      "slug": "thedotmack-mode-creator-mode-creator-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-mode-creator-mode-creator-skill",
       "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Audit a design against Dieter Rams' ten \"Good design is...\" principles, then hand off a /make-plan prompt for one of three outcomes — new.",
+      "blurb": "Interactively create, install, activate, and verify custom claude-mem modes, including domain-specific observation types, concept tags,.",
       "stars": 101189
     },
     {
@@ -1613,11 +1533,91 @@
       "stars": 101189
     },
     {
-      "name": "how-it-works",
-      "slug": "thedotmack-how-it-works-how-it-works-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-how-it-works-how-it-works-skill",
+      "name": "handoff",
+      "slug": "thedotmack-handoff-handoff-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-handoff-handoff-skill",
       "github_url": "https://github.com/thedotmack/claude-mem",
-      "blurb": "Explain how claude-mem captures observations, when memory injection kicks in, and where data lives. Use when the user asks \"how does.",
+      "blurb": "Generate a HANDOFF.md that captures goal, current state, files touched, failed attempts, and next steps — so a fresh Claude session can.",
+      "stars": 101189
+    },
+    {
+      "name": "design-is",
+      "slug": "thedotmack-design-is-design-is-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-design-is-design-is-skill",
+      "github_url": "https://github.com/thedotmack/claude-mem",
+      "blurb": "Audit a design against Dieter Rams' ten \"Good design is...\" principles, then hand off a /make-plan prompt for one of three outcomes — new.",
+      "stars": 101189
+    },
+    {
+      "name": "ccs-align",
+      "slug": "thedotmack-ccs-align-ccs-align-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-ccs-align-ccs-align-skill",
+      "github_url": "https://github.com/thedotmack/claude-mem",
+      "blurb": "Run the CCS Align seat's hourly breathing cycle — prove the local claude-mem worker is healthy, pull needle observations through search →.",
+      "stars": 101189
+    },
+    {
+      "name": "smart-explore",
+      "slug": "thedotmack-smart-explore-smart-explore-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-smart-explore-smart-explore-skill",
+      "github_url": "https://github.com/thedotmack/claude-mem",
+      "blurb": "Token-optimized structural code search using tree-sitter AST parsing. Use instead of reading full files when you need to understand code.",
+      "stars": 101189
+    },
+    {
+      "name": "standup",
+      "slug": "thedotmack-standup-standup-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-standup-standup-skill",
+      "github_url": "https://github.com/thedotmack/claude-mem",
+      "blurb": "Facilitate a read-only standup across git worktrees, branches, or PRs to compare changes and produce one consolidation plan.",
+      "stars": 101189
+    },
+    {
+      "name": "what-the",
+      "slug": "thedotmack-what-the-what-the-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-what-the-what-the-skill",
+      "github_url": "https://github.com/thedotmack/claude-mem",
+      "blurb": "What the? Use when the user wants a plain-English breakdown of something technical — the who, what, where, why, and when.",
+      "stars": 101189
+    },
+    {
+      "name": "timeline-report",
+      "slug": "thedotmack-timeline-report-timeline-report-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-timeline-report-timeline-report-skill",
+      "github_url": "https://github.com/thedotmack/claude-mem",
+      "blurb": "Generate a \"Journey Into [Project]\" narrative report analyzing a project's entire development history from claude-mem's timeline. Use when.",
+      "stars": 101189
+    },
+    {
+      "name": "oh-my-issues",
+      "slug": "thedotmack-oh-my-issues-oh-my-issues-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-oh-my-issues-oh-my-issues-skill",
+      "github_url": "https://github.com/thedotmack/claude-mem",
+      "blurb": "Cluster a GitHub issue backlog by root cause into a small set of plan-master issues, redirect children with a standardized comment, and.",
+      "stars": 101189
+    },
+    {
+      "name": "pathfinder",
+      "slug": "thedotmack-pathfinder-pathfinder-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-pathfinder-pathfinder-skill",
+      "github_url": "https://github.com/thedotmack/claude-mem",
+      "blurb": "Map a codebase into feature-grouped flowcharts, identify duplicated concerns across features, and propose a unified architecture. Use when.",
+      "stars": 101189
+    },
+    {
+      "name": "wowerpoint",
+      "slug": "thedotmack-wowerpoint-wowerpoint-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-wowerpoint-wowerpoint-skill",
+      "github_url": "https://github.com/thedotmack/claude-mem",
+      "blurb": "Turn one document into a kawaii NotebookLM slide deck. Use for \"wowerpoint this\", \"make a deck about <file>\", \"turn this report into.",
+      "stars": 101189
+    },
+    {
+      "name": "weekly-digests",
+      "slug": "thedotmack-weekly-digests-weekly-digests-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/thedotmack-weekly-digests-weekly-digests-skill",
+      "github_url": "https://github.com/thedotmack/claude-mem",
+      "blurb": "Generate a serial week-by-week narrative digest of a project's full claude-mem timeline. Splits the timeline into per-ISO-week files, then.",
       "stars": 101189
     },
     {
@@ -1626,7 +1626,7 @@
       "plugmcp_url": "https://plugmcp.ai/skills/browser-use-browser-use",
       "github_url": "https://github.com/browser-use/browser-use",
       "blurb": "Direct browser control via CDP for web interaction: automation, scraping, testing, screenshots, and site/app work. Also covers hosted.",
-      "stars": 100670
+      "stars": 100723
     },
     {
       "name": "taste-skill",
@@ -1637,27 +1637,11 @@
       "stars": 97876
     },
     {
-      "name": "industrial-brutalist-ui",
-      "slug": "leonxlnx-industrial-brutalist-ui-brutalist-skill-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-industrial-brutalist-ui-brutalist-skill-skill",
+      "name": "image-to-code",
+      "slug": "leonxlnx-image-to-code-image-to-code-skill-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-image-to-code-image-to-code-skill-skill",
       "github_url": "https://github.com/Leonxlnx/taste-skill",
-      "blurb": "Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type scale contrast,.",
-      "stars": 97873
-    },
-    {
-      "name": "design-taste-frontend-v1",
-      "slug": "leonxlnx-design-taste-frontend-v1-taste-skill-v1-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-design-taste-frontend-v1-taste-skill-v1-skill",
-      "github_url": "https://github.com/Leonxlnx/taste-skill",
-      "blurb": "The original v1 taste-skill, preserved for projects depending on its exact behavior. The current default is `design-taste-frontend` (v2),.",
-      "stars": 97873
-    },
-    {
-      "name": "gpt-taste",
-      "slug": "leonxlnx-gpt-taste-gpt-tasteskill-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-gpt-taste-gpt-tasteskill-skill",
-      "github_url": "https://github.com/Leonxlnx/taste-skill",
-      "blurb": "Elite UX/UI & Advanced GSAP Motion Engineer. Enforces Python-driven true randomization for layout variance, strict AIDA page structure,.",
+      "blurb": "Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply.",
       "stars": 97873
     },
     {
@@ -1677,27 +1661,27 @@
       "stars": 97873
     },
     {
-      "name": "redesign-existing-projects",
-      "slug": "leonxlnx-redesign-existing-projects-redesign-skill-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-redesign-existing-projects-redesign-skill-skill",
+      "name": "imagegen-frontend-mobile",
+      "slug": "leonxlnx-imagegen-frontend-mobile-imagegen-frontend-mobile-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-imagegen-frontend-mobile-imagegen-frontend-mobile-skill",
       "github_url": "https://github.com/Leonxlnx/taste-skill",
-      "blurb": "Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and applies high-end design.",
+      "blurb": "Elite mobile app image-generation skill for creating premium, app-native screen concepts and flows. Designed for iOS, Android, and.",
       "stars": 97873
     },
     {
-      "name": "minimalist-ui",
-      "slug": "leonxlnx-minimalist-ui-minimalist-skill-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-minimalist-ui-minimalist-skill-skill",
+      "name": "gpt-taste",
+      "slug": "leonxlnx-gpt-taste-gpt-tasteskill-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-gpt-taste-gpt-tasteskill-skill",
       "github_url": "https://github.com/Leonxlnx/taste-skill",
-      "blurb": "Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gradients, no heavy.",
+      "blurb": "Elite UX/UI & Advanced GSAP Motion Engineer. Enforces Python-driven true randomization for layout variance, strict AIDA page structure,.",
       "stars": 97873
     },
     {
-      "name": "image-to-code",
-      "slug": "leonxlnx-image-to-code-image-to-code-skill-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-image-to-code-image-to-code-skill-skill",
+      "name": "design-taste-frontend-v1",
+      "slug": "leonxlnx-design-taste-frontend-v1-taste-skill-v1-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-design-taste-frontend-v1-taste-skill-v1-skill",
       "github_url": "https://github.com/Leonxlnx/taste-skill",
-      "blurb": "Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply.",
+      "blurb": "The original v1 taste-skill, preserved for projects depending on its exact behavior. The current default is `design-taste-frontend` (v2),.",
       "stars": 97873
     },
     {
@@ -1709,27 +1693,11 @@
       "stars": 97873
     },
     {
-      "name": "stitch-design-taste",
-      "slug": "leonxlnx-stitch-design-taste-stitch-skill-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-stitch-design-taste-stitch-skill-skill",
+      "name": "industrial-brutalist-ui",
+      "slug": "leonxlnx-industrial-brutalist-ui-brutalist-skill-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-industrial-brutalist-ui-brutalist-skill-skill",
       "github_url": "https://github.com/Leonxlnx/taste-skill",
-      "blurb": "Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards —.",
-      "stars": 97873
-    },
-    {
-      "name": "full-output-enforcement",
-      "slug": "leonxlnx-full-output-enforcement-output-skill-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-full-output-enforcement-output-skill-skill",
-      "github_url": "https://github.com/Leonxlnx/taste-skill",
-      "blurb": "Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles token-limit splits.",
-      "stars": 97873
-    },
-    {
-      "name": "imagegen-frontend-mobile",
-      "slug": "leonxlnx-imagegen-frontend-mobile-imagegen-frontend-mobile-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-imagegen-frontend-mobile-imagegen-frontend-mobile-skill",
-      "github_url": "https://github.com/Leonxlnx/taste-skill",
-      "blurb": "Elite mobile app image-generation skill for creating premium, app-native screen concepts and flows. Designed for iOS, Android, and.",
+      "blurb": "Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type scale contrast,.",
       "stars": 97873
     },
     {
@@ -1741,51 +1709,43 @@
       "stars": 97873
     },
     {
-      "name": "seam-craft",
-      "slug": "heygen-com-seam-craft-seam-craft-2",
-      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-seam-craft-seam-craft-2",
-      "github_url": "https://github.com/heygen-com/hyperframes",
-      "blurb": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite.",
-      "stars": 94267
+      "name": "full-output-enforcement",
+      "slug": "leonxlnx-full-output-enforcement-output-skill-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-full-output-enforcement-output-skill-skill",
+      "github_url": "https://github.com/Leonxlnx/taste-skill",
+      "blurb": "Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles token-limit splits.",
+      "stars": 97873
     },
     {
-      "name": "cut-the-curve",
-      "slug": "heygen-com-cut-the-curve-cut-the-curve",
-      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-cut-the-curve-cut-the-curve",
-      "github_url": "https://github.com/heygen-com/hyperframes",
-      "blurb": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut).",
-      "stars": 94267
+      "name": "stitch-design-taste",
+      "slug": "leonxlnx-stitch-design-taste-stitch-skill-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-stitch-design-taste-stitch-skill-skill",
+      "github_url": "https://github.com/Leonxlnx/taste-skill",
+      "blurb": "Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards —.",
+      "stars": 97873
     },
     {
-      "name": "cuboid-carousel",
-      "slug": "heygen-com-cuboid-carousel-cuboid-carousel-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-cuboid-carousel-cuboid-carousel-skill",
-      "github_url": "https://github.com/heygen-com/hyperframes",
-      "blurb": "A chain of bevelled cuboids rides a travelling wave as a content carousel. HyperFrames block, 1920×1080, 6.666666666666667s, 40 variables.",
-      "stars": 94267
+      "name": "minimalist-ui",
+      "slug": "leonxlnx-minimalist-ui-minimalist-skill-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-minimalist-ui-minimalist-skill-skill",
+      "github_url": "https://github.com/Leonxlnx/taste-skill",
+      "blurb": "Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gradients, no heavy.",
+      "stars": 97873
     },
     {
-      "name": "captions-overlay",
-      "slug": "heygen-com-captions-overlay-captions-overlay",
-      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-captions-overlay-captions-overlay",
-      "github_url": "https://github.com/heygen-com/hyperframes",
-      "blurb": "Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY.",
-      "stars": 94267
+      "name": "redesign-existing-projects",
+      "slug": "leonxlnx-redesign-existing-projects-redesign-skill-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/leonxlnx-redesign-existing-projects-redesign-skill-skill",
+      "github_url": "https://github.com/Leonxlnx/taste-skill",
+      "blurb": "Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and applies high-end design.",
+      "stars": 97873
     },
     {
-      "name": "wireframe-portal-title",
-      "slug": "heygen-com-wireframe-portal-title-wireframe-portal-title-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-wireframe-portal-title-wireframe-portal-title-skill",
+      "name": "motion-doctrine",
+      "slug": "heygen-com-motion-doctrine-motion-doctrine",
+      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-motion-doctrine-motion-doctrine",
       "github_url": "https://github.com/heygen-com/hyperframes",
-      "blurb": "A wireframe portal bursts open, the title comes through, then its letters swap into a second phrase. HyperFrames block, 1920×1080, 8s, 9.",
-      "stars": 94267
-    },
-    {
-      "name": "code-slice-hero",
-      "slug": "heygen-com-code-slice-hero-code-slice-hero-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-code-slice-hero-code-slice-hero-skill",
-      "github_url": "https://github.com/heygen-com/hyperframes",
-      "blurb": "A tiled headline surface flips cell by cell under a sweeping depth field to reveal the rear headline. HyperFrames block, 1920×1080, 8s, 18.",
+      "blurb": "GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel.",
       "stars": 94267
     },
     {
@@ -1797,11 +1757,11 @@
       "stars": 94267
     },
     {
-      "name": "seam-craft",
-      "slug": "heygen-com-seam-craft-seam-craft",
-      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-seam-craft-seam-craft",
+      "name": "cuboid-carousel",
+      "slug": "heygen-com-cuboid-carousel-cuboid-carousel-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-cuboid-carousel-cuboid-carousel-skill",
       "github_url": "https://github.com/heygen-com/hyperframes",
-      "blurb": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite.",
+      "blurb": "A chain of bevelled cuboids rides a travelling wave as a content carousel. HyperFrames block, 1920×1080, 6.666666666666667s, 40 variables.",
       "stars": 94267
     },
     {
@@ -1813,59 +1773,35 @@
       "stars": 94267
     },
     {
-      "name": "captions-overlay",
-      "slug": "heygen-com-captions-overlay-captions-overlay-2",
-      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-captions-overlay-captions-overlay-2",
+      "name": "code-slice-hero",
+      "slug": "heygen-com-code-slice-hero-code-slice-hero-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-code-slice-hero-code-slice-hero-skill",
       "github_url": "https://github.com/heygen-com/hyperframes",
-      "blurb": "Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY.",
+      "blurb": "A tiled headline surface flips cell by cell under a sweeping depth field to reveal the rear headline. HyperFrames block, 1920×1080, 8s, 18.",
       "stars": 94267
     },
     {
-      "name": "hyperframes",
-      "slug": "heygen-com-hyperframes-registry-pinned-command-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-hyperframes-registry-pinned-command-skill",
+      "name": "cut-the-curve",
+      "slug": "heygen-com-cut-the-curve-cut-the-curve",
+      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-cut-the-curve-cut-the-curve",
       "github_url": "https://github.com/heygen-com/hyperframes",
-      "blurb": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write.",
+      "blurb": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut).",
       "stars": 94267
     },
     {
-      "name": "glass-shard-title",
-      "slug": "heygen-com-glass-shard-title-glass-shard-title-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-glass-shard-title-glass-shard-title-skill",
+      "name": "seam-craft",
+      "slug": "heygen-com-seam-craft-seam-craft-2",
+      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-seam-craft-seam-craft-2",
       "github_url": "https://github.com/heygen-com/hyperframes",
-      "blurb": "Glass shards fly in through fog and tile themselves into the headline. HyperFrames block, 1920×1080, 12.16s, 19 variables.",
+      "blurb": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite.",
       "stars": 94267
     },
     {
-      "name": "motion-doctrine",
-      "slug": "heygen-com-motion-doctrine-motion-doctrine",
-      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-motion-doctrine-motion-doctrine",
+      "name": "frost-sequence-camera-orbit",
+      "slug": "heygen-com-frost-sequence-camera-orbit-frost-sequence-camera-orbit-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-frost-sequence-camera-orbit-frost-sequence-camera-orbit-skill",
       "github_url": "https://github.com/heygen-com/hyperframes",
-      "blurb": "GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel.",
-      "stars": 94267
-    },
-    {
-      "name": "changelog-video",
-      "slug": "heygen-com-changelog-video-changelog-video-2",
-      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-changelog-video-changelog-video-2",
-      "github_url": "https://github.com/heygen-com/hyperframes",
-      "blurb": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI.",
-      "stars": 94267
-    },
-    {
-      "name": "orbit-card",
-      "slug": "heygen-com-orbit-card-orbit-card-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-orbit-card-orbit-card-skill",
-      "github_url": "https://github.com/heygen-com/hyperframes",
-      "blurb": "A single feature card orbits a dot sphere on approved Blender camera motion. HyperFrames block, 1920×1080, 10s, 4 variables.",
-      "stars": 94267
-    },
-    {
-      "name": "changelog-video",
-      "slug": "heygen-com-changelog-video-changelog-video",
-      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-changelog-video-changelog-video",
-      "github_url": "https://github.com/heygen-com/hyperframes",
-      "blurb": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI.",
+      "blurb": "An orbiting camera follows an ice logo as it breaks apart, reforms into two text moments, and fades. HyperFrames block, 1920×1080, 22.5s,.",
       "stars": 94267
     },
     {
@@ -1877,11 +1813,83 @@
       "stars": 94267
     },
     {
+      "name": "captions-overlay",
+      "slug": "heygen-com-captions-overlay-captions-overlay-2",
+      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-captions-overlay-captions-overlay-2",
+      "github_url": "https://github.com/heygen-com/hyperframes",
+      "blurb": "Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY.",
+      "stars": 94267
+    },
+    {
+      "name": "changelog-video",
+      "slug": "heygen-com-changelog-video-changelog-video-2",
+      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-changelog-video-changelog-video-2",
+      "github_url": "https://github.com/heygen-com/hyperframes",
+      "blurb": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI.",
+      "stars": 94267
+    },
+    {
+      "name": "glass-shard-title",
+      "slug": "heygen-com-glass-shard-title-glass-shard-title-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-glass-shard-title-glass-shard-title-skill",
+      "github_url": "https://github.com/heygen-com/hyperframes",
+      "blurb": "Glass shards fly in through fog and tile themselves into the headline. HyperFrames block, 1920×1080, 12.16s, 19 variables.",
+      "stars": 94267
+    },
+    {
+      "name": "hyperframes",
+      "slug": "heygen-com-hyperframes-registry-pinned-command-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-hyperframes-registry-pinned-command-skill",
+      "github_url": "https://github.com/heygen-com/hyperframes",
+      "blurb": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write.",
+      "stars": 94267
+    },
+    {
+      "name": "orbit-card",
+      "slug": "heygen-com-orbit-card-orbit-card-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-orbit-card-orbit-card-skill",
+      "github_url": "https://github.com/heygen-com/hyperframes",
+      "blurb": "A single feature card orbits a dot sphere on approved Blender camera motion. HyperFrames block, 1920×1080, 10s, 4 variables.",
+      "stars": 94267
+    },
+    {
+      "name": "seam-craft",
+      "slug": "heygen-com-seam-craft-seam-craft",
+      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-seam-craft-seam-craft",
+      "github_url": "https://github.com/heygen-com/hyperframes",
+      "blurb": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite.",
+      "stars": 94267
+    },
+    {
       "name": "oversized-cursor",
       "slug": "heygen-com-oversized-cursor-oversized-cursor-2",
       "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-oversized-cursor-oversized-cursor-2",
       "github_url": "https://github.com/heygen-com/hyperframes",
       "blurb": "House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led.",
+      "stars": 94267
+    },
+    {
+      "name": "captions-overlay",
+      "slug": "heygen-com-captions-overlay-captions-overlay",
+      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-captions-overlay-captions-overlay",
+      "github_url": "https://github.com/heygen-com/hyperframes",
+      "blurb": "Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY.",
+      "stars": 94267
+    },
+    {
+      "name": "changelog-video",
+      "slug": "heygen-com-changelog-video-changelog-video",
+      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-changelog-video-changelog-video",
+      "github_url": "https://github.com/heygen-com/hyperframes",
+      "blurb": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI.",
+      "stars": 94267
+    },
+    {
+      "name": "wireframe-portal-title",
+      "slug": "heygen-com-wireframe-portal-title-wireframe-portal-title-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-wireframe-portal-title-wireframe-portal-title-skill",
+      "github_url": "https://github.com/heygen-com/hyperframes",
+      "blurb": "A wireframe portal bursts open, the title comes through, then its letters swap into a second phrase. HyperFrames block, 1920×1080, 8s, 9.",
       "stars": 94267
     },
     {
@@ -1893,12 +1901,12 @@
       "stars": 94267
     },
     {
-      "name": "frost-sequence-camera-orbit",
-      "slug": "heygen-com-frost-sequence-camera-orbit-frost-sequence-camera-orbit-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/heygen-com-frost-sequence-camera-orbit-frost-sequence-camera-orbit-skill",
-      "github_url": "https://github.com/heygen-com/hyperframes",
-      "blurb": "An orbiting camera follows an ice logo as it breaks apart, reforms into two text moments, and fades. HyperFrames block, 1920×1080, 22.5s,.",
-      "stars": 94267
+      "name": "understand-diff",
+      "slug": "egonex-ai-understand-diff-understand-diff",
+      "plugmcp_url": "https://plugmcp.ai/skills/egonex-ai-understand-diff-understand-diff",
+      "github_url": "https://github.com/Egonex-AI/Understand-Anything",
+      "blurb": "Use when you need to analyze git diffs or pull requests to understand what changed, affected components, and risks",
+      "stars": 94193
     },
     {
       "name": "understand-chat",
@@ -1917,11 +1925,11 @@
       "stars": 94193
     },
     {
-      "name": "understand-figma",
-      "slug": "egonex-ai-understand-figma-understand-figma",
-      "plugmcp_url": "https://plugmcp.ai/skills/egonex-ai-understand-figma-understand-figma",
+      "name": "understand-explain",
+      "slug": "egonex-ai-understand-explain-understand-explain",
+      "plugmcp_url": "https://plugmcp.ai/skills/egonex-ai-understand-explain-understand-explain",
       "github_url": "https://github.com/Egonex-AI/Understand-Anything",
-      "blurb": "Analyze a Figma file via the Figma REST API and generate an interactive design knowledge graph (pages, screens, components, component.",
+      "blurb": "Use when you need a deep-dive explanation of a specific file, function, or module in the codebase",
       "stars": 94193
     },
     {
@@ -1941,30 +1949,6 @@
       "stars": 94193
     },
     {
-      "name": "understand-domain",
-      "slug": "egonex-ai-understand-domain-understand-domain",
-      "plugmcp_url": "https://plugmcp.ai/skills/egonex-ai-understand-domain-understand-domain",
-      "github_url": "https://github.com/Egonex-AI/Understand-Anything",
-      "blurb": "Extract business domain knowledge from a codebase and generate an interactive domain flow graph. Works standalone (lightweight scan) or.",
-      "stars": 94193
-    },
-    {
-      "name": "understand-explain",
-      "slug": "egonex-ai-understand-explain-understand-explain",
-      "plugmcp_url": "https://plugmcp.ai/skills/egonex-ai-understand-explain-understand-explain",
-      "github_url": "https://github.com/Egonex-AI/Understand-Anything",
-      "blurb": "Use when you need a deep-dive explanation of a specific file, function, or module in the codebase",
-      "stars": 94193
-    },
-    {
-      "name": "understand-diff",
-      "slug": "egonex-ai-understand-diff-understand-diff",
-      "plugmcp_url": "https://plugmcp.ai/skills/egonex-ai-understand-diff-understand-diff",
-      "github_url": "https://github.com/Egonex-AI/Understand-Anything",
-      "blurb": "Use when you need to analyze git diffs or pull requests to understand what changed, affected components, and risks",
-      "stars": 94193
-    },
-    {
       "name": "understand",
       "slug": "egonex-ai-understand-understand",
       "plugmcp_url": "https://plugmcp.ai/skills/egonex-ai-understand-understand",
@@ -1973,12 +1957,28 @@
       "stars": 94193
     },
     {
+      "name": "understand-domain",
+      "slug": "egonex-ai-understand-domain-understand-domain",
+      "plugmcp_url": "https://plugmcp.ai/skills/egonex-ai-understand-domain-understand-domain",
+      "github_url": "https://github.com/Egonex-AI/Understand-Anything",
+      "blurb": "Extract business domain knowledge from a codebase and generate an interactive domain flow graph. Works standalone (lightweight scan) or.",
+      "stars": 94193
+    },
+    {
+      "name": "understand-figma",
+      "slug": "egonex-ai-understand-figma-understand-figma",
+      "plugmcp_url": "https://plugmcp.ai/skills/egonex-ai-understand-figma-understand-figma",
+      "github_url": "https://github.com/Egonex-AI/Understand-Anything",
+      "blurb": "Analyze a Figma file via the Figma REST API and generate an interactive design knowledge graph (pages, screens, components, component.",
+      "stars": 94193
+    },
+    {
       "name": "internal-comms",
       "slug": "anthropics-internal-comms",
       "plugmcp_url": "https://plugmcp.ai/skills/anthropics-internal-comms",
       "github_url": "https://github.com/anthropics/skills",
       "blurb": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should.",
-      "stars": 91647
+      "stars": 92072
     },
     {
       "name": "Understand-Anything",
@@ -1989,11 +1989,11 @@
       "stars": 86585
     },
     {
-      "name": "career-ops-plugin-notion",
-      "slug": "career-ops-hq-career-ops-plugin-notion-notion-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-plugin-notion-notion-skill",
+      "name": "career-ops",
+      "slug": "career-ops-hq-career-ops-career-ops-2",
+      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-career-ops-2",
       "github_url": "https://github.com/career-ops-hq/career-ops",
-      "blurb": "How to mirror the career-ops tracker to a Notion database and read records back as job leads.",
+      "blurb": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or.",
       "stars": 85998
     },
     {
@@ -2013,51 +2013,11 @@
       "stars": 85998
     },
     {
-      "name": "career-ops",
-      "slug": "career-ops-hq-career-ops-career-ops-10",
-      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-career-ops-10",
-      "github_url": "https://github.com/career-ops-hq/career-ops",
-      "blurb": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or.",
-      "stars": 85998
-    },
-    {
-      "name": "career-ops",
-      "slug": "career-ops-hq-career-ops-career-ops",
-      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-career-ops",
-      "github_url": "https://github.com/career-ops-hq/career-ops",
-      "blurb": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or.",
-      "stars": 85998
-    },
-    {
-      "name": "career-ops",
-      "slug": "career-ops-hq-career-ops-career-ops-4",
-      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-career-ops-4",
-      "github_url": "https://github.com/career-ops-hq/career-ops",
-      "blurb": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or.",
-      "stars": 85998
-    },
-    {
-      "name": "career-ops",
-      "slug": "career-ops-hq-career-ops-career-ops-2",
-      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-career-ops-2",
-      "github_url": "https://github.com/career-ops-hq/career-ops",
-      "blurb": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or.",
-      "stars": 85998
-    },
-    {
       "name": "career-ops-plugin-apify",
       "slug": "career-ops-hq-career-ops-plugin-apify-apify",
       "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-plugin-apify-apify",
       "github_url": "https://github.com/career-ops-hq/career-ops",
       "blurb": "How to scan a job source through an Apify actor as a keyed provider.",
-      "stars": 85998
-    },
-    {
-      "name": "career-ops",
-      "slug": "career-ops-hq-career-ops-career-ops-8",
-      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-career-ops-8",
-      "github_url": "https://github.com/career-ops-hq/career-ops",
-      "blurb": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or.",
       "stars": 85998
     },
     {
@@ -2070,16 +2030,8 @@
     },
     {
       "name": "career-ops",
-      "slug": "career-ops-hq-career-ops-career-ops-9",
-      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-career-ops-9",
-      "github_url": "https://github.com/career-ops-hq/career-ops",
-      "blurb": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or.",
-      "stars": 85998
-    },
-    {
-      "name": "career-ops",
-      "slug": "career-ops-hq-career-ops-career-ops-11",
-      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-career-ops-11",
+      "slug": "career-ops-hq-career-ops-career-ops-10",
+      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-career-ops-10",
       "github_url": "https://github.com/career-ops-hq/career-ops",
       "blurb": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or.",
       "stars": 85998
@@ -2094,8 +2046,24 @@
     },
     {
       "name": "career-ops",
-      "slug": "career-ops-hq-career-ops-career-ops-3",
-      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-career-ops-3",
+      "slug": "career-ops-hq-career-ops-career-ops-11",
+      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-career-ops-11",
+      "github_url": "https://github.com/career-ops-hq/career-ops",
+      "blurb": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or.",
+      "stars": 85998
+    },
+    {
+      "name": "career-ops",
+      "slug": "career-ops-hq-career-ops-career-ops-9",
+      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-career-ops-9",
+      "github_url": "https://github.com/career-ops-hq/career-ops",
+      "blurb": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or.",
+      "stars": 85998
+    },
+    {
+      "name": "career-ops",
+      "slug": "career-ops-hq-career-ops-career-ops-4",
+      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-career-ops-4",
       "github_url": "https://github.com/career-ops-hq/career-ops",
       "blurb": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or.",
       "stars": 85998
@@ -2109,12 +2077,44 @@
       "stars": 85998
     },
     {
+      "name": "career-ops",
+      "slug": "career-ops-hq-career-ops-career-ops",
+      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-career-ops",
+      "github_url": "https://github.com/career-ops-hq/career-ops",
+      "blurb": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or.",
+      "stars": 85998
+    },
+    {
+      "name": "career-ops-plugin-notion",
+      "slug": "career-ops-hq-career-ops-plugin-notion-notion-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-plugin-notion-notion-skill",
+      "github_url": "https://github.com/career-ops-hq/career-ops",
+      "blurb": "How to mirror the career-ops tracker to a Notion database and read records back as job leads.",
+      "stars": 85998
+    },
+    {
+      "name": "career-ops",
+      "slug": "career-ops-hq-career-ops-career-ops-3",
+      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-career-ops-3",
+      "github_url": "https://github.com/career-ops-hq/career-ops",
+      "blurb": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or.",
+      "stars": 85998
+    },
+    {
+      "name": "career-ops",
+      "slug": "career-ops-hq-career-ops-career-ops-8",
+      "plugmcp_url": "https://plugmcp.ai/skills/career-ops-hq-career-ops-career-ops-8",
+      "github_url": "https://github.com/career-ops-hq/career-ops",
+      "blurb": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or.",
+      "stars": 85998
+    },
+    {
       "name": "browser-act-skill-forge",
       "slug": "browser-act-browser-act-skill-forge",
       "plugmcp_url": "https://plugmcp.ai/skills/browser-act-browser-act-skill-forge",
       "github_url": "https://github.com/browser-act/skills",
       "blurb": "Forges reusable Skill packages (SKILL.md + scripts) from website exploration via browser-act — no re-exploration later. Use when: user.",
-      "stars": 85245
+      "stars": 85247
     },
     {
       "name": "archify",
@@ -2125,67 +2125,19 @@
       "stars": 84372
     },
     {
+      "name": "browser-testing-with-devtools",
+      "slug": "addyosmani-browser-testing-with-devtools",
+      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-browser-testing-with-devtools",
+      "github_url": "https://github.com/addyosmani/agent-skills",
+      "blurb": "Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when you need to.",
+      "stars": 80946
+    },
+    {
       "name": "accredible-certificates-automation",
       "slug": "composiohq-accredible-certificates-automation-accredible-certificates-automation",
       "plugmcp_url": "https://plugmcp.ai/skills/composiohq-accredible-certificates-automation-accredible-certificates-automation",
       "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "blurb": "Automate Accredible Certificates tasks via Rube MCP (Composio). Always search tools first for current schemas.",
-      "stars": 80816
-    },
-    {
-      "name": "competitive-ads-extractor",
-      "slug": "composiohq-competitive-ads-extractor-competitive-ads-extractor",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-competitive-ads-extractor-competitive-ads-extractor",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Extracts and analyzes competitors' ads from ad libraries (Facebook, LinkedIn, etc.) to understand what messaging, problems, and creative.",
-      "stars": 80816
-    },
-    {
-      "name": "adobe-automation",
-      "slug": "composiohq-adobe-automation-adobe-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-adobe-automation-adobe-automation-skill",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Adobe tasks via Rube MCP (Composio). Always search tools first for current schemas.",
-      "stars": 80816
-    },
-    {
-      "name": "canvas-design",
-      "slug": "composiohq-canvas-design-canvas-design",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-canvas-design-canvas-design",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a.",
-      "stars": 80816
-    },
-    {
-      "name": "brand-guidelines",
-      "slug": "composiohq-brand-guidelines-brand-guidelines",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-brand-guidelines-brand-guidelines",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel..",
-      "stars": 80816
-    },
-    {
-      "name": "adrapid-automation",
-      "slug": "composiohq-adrapid-automation-adrapid-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-adrapid-automation-adrapid-automation-skill",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Adrapid tasks via Rube MCP (Composio). Always search tools first for current schemas.",
-      "stars": 80816
-    },
-    {
-      "name": "changelog-generator",
-      "slug": "composiohq-changelog-generator-changelog-generator",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-changelog-generator-changelog-generator",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming.",
-      "stars": 80816
-    },
-    {
-      "name": "acculynx-automation",
-      "slug": "composiohq-acculynx-automation-acculynx-automation",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-acculynx-automation-acculynx-automation",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Acculynx tasks via Rube MCP (Composio). Always search tools first for current schemas.",
       "stars": 80816
     },
     {
@@ -2197,11 +2149,131 @@
       "stars": 80816
     },
     {
+      "name": "addresszen-automation",
+      "slug": "composiohq-addresszen-automation-addresszen-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-addresszen-automation-addresszen-automation-skill",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automate Addresszen tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "stars": 80816
+    },
+    {
+      "name": "competitive-ads-extractor",
+      "slug": "composiohq-competitive-ads-extractor-competitive-ads-extractor",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-competitive-ads-extractor-competitive-ads-extractor",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Extracts and analyzes competitors' ads from ad libraries (Facebook, LinkedIn, etc.) to understand what messaging, problems, and creative.",
+      "stars": 80816
+    },
+    {
+      "name": "changelog-generator",
+      "slug": "composiohq-changelog-generator-changelog-generator",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-changelog-generator-changelog-generator",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming.",
+      "stars": 80816
+    },
+    {
+      "name": "adrapid-automation",
+      "slug": "composiohq-adrapid-automation-adrapid-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-adrapid-automation-adrapid-automation-skill",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automate Adrapid tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "stars": 80816
+    },
+    {
+      "name": "canvas-design",
+      "slug": "composiohq-canvas-design-canvas-design",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-canvas-design-canvas-design",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a.",
+      "stars": 80816
+    },
+    {
+      "name": "aero-workflow-automation",
+      "slug": "composiohq-aero-workflow-automation-aero-workflow-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-aero-workflow-automation-aero-workflow-automation-skill",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automate Aero Workflow tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "stars": 80816
+    },
+    {
+      "name": "-21risk-automation",
+      "slug": "composiohq--21risk-automation--21risk-automation",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq--21risk-automation--21risk-automation",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automate 21risk tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "stars": 80816
+    },
+    {
+      "name": "abuselpdb-automation",
+      "slug": "composiohq-abuselpdb-automation-abuselpdb-automation",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-abuselpdb-automation-abuselpdb-automation",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automate Abuselpdb tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "stars": 80816
+    },
+    {
+      "name": "acculynx-automation",
+      "slug": "composiohq-acculynx-automation-acculynx-automation",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-acculynx-automation-acculynx-automation",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automate Acculynx tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "stars": 80816
+    },
+    {
+      "name": "artifacts-builder",
+      "slug": "composiohq-artifacts-builder-artifacts-builder",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-artifacts-builder-artifacts-builder",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind.",
+      "stars": 80816
+    },
+    {
+      "name": "adyntel-automation",
+      "slug": "composiohq-adyntel-automation-adyntel-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-adyntel-automation-adyntel-automation-skill",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automate Adyntel tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "stars": 80816
+    },
+    {
+      "name": "active-campaign-automation",
+      "slug": "composiohq-active-campaign-automation-active-campaign-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-active-campaign-automation-active-campaign-automation-skill",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automate ActiveCampaign tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "stars": 80816
+    },
+    {
+      "name": "adobe-automation",
+      "slug": "composiohq-adobe-automation-adobe-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-adobe-automation-adobe-automation-skill",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automate Adobe tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "stars": 80816
+    },
+    {
+      "name": "accelo-automation",
+      "slug": "composiohq-accelo-automation-accelo-automation",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-accelo-automation-accelo-automation",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automate Accelo tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "stars": 80816
+    },
+    {
       "name": "ably-automation",
       "slug": "composiohq-ably-automation-ably-automation",
       "plugmcp_url": "https://plugmcp.ai/skills/composiohq-ably-automation-ably-automation",
       "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "blurb": "Automate Ably tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "stars": 80816
+    },
+    {
+      "name": "brand-guidelines",
+      "slug": "composiohq-brand-guidelines-brand-guidelines",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-brand-guidelines-brand-guidelines",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel..",
       "stars": 80816
     },
     {
@@ -2221,84 +2293,12 @@
       "stars": 80816
     },
     {
-      "name": "addresszen-automation",
-      "slug": "composiohq-addresszen-automation-addresszen-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-addresszen-automation-addresszen-automation-skill",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Addresszen tasks via Rube MCP (Composio). Always search tools first for current schemas.",
-      "stars": 80816
-    },
-    {
-      "name": "artifacts-builder",
-      "slug": "composiohq-artifacts-builder-artifacts-builder",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-artifacts-builder-artifacts-builder",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind.",
-      "stars": 80816
-    },
-    {
-      "name": "-21risk-automation",
-      "slug": "composiohq--21risk-automation--21risk-automation",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq--21risk-automation--21risk-automation",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate 21risk tasks via Rube MCP (Composio). Always search tools first for current schemas.",
-      "stars": 80816
-    },
-    {
-      "name": "accelo-automation",
-      "slug": "composiohq-accelo-automation-accelo-automation",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-accelo-automation-accelo-automation",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Accelo tasks via Rube MCP (Composio). Always search tools first for current schemas.",
-      "stars": 80816
-    },
-    {
-      "name": "adyntel-automation",
-      "slug": "composiohq-adyntel-automation-adyntel-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-adyntel-automation-adyntel-automation-skill",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Adyntel tasks via Rube MCP (Composio). Always search tools first for current schemas.",
-      "stars": 80816
-    },
-    {
-      "name": "aero-workflow-automation",
-      "slug": "composiohq-aero-workflow-automation-aero-workflow-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-aero-workflow-automation-aero-workflow-automation-skill",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Aero Workflow tasks via Rube MCP (Composio). Always search tools first for current schemas.",
-      "stars": 80816
-    },
-    {
-      "name": "abuselpdb-automation",
-      "slug": "composiohq-abuselpdb-automation-abuselpdb-automation",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-abuselpdb-automation-abuselpdb-automation",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Abuselpdb tasks via Rube MCP (Composio). Always search tools first for current schemas.",
-      "stars": 80816
-    },
-    {
-      "name": "active-campaign-automation",
-      "slug": "composiohq-active-campaign-automation-active-campaign-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-active-campaign-automation-active-campaign-automation-skill",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate ActiveCampaign tasks via Rube MCP (Composio). Always search tools first for current schemas.",
-      "stars": 80816
-    },
-    {
-      "name": "browser-testing-with-devtools",
-      "slug": "addyosmani-browser-testing-with-devtools",
-      "plugmcp_url": "https://plugmcp.ai/skills/addyosmani-browser-testing-with-devtools",
-      "github_url": "https://github.com/addyosmani/agent-skills",
-      "blurb": "Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when you need to.",
-      "stars": 80389
-    },
-    {
       "name": "audit-website",
       "slug": "squirrelscan-audit-website",
       "plugmcp_url": "https://plugmcp.ai/skills/squirrelscan-audit-website",
       "github_url": "https://github.com/squirrelscan/skills",
       "blurb": "Audit a website with the squirrelscan CLI or the hosted squirrelscan MCP server and fix the findings in code. Runs SEO, performance,.",
-      "stars": 79239
+      "stars": 79573
     },
     {
       "name": "last30days",
@@ -2323,6 +2323,22 @@
       "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "blurb": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "stars": 77237
+    },
+    {
+      "name": "alchemy-automation",
+      "slug": "composiohq-alchemy-automation-alchemy-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-alchemy-automation-alchemy-automation-skill",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automate Alchemy tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "stars": 77233
+    },
+    {
+      "name": "alpha-vantage-automation",
+      "slug": "composiohq-alpha-vantage-automation-alpha-vantage-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-alpha-vantage-automation-alpha-vantage-automation-skill",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automate Alpha Vantage tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "stars": 77233
     },
     {
       "name": "aivoov-automation",
@@ -2357,11 +2373,11 @@
       "stars": 77233
     },
     {
-      "name": "agenty-automation",
-      "slug": "composiohq-agenty-automation-agenty-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-agenty-automation-agenty-automation-skill",
+      "name": "algodocs-automation",
+      "slug": "composiohq-algodocs-automation-algodocs-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-algodocs-automation-algodocs-automation-skill",
       "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Agenty tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "blurb": "Automate Algodocs tasks via Rube MCP (Composio). Always search tools first for current schemas.",
       "stars": 77233
     },
     {
@@ -2373,19 +2389,11 @@
       "stars": 77233
     },
     {
-      "name": "algodocs-automation",
-      "slug": "composiohq-algodocs-automation-algodocs-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-algodocs-automation-algodocs-automation-skill",
+      "name": "alttext-ai-automation",
+      "slug": "composiohq-alttext-ai-automation-alttext-ai-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-alttext-ai-automation-alttext-ai-automation-skill",
       "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Algodocs tasks via Rube MCP (Composio). Always search tools first for current schemas.",
-      "stars": 77233
-    },
-    {
-      "name": "agentql-automation",
-      "slug": "composiohq-agentql-automation-agentql-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-agentql-automation-agentql-automation-skill",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Agentql tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "blurb": "Automate Alttext AI tasks via Rube MCP (Composio). Always search tools first for current schemas.",
       "stars": 77233
     },
     {
@@ -2413,19 +2421,19 @@
       "stars": 77233
     },
     {
-      "name": "api2pdf-automation",
-      "slug": "composiohq-api2pdf-automation-api2pdf-automation",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-api2pdf-automation-api2pdf-automation",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Api2pdf tasks via Rube MCP (Composio). Always search tools first for current schemas.",
-      "stars": 77233
-    },
-    {
       "name": "Apify Automation",
       "slug": "composiohq-apify-automation-apify-automation",
       "plugmcp_url": "https://plugmcp.ai/skills/composiohq-apify-automation-apify-automation",
       "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "blurb": "Automate web scraping and data extraction with Apify -- run Actors, manage datasets, create reusable tasks, and retrieve crawl results.",
+      "stars": 77233
+    },
+    {
+      "name": "agenty-automation",
+      "slug": "composiohq-agenty-automation-agenty-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-agenty-automation-agenty-automation-skill",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automate Agenty tasks via Rube MCP (Composio). Always search tools first for current schemas.",
       "stars": 77233
     },
     {
@@ -2445,11 +2453,27 @@
       "stars": 77233
     },
     {
-      "name": "alchemy-automation",
-      "slug": "composiohq-alchemy-automation-alchemy-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-alchemy-automation-alchemy-automation-skill",
+      "name": "api2pdf-automation",
+      "slug": "composiohq-api2pdf-automation-api2pdf-automation",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-api2pdf-automation-api2pdf-automation",
       "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Alchemy tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "blurb": "Automate Api2pdf tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "stars": 77233
+    },
+    {
+      "name": "aeroleads-automation",
+      "slug": "composiohq-aeroleads-automation-aeroleads-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-aeroleads-automation-aeroleads-automation-skill",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automate Aeroleads tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "stars": 77233
+    },
+    {
+      "name": "agentql-automation",
+      "slug": "composiohq-agentql-automation-agentql-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-agentql-automation-agentql-automation-skill",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automate Agentql tasks via Rube MCP (Composio). Always search tools first for current schemas.",
       "stars": 77233
     },
     {
@@ -2485,11 +2509,11 @@
       "stars": 77233
     },
     {
-      "name": "agent-mail-automation",
-      "slug": "composiohq-agent-mail-automation-agent-mail-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-agent-mail-automation-agent-mail-automation-skill",
+      "name": "altoviz-automation",
+      "slug": "composiohq-altoviz-automation-altoviz-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-altoviz-automation-altoviz-automation-skill",
       "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Agent Mail tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "blurb": "Automate Altoviz tasks via Rube MCP (Composio). Always search tools first for current schemas.",
       "stars": 77233
     },
     {
@@ -2509,6 +2533,14 @@
       "stars": 77233
     },
     {
+      "name": "ambient-weather-automation",
+      "slug": "composiohq-ambient-weather-automation-ambient-weather-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-ambient-weather-automation-ambient-weather-automation-skill",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automate Ambient Weather tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "stars": 77233
+    },
+    {
       "name": "anthropic-administrator-automation",
       "slug": "composiohq-anthropic-administrator-automation-anthropic-administrator-automation",
       "plugmcp_url": "https://plugmcp.ai/skills/composiohq-anthropic-administrator-automation-anthropic-administrator-automation",
@@ -2525,11 +2557,11 @@
       "stars": 77233
     },
     {
-      "name": "aeroleads-automation",
-      "slug": "composiohq-aeroleads-automation-aeroleads-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-aeroleads-automation-aeroleads-automation-skill",
+      "name": "agent-mail-automation",
+      "slug": "composiohq-agent-mail-automation-agent-mail-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-agent-mail-automation-agent-mail-automation-skill",
       "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Aeroleads tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "blurb": "Automate Agent Mail tasks via Rube MCP (Composio). Always search tools first for current schemas.",
       "stars": 77233
     },
     {
@@ -2538,22 +2570,6 @@
       "plugmcp_url": "https://plugmcp.ai/skills/composiohq-amcards-automation-amcards-automation-skill",
       "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "blurb": "Automate Amcards tasks via Rube MCP (Composio). Always search tools first for current schemas.",
-      "stars": 77233
-    },
-    {
-      "name": "agencyzoom-automation",
-      "slug": "composiohq-agencyzoom-automation-agencyzoom-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-agencyzoom-automation-agencyzoom-automation-skill",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Agencyzoom tasks via Rube MCP (Composio). Always search tools first for current schemas.",
-      "stars": 77233
-    },
-    {
-      "name": "ambient-weather-automation",
-      "slug": "composiohq-ambient-weather-automation-ambient-weather-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-ambient-weather-automation-ambient-weather-automation-skill",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Ambient Weather tasks via Rube MCP (Composio). Always search tools first for current schemas.",
       "stars": 77233
     },
     {
@@ -2581,19 +2597,11 @@
       "stars": 77233
     },
     {
-      "name": "affinda-automation",
-      "slug": "composiohq-affinda-automation-affinda-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-affinda-automation-affinda-automation-skill",
+      "name": "agencyzoom-automation",
+      "slug": "composiohq-agencyzoom-automation-agencyzoom-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-agencyzoom-automation-agencyzoom-automation-skill",
       "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Affinda tasks via Rube MCP (Composio). Always search tools first for current schemas.",
-      "stars": 77233
-    },
-    {
-      "name": "alttext-ai-automation",
-      "slug": "composiohq-alttext-ai-automation-alttext-ai-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-alttext-ai-automation-alttext-ai-automation-skill",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Alttext AI tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "blurb": "Automate Agencyzoom tasks via Rube MCP (Composio). Always search tools first for current schemas.",
       "stars": 77233
     },
     {
@@ -2605,27 +2613,19 @@
       "stars": 77233
     },
     {
-      "name": "amara-automation",
-      "slug": "composiohq-amara-automation-amara-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-amara-automation-amara-automation-skill",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Amara tasks via Rube MCP (Composio). Always search tools first for current schemas.",
-      "stars": 77233
-    },
-    {
-      "name": "altoviz-automation",
-      "slug": "composiohq-altoviz-automation-altoviz-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-altoviz-automation-altoviz-automation-skill",
-      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Altoviz tasks via Rube MCP (Composio). Always search tools first for current schemas.",
-      "stars": 77233
-    },
-    {
       "name": "algolia-automation",
       "slug": "composiohq-algolia-automation-algolia-automation-skill",
       "plugmcp_url": "https://plugmcp.ai/skills/composiohq-algolia-automation-algolia-automation-skill",
       "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "blurb": "Automate Algolia tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "stars": 77233
+    },
+    {
+      "name": "amara-automation",
+      "slug": "composiohq-amara-automation-amara-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-amara-automation-amara-automation-skill",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "blurb": "Automate Amara tasks via Rube MCP (Composio). Always search tools first for current schemas.",
       "stars": 77233
     },
     {
@@ -2637,11 +2637,11 @@
       "stars": 77233
     },
     {
-      "name": "alpha-vantage-automation",
-      "slug": "composiohq-alpha-vantage-automation-alpha-vantage-automation-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-alpha-vantage-automation-alpha-vantage-automation-skill",
+      "name": "affinda-automation",
+      "slug": "composiohq-affinda-automation-affinda-automation-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/composiohq-affinda-automation-affinda-automation-skill",
       "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "blurb": "Automate Alpha Vantage tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "blurb": "Automate Affinda tasks via Rube MCP (Composio). Always search tools first for current schemas.",
       "stars": 77233
     },
     {
@@ -2677,11 +2677,11 @@
       "stars": 71264
     },
     {
-      "name": "lcx-report-bug",
-      "slug": "code-yeongyu-lcx-report-bug-lcx-report-bug-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-lcx-report-bug-lcx-report-bug-skill",
+      "name": "pre-publish-review",
+      "slug": "code-yeongyu-pre-publish-review-pre-publish-review-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-pre-publish-review-pre-publish-review-skill",
       "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "Create a high-signal bug issue or PR in the repo that owns the defect. Use this whenever the user asks to report, file, open, or triage a.",
+      "blurb": "Nuclear-grade 12-agent pre-publish release gate. Runs /get-unpublished-changes to detect all changes since last npm release, spawns up to.",
       "stars": 71264
     },
     {
@@ -2693,43 +2693,19 @@
       "stars": 71264
     },
     {
-      "name": "lcx-contribute-bug-fix",
-      "slug": "code-yeongyu-lcx-contribute-bug-fix-lcx-contribute-bug-fix-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-lcx-contribute-bug-fix-lcx-contribute-bug-fix-skill",
+      "name": "github-triage",
+      "slug": "code-yeongyu-github-triage-github-triage",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-github-triage-github-triage",
       "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "Contribute a verified bug fix for LazyCodex, lazycodex-ai, omo-codex, bundled Codex skills, or upstream Codex CLI bugs. LazyCodex-owned.",
+      "blurb": "Read-only GitHub triage for issues AND PRs. 1 item = 1 background task (category: quick). Analyzes all open items and writes.",
       "stars": 71264
     },
     {
-      "name": "remove-deadcode",
-      "slug": "code-yeongyu-remove-deadcode-remove-deadcode-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-remove-deadcode-remove-deadcode-skill",
+      "name": "lcx-report-bug",
+      "slug": "code-yeongyu-lcx-report-bug-lcx-report-bug-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-lcx-report-bug-lcx-report-bug-skill",
       "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "Remove unused code from this project with ultrawork mode, LSP-verified safety, atomic commits. Triggers: remove dead code, dead code,.",
-      "stars": 71264
-    },
-    {
-      "name": "comment-checker",
-      "slug": "code-yeongyu-comment-checker-comment-checker-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-comment-checker-comment-checker-skill",
-      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "Use when Codex needs to understand or respond to automatic comment-checker feedback emitted after an edit-like PostToolUse hook.",
-      "stars": 71264
-    },
-    {
-      "name": "pre-publish-review",
-      "slug": "code-yeongyu-pre-publish-review-pre-publish-review-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-pre-publish-review-pre-publish-review-skill",
-      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "Nuclear-grade 12-agent pre-publish release gate. Runs /get-unpublished-changes to detect all changes since last npm release, spawns up to.",
-      "stars": 71264
-    },
-    {
-      "name": "work-with-pr",
-      "slug": "code-yeongyu-work-with-pr-work-with-pr-2-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-work-with-pr-work-with-pr-2-skill",
-      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "Full PR lifecycle in a fresh task-owned git worktree: implement via the ulw-loop skill with mandatory evidence-bound manual QA →.",
+      "blurb": "Create a high-signal bug issue or PR in the repo that owns the defect. Use this whenever the user asks to report, file, open, or triage a.",
       "stars": 71264
     },
     {
@@ -2741,11 +2717,11 @@
       "stars": 71264
     },
     {
-      "name": "pre-publish-review",
-      "slug": "code-yeongyu-pre-publish-review-pre-publish-review-2-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-pre-publish-review-pre-publish-review-2-skill",
+      "name": "codex-qa",
+      "slug": "code-yeongyu-codex-qa-codex-qa",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-codex-qa-codex-qa",
       "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "Nuclear-grade 12-agent pre-publish release gate. Runs /get-unpublished-changes to detect all changes since last npm release, spawns up to.",
+      "blurb": "QA the omo Codex Light edition (lazycodex / packages/omo-codex) itself, in strict isolation so ONLY our plugin is exercised, never the.",
       "stars": 71264
     },
     {
@@ -2757,43 +2733,35 @@
       "stars": 71264
     },
     {
-      "name": "senpi-qa",
-      "slug": "code-yeongyu-senpi-qa-senpi-qa-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-senpi-qa-senpi-qa-skill",
+      "name": "tech-debt-audit",
+      "slug": "code-yeongyu-tech-debt-audit-tech-debt-audit-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-tech-debt-audit-tech-debt-audit-skill",
       "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "QA the omo Senpi adapter (packages/omo-senpi, packages/senpi-task) against the REAL senpi binary in strict isolation, and write every.",
+      "blurb": "Thorough, file-cited technical debt audit across 9 dimensions using AST-grep (tree-sitter), grep, LSP, and language-native tooling..",
       "stars": 71264
     },
     {
-      "name": "github-triage",
-      "slug": "code-yeongyu-github-triage-github-triage",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-github-triage-github-triage",
+      "name": "lcx-contribute-bug-fix",
+      "slug": "code-yeongyu-lcx-contribute-bug-fix-lcx-contribute-bug-fix-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-lcx-contribute-bug-fix-lcx-contribute-bug-fix-skill",
       "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "Read-only GitHub triage for issues AND PRs. 1 item = 1 background task (category: quick). Analyzes all open items and writes.",
+      "blurb": "Contribute a verified bug fix for LazyCodex, lazycodex-ai, omo-codex, bundled Codex skills, or upstream Codex CLI bugs. LazyCodex-owned.",
       "stars": 71264
     },
     {
-      "name": "publish",
-      "slug": "code-yeongyu-publish-publish-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-publish-publish-skill",
+      "name": "comment-checker",
+      "slug": "code-yeongyu-comment-checker-comment-checker-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-comment-checker-comment-checker-skill",
       "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "Publish oh-my-opencode to npm by triggering the GitHub Actions publish workflow and verifying its artifacts. Ship-only: never runs.",
+      "blurb": "Use when Codex needs to understand or respond to automatic comment-checker feedback emitted after an edit-like PostToolUse hook.",
       "stars": 71264
     },
     {
-      "name": "get-unpublished-changes",
-      "slug": "code-yeongyu-get-unpublished-changes-get-unpublished-changes",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-get-unpublished-changes-get-unpublished-changes",
+      "name": "work-with-pr",
+      "slug": "code-yeongyu-work-with-pr-work-with-pr-2-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-work-with-pr-work-with-pr-2-skill",
       "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "Compare HEAD with the latest published npm versions and list all unpublished changes by release layer. Triggers: unpublished changes,.",
-      "stars": 71264
-    },
-    {
-      "name": "codex-qa",
-      "slug": "code-yeongyu-codex-qa-codex-qa",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-codex-qa-codex-qa",
-      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "QA the omo Codex Light edition (lazycodex / packages/omo-codex) itself, in strict isolation so ONLY our plugin is exercised, never the.",
+      "blurb": "Full PR lifecycle in a fresh task-owned git worktree: implement via the ulw-loop skill with mandatory evidence-bound manual QA →.",
       "stars": 71264
     },
     {
@@ -2805,11 +2773,35 @@
       "stars": 71264
     },
     {
-      "name": "tech-debt-audit",
-      "slug": "code-yeongyu-tech-debt-audit-tech-debt-audit-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-tech-debt-audit-tech-debt-audit-skill",
+      "name": "pre-publish-review",
+      "slug": "code-yeongyu-pre-publish-review-pre-publish-review-2-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-pre-publish-review-pre-publish-review-2-skill",
       "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "Thorough, file-cited technical debt audit across 9 dimensions using AST-grep (tree-sitter), grep, LSP, and language-native tooling..",
+      "blurb": "Nuclear-grade 12-agent pre-publish release gate. Runs /get-unpublished-changes to detect all changes since last npm release, spawns up to.",
+      "stars": 71264
+    },
+    {
+      "name": "remove-deadcode",
+      "slug": "code-yeongyu-remove-deadcode-remove-deadcode-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-remove-deadcode-remove-deadcode-skill",
+      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
+      "blurb": "Remove unused code from this project with ultrawork mode, LSP-verified safety, atomic commits. Triggers: remove dead code, dead code,.",
+      "stars": 71264
+    },
+    {
+      "name": "get-unpublished-changes",
+      "slug": "code-yeongyu-get-unpublished-changes-get-unpublished-changes",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-get-unpublished-changes-get-unpublished-changes",
+      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
+      "blurb": "Compare HEAD with the latest published npm versions and list all unpublished changes by release layer. Triggers: unpublished changes,.",
+      "stars": 71264
+    },
+    {
+      "name": "publish",
+      "slug": "code-yeongyu-publish-publish-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-publish-publish-skill",
+      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
+      "blurb": "Publish oh-my-opencode to npm by triggering the GitHub Actions publish workflow and verifying its artifacts. Ship-only: never runs.",
       "stars": 71264
     },
     {
@@ -2829,19 +2821,43 @@
       "stars": 71264
     },
     {
+      "name": "senpi-qa",
+      "slug": "code-yeongyu-senpi-qa-senpi-qa-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-senpi-qa-senpi-qa-skill",
+      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
+      "blurb": "QA the omo Senpi adapter (packages/omo-senpi, packages/senpi-task) against the REAL senpi binary in strict isolation, and write every.",
+      "stars": 71264
+    },
+    {
+      "name": "teammode",
+      "slug": "code-yeongyu-teammode-teammode-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-teammode-teammode-skill",
+      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
+      "blurb": "Codex-only team orchestration: run a named team of cooperating Codex workers with durable, script-managed state. MUST USE when the user.",
+      "stars": 70105
+    },
+    {
+      "name": "ulw-plan",
+      "slug": "code-yeongyu-ulw-plan-ulw-plan-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-ulw-plan-ulw-plan-skill",
+      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
+      "blurb": "ACTIVATES ONLY on an explicit user request for the ulw-plan workflow: the user themselves saying ulw-plan, ulw plan, /skill:ulw-plan, or.",
+      "stars": 70105
+    },
+    {
+      "name": "rules",
+      "slug": "code-yeongyu-rules-rules-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-rules-rules-skill",
+      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
+      "blurb": "Use when the user asks about Codex Rules behavior, injected project rules, supported rule file locations, matching, or environment.",
+      "stars": 70105
+    },
+    {
       "name": "lsp",
       "slug": "code-yeongyu-lsp-lsp-skill",
       "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-lsp-lsp-skill",
       "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
       "blurb": "Use when Codex needs language-server diagnostics, definitions, references, symbols, or rename safety checks in the current workspace.",
-      "stars": 70105
-    },
-    {
-      "name": "give-me-tips",
-      "slug": "code-yeongyu-give-me-tips-give-me-tips-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-give-me-tips-give-me-tips-skill",
-      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "Explains any senpi tip in depth, including Tip: lines in the TUI. Use when the user asks about a tip, what a tipped feature does, or which.",
       "stars": 70105
     },
     {
@@ -2853,19 +2869,11 @@
       "stars": 70105
     },
     {
-      "name": "oh-my-openagent",
-      "slug": "code-yeongyu-oh-my-openagent-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-oh-my-openagent-skill",
+      "name": "give-me-tips",
+      "slug": "code-yeongyu-give-me-tips-give-me-tips-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-give-me-tips-give-me-tips-skill",
       "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
-      "stars": 70105
-    },
-    {
-      "name": "dag-library",
-      "slug": "code-yeongyu-dag-library-dag-library-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-dag-library-dag-library-skill",
-      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "Stores a DAG definition once and re-runs it by name, instead of pasting the definition into every run. Use when the user wants to save a.",
+      "blurb": "Explains any senpi tip in depth, including Tip: lines in the TUI. Use when the user asks about a tip, what a tipped feature does, or which.",
       "stars": 70105
     },
     {
@@ -2877,11 +2885,27 @@
       "stars": 70105
     },
     {
+      "name": "oh-my-openagent",
+      "slug": "code-yeongyu-oh-my-openagent-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-oh-my-openagent-skill",
+      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
+      "blurb": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
+      "stars": 70105
+    },
+    {
       "name": "git-master",
       "slug": "code-yeongyu-git-master-git-master-skill",
       "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-git-master-git-master-skill",
       "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
       "blurb": "MUST USE for ANY git operations. Atomic commits, rebase/squash, history search (blame, bisect, log -S). STRONGLY RECOMMENDED: Use with.",
+      "stars": 70105
+    },
+    {
+      "name": "dag-library",
+      "slug": "code-yeongyu-dag-library-dag-library-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-dag-library-dag-library-skill",
+      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
+      "blurb": "Stores a DAG definition once and re-runs it by name, instead of pasting the definition into every run. Use when the user wants to save a.",
       "stars": 70105
     },
     {
@@ -3085,30 +3109,6 @@
       "stars": 70105
     },
     {
-      "name": "teammode",
-      "slug": "code-yeongyu-teammode-teammode-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-teammode-teammode-skill",
-      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "Codex-only team orchestration: run a named team of cooperating Codex workers with durable, script-managed state. MUST USE when the user.",
-      "stars": 70105
-    },
-    {
-      "name": "ulw-plan",
-      "slug": "code-yeongyu-ulw-plan-ulw-plan-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-ulw-plan-ulw-plan-skill",
-      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "ACTIVATES ONLY on an explicit user request for the ulw-plan workflow: the user themselves saying ulw-plan, ulw plan, /skill:ulw-plan, or.",
-      "stars": 70105
-    },
-    {
-      "name": "rules",
-      "slug": "code-yeongyu-rules-rules-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/code-yeongyu-rules-rules-skill",
-      "github_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "blurb": "Use when the user asks about Codex Rules behavior, injected project rules, supported rule file locations, matching, or environment.",
-      "stars": 70105
-    },
-    {
       "name": "momentic-result-classification",
       "slug": "momentic-ai-momentic-result-classification",
       "plugmcp_url": "https://plugmcp.ai/skills/momentic-ai-momentic-result-classification",
@@ -3133,14 +3133,6 @@
       "stars": 63854
     },
     {
-      "name": "attribution",
-      "slug": "coreyhaines31-attribution-attribution-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/coreyhaines31-attribution-attribution-skill",
-      "github_url": "https://github.com/coreyhaines31/marketingskills",
-      "blurb": "When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, which numbers to trust, or.",
-      "stars": 63854
-    },
-    {
       "name": "analytics",
       "slug": "coreyhaines31-analytics-analytics-skill",
       "plugmcp_url": "https://plugmcp.ai/skills/coreyhaines31-analytics-analytics-skill",
@@ -3149,11 +3141,11 @@
       "stars": 63854
     },
     {
-      "name": "community-marketing",
-      "slug": "coreyhaines31-community-marketing-community-marketing-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/coreyhaines31-community-marketing-community-marketing-skill",
+      "name": "attribution",
+      "slug": "coreyhaines31-attribution-attribution-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/coreyhaines31-attribution-attribution-skill",
       "github_url": "https://github.com/coreyhaines31/marketingskills",
-      "blurb": "When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay.",
+      "blurb": "When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, which numbers to trust, or.",
       "stars": 63854
     },
     {
@@ -3162,6 +3154,22 @@
       "plugmcp_url": "https://plugmcp.ai/skills/coreyhaines31-competitor-profiling-competitor-profiling-skill",
       "github_url": "https://github.com/coreyhaines31/marketingskills",
       "blurb": "When the user wants to research competitors into dated profiles, or asks what a rival charges, claims, or is doing, or whether a.",
+      "stars": 63854
+    },
+    {
+      "name": "cro",
+      "slug": "coreyhaines31-cro-cro-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/coreyhaines31-cro-cro-skill",
+      "github_url": "https://github.com/coreyhaines31/marketingskills",
+      "blurb": "When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or.",
+      "stars": 63854
+    },
+    {
+      "name": "community-marketing",
+      "slug": "coreyhaines31-community-marketing-community-marketing-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/coreyhaines31-community-marketing-community-marketing-skill",
+      "github_url": "https://github.com/coreyhaines31/marketingskills",
+      "blurb": "When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay.",
       "stars": 63854
     },
     {
@@ -3181,11 +3189,11 @@
       "stars": 63854
     },
     {
-      "name": "cro",
-      "slug": "coreyhaines31-cro-cro-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/coreyhaines31-cro-cro-skill",
+      "name": "competitors",
+      "slug": "coreyhaines31-competitors-competitors-skill",
+      "plugmcp_url": "https://plugmcp.ai/skills/coreyhaines31-competitors-competitors-skill",
       "github_url": "https://github.com/coreyhaines31/marketingskills",
-      "blurb": "When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or.",
+      "blurb": "When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternatives'), or asks what a.",
       "stars": 63854
     },
     {
@@ -3194,14 +3202,6 @@
       "plugmcp_url": "https://plugmcp.ai/skills/coreyhaines31-ad-creative-ad-creative",
       "github_url": "https://github.com/coreyhaines31/marketingskills",
       "blurb": "When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and.",
-      "stars": 63854
-    },
-    {
-      "name": "competitors",
-      "slug": "coreyhaines31-competitors-competitors-skill",
-      "plugmcp_url": "https://plugmcp.ai/skills/coreyhaines31-competitors-competitors-skill",
-      "github_url": "https://github.com/coreyhaines31/marketingskills",
-      "blurb": "When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternatives'), or asks what a.",
       "stars": 63854
     }
   ]
