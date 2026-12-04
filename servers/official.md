@@ -22,10 +22,10 @@ Published by the product they connect to. Full list index: [README](../README.md
   `remote https://mcp.exa.ai/mcp`
 - [Chrome DevTools MCP](https://plugmcp.ai/mcp/io.github.secforge-chrome-devtools-mcp) · [repo](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Get performance insights: Uses [Chrome. Advanced browser debugging: Analyze network requests, take screenshots and. Reliable automation.. · official, local, Cursor, Claude
   `npx -y @secforge/chrome-devtools-mcp@1.10.1004`
-- [Notion](https://plugmcp.ai/mcp/io.github.awkoy-notion-mcp-server) · [repo](https://github.com/awkoy/notion-mcp-server) — Token-auth Notion MCP: pages, databases, blocks, comments, files. Runs headless in CI and agents. · official, local, Cursor, Claude, VS Code
-  `npx -y notion-mcp-server@3.6.1`
 - [Apify](https://plugmcp.ai/mcp/com.apify-apify-mcp-server) · [repo](https://github.com/apify/apify-mcp-server) — mcp.apify.com The Apify Model Context Protocol (MCP) server at enables your AI agents to extract data from social media, search engines,. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.apify.com/`
+- [Notion](https://plugmcp.ai/mcp/io.github.awkoy-notion-mcp-server) · [repo](https://github.com/awkoy/notion-mcp-server) — Token-auth Notion MCP: pages, databases, blocks, comments, files. Runs headless in CI and agents. · official, local, Cursor, Claude, VS Code
+  `npx -y notion-mcp-server@3.6.1`
 - [Misakanet](https://plugmcp.ai/mcp/io.github.ikalus1988-misakanet) · [repo](https://github.com/Ikalus1988/MisakaNet) — Failure-memory layer for coding agents: search evidence-rated failure lessons by error text. <div align="right"> [English](README.md) |. · official, remote, Cursor, Claude, VS Code
   `remote https://misakanet.org/mcp`
 - [COTAL Actions (cotal.ai)](https://plugmcp.ai/mcp/ai.cotal-cotal) · [repo](https://github.com/Cotal-AI/Cotal) — The open pub/sub standard for AI agents. Deploy any agent topology: DAGs, graphs, swarms, supervisor trees, pipelines, or any shape you. · official, remote, Cursor, Claude, VS Code
@@ -44,6 +44,8 @@ Published by the product they connect to. Full list index: [README](../README.md
   `remote https://mcp.squirrelscan.com/mcp`
 - [ArifOS — Constitutional AI Governance](https://plugmcp.ai/mcp/io.github.ariffazil-arifosmcp) · [repo](https://github.com/ariffazil/arifosmcp) — Constitutional AI governance: 11 mega-tools, 13 floors, VAULT999 ledger. Human-in-loop by design. # arifosmcp — Constitutional MCP Server. · official, remote, Cursor, Claude, VS Code
   `remote https://arifosmcp.arif-fazil.com/mcp`
+- [CoinPaprika](https://plugmcp.ai/mcp/com.coinpaprika-coinpaprika) · [repo](https://github.com/coinpaprika/coinpaprika-mcp) — Real-time crypto market data: prices, tickers, exchanges, OHLCV candles, and metadata. # CoinPaprika MCP Server [![smithery. · official, remote, Cursor, Claude, VS Code
+  `remote https://mcp.coinpaprika.com/streamable-http`
 - [Spree Commerce Developer Docs For AI Agents](https://plugmcp.ai/mcp/io.github.spree-ecommerce-docs) · [repo](https://github.com/spree/spree) — · · · · · · Build commerce the way you want it. Spree is an open-source headless commerce platform with complete REST APIs, TypeScript. · official, remote, Cursor, Claude, VS Code
   `remote https://spreecommerce.org/docs/mcp`
 - [Figma MCP Server](https://plugmcp.ai/mcp/com.figma.mcp-mcp) · [repo](https://github.com/figma/mcp-server-guide) — Generate code from selected frames. Extract design context. Code smarter with Code Connect · official, remote, Cursor, Claude, VS Code
@@ -74,11 +76,9 @@ Published by the product they connect to. Full list index: [README](../README.md
   `remote https://mcp.gomdori.app/law`
 - [Serena MCP: The IDE For Your Agent](https://plugmcp.ai/mcp/io.github.oraios-serena) · [repo](https://github.com/oraios/serena) — The IDE for Your Coding Agent Serena provides essential semantic code retrieval, editing, refactoring and debugging tools that are akin to. · official, local, Cursor, Claude
   `uvx serena-agent==1.5.3`
-- [AgentRQ](https://plugmcp.ai/mcp/io.github.agentrq-agentrq) · [repo](https://github.com/agentrq/agentrq) — Multi-Workspace Management: List, create, and update workspaces.. Global Task View: Fetch tasks from all workspaces in a single call. · official, remote, Cursor, Claude, VS Code
-  `remote https://mcp.agentrq.com/mcp`
 - [EveryInfra](https://plugmcp.ai/mcp/io.github.xiaoxihexiaoyu-everyinfra) · [repo](https://github.com/everyinfra/everyinfra-agent-plugins) — Star this repo and get $1 in credit. How to claim → English · 简体中文 · Español · official, remote, Cursor, Claude, VS Code
   `remote https://api.everyinfra.com/mcp`
+- [AgentRQ](https://plugmcp.ai/mcp/io.github.agentrq-agentrq) · [repo](https://github.com/agentrq/agentrq) — Multi-Workspace Management: List, create, and update workspaces.. Global Task View: Fetch tasks from all workspaces in a single call. · official, remote, Cursor, Claude, VS Code
+  `remote https://mcp.agentrq.com/mcp`
 - [OpenAccountants](https://plugmcp.ai/mcp/io.github.openaccountants-openaccountants) · [repo](https://github.com/openaccountants/openaccountants) — Tax skills in 190+ jurisdictions. Sources and accountant approval status shown per skill. # OpenAccountants **Open tax skills for AI.**. · official, remote, Cursor, Claude, VS Code
   `remote https://www.openaccountants.com/api/mcp`
-- [Zotero MCP](https://plugmcp.ai/mcp/io.github.54yyyu-zotero-mcp) · [repo](https://github.com/54yyyu/zotero-mcp) — Zotero MCP: Chat with your Research Library in Claude, ChatGPT, and more Your Zotero library, in every AI agent. Search, read, cite and. · official, local, Cursor, Claude, VS Code
-  `uvx zotero-mcp-server==0.17.4`
