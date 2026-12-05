@@ -62,10 +62,10 @@ Published by the product they connect to. Full list index: [README](../README.md
   `remote https://ai-game.dev/mcp`
 - [X (Twitter) MCP Server By Xquik](https://plugmcp.ai/mcp/com.xquik-mcp) · [repo](https://github.com/Xquik-dev/x-twitter-scraper) — Structured X data with 1 API key. Server-side Tweet and profile filters. Per-result billing and pre-run estimates · official, remote, Cursor, Claude, VS Code
   `remote https://xquik.com/mcp`
-- [PlaywrightGen](https://plugmcp.ai/mcp/com.playwrightgen-playwrightgen) · [repo](https://github.com/hmamut39/playwrightgen) — Prompt → Playwright test generation. Component → Playwright test generation. Component → unit test generation · official, remote, Cursor, Claude, VS Code
-  `remote https://playwrightgen.com/api/mcp`
 - [ElevenLabs](https://plugmcp.ai/mcp/io.elevenlabs-mcp) · [repo](https://github.com/elevenlabs/plugin) — Manage ElevenLabs voice agents and generate speech, music, sound effects, images, and video. · official, remote, Cursor, Claude, VS Code
   `remote https://api.us.elevenlabs.io/v1/mcp`
+- [PlaywrightGen](https://plugmcp.ai/mcp/com.playwrightgen-playwrightgen) · [repo](https://github.com/hmamut39/playwrightgen) — Prompt → Playwright test generation. Component → Playwright test generation. Component → unit test generation · official, remote, Cursor, Claude, VS Code
+  `remote https://playwrightgen.com/api/mcp`
 - [MCP Server For OSCAL](https://plugmcp.ai/mcp/io.github.awslabs-mcp-server-for-oscal) · [repo](https://github.com/awslabs/mcp-server-for-oscal) — [pypi-badge]: https://img.shields.io/pypi/v/mcp-server-for-oscal.svg [pypi-url]: https://pypi.org/project/mcp-server-for-oscal/. · official, local, Cursor, Claude, VS Code
   `uvx mcp-server-for-oscal==0.4.0`
 - [Openstatus](https://plugmcp.ai/mcp/dev.openstatus-mcp) · [repo](https://github.com/openstatusHQ/openstatus) — openstatus The open-source status page, incident response and uptime monitoring platform. Learn more » Documentation · Website · Discord · official, remote, Cursor, Claude, VS Code
