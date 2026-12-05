@@ -3,14 +3,17 @@ name: Welcome merged PR comment
 on:
   pull_request_target:
     types: [closed]
+  push:
+    branches: [main]
 
 permissions:
   pull-requests: write
   issues: write
+  contents: read
 
 jobs:
   welcome:
-    if: github.event.pull_request.merged == true
+    if: github.event_name == 'pull_request_target' && github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     steps:
       - name: Thank the contributor
@@ -45,3 +48,9 @@ Thanks for contributing to the PlugMCP shelf.
 - Nominate more servers in [Discussions](https://github.com/${owner}/${repo}/discussions) or submit at https://plugmcp.ai/mcp/submit
 `,
             });
+
+  noop:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
