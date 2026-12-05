@@ -31,23 +31,23 @@ jobs:
               per_page: 100,
             });
             if (comments.some((c) => c.body && c.body.includes(marker))) return;
-            const slugMatch = (pr.body || '').match(/plugmcp\.ai\/mcp\/([a-z0-9-]+)/i)
-              || (pr.title || '').match(/mcp\/([a-z0-9-]+)/i);
-            const listing = slugMatch
-              ? `https://plugmcp.ai/mcp/${slugMatch[1]}`
-              : 'https://plugmcp.ai/mcp';
+            const bodyText = (pr.body || '') + '\n' + (pr.title || '');
+            const slugMatch = bodyText.match(/plugmcp\.ai\/mcp\/([a-z0-9-]+)/i) || bodyText.match(/mcp\/([a-z0-9-]+)/i);
+            const listing = slugMatch ? ('https://plugmcp.ai/mcp/' + slugMatch[1]) : 'https://plugmcp.ai/mcp';
+            const body = [
+              marker,
+              'Thanks for contributing to the PlugMCP shelf.',
+              '',
+              '- Listing: ' + listing,
+              '- Curated markdown shelves refresh daily from PlugMCP; your catalog entry stays as long as the listing exists.',
+              '- Star the repo and share it if this helped: https://github.com/' + owner + '/' + repo,
+              '- Nominate more servers in Discussions or submit at https://plugmcp.ai/mcp/submit',
+            ].join('\n');
             await github.rest.issues.createComment({
               owner,
               repo,
               issue_number: pr.number,
-              body: `${marker}
-Thanks for contributing to the PlugMCP shelf.
-
-- Listing: ${listing}
-- Curated markdown shelves refresh daily from PlugMCP; your catalog entry stays as long as the listing exists.
-- Star the repo and share it if this helped: https://github.com/${owner}/${repo}
-- Nominate more servers in [Discussions](https://github.com/${owner}/${repo}/discussions) or submit at https://plugmcp.ai/mcp/submit
-`,
+              body,
             });
 
   welcome-noop:
