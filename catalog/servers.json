@@ -11794,6 +11794,19 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://callmemcp.com/mcp"
+    },
+    {
+      "name": "Graviola",
+      "slug": "io.github.heuv-technologies-graviola",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/io.github.heuv-technologies-graviola",
+      "github_url": "https://github.com/heuv-technologies/graviola",
+      "blurb": "OAuth/API-key MCP for professional people search, candidate sourcing, and B2B prospect research with available contact details and authorized outreach.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://mcp.graviola.dev/api/mcp"
     }
   ]
 }
