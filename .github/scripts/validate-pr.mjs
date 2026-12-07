@@ -92,7 +92,8 @@ function plugmcpSlug(url) {
     const u = new URL(url.trim());
     if (u.hostname !== "plugmcp.ai" && u.hostname !== "www.plugmcp.ai") return null;
     if (u.searchParams.has("q")) return null;
-    const m = u.pathname.match(/^\/mcp\/([a-z0-9][a-z0-9-]{1,80})$/i);
+    // Registry-style slugs may include dots (e.g. ai.qonvert-qonvert, io.github.owner-repo).
+    const m = u.pathname.match(/^\/mcp\/([a-z0-9][a-z0-9._-]{1,120})$/i);
     return m ? m[1].toLowerCase() : null;
   } catch {
     return null;
