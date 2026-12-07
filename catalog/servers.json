@@ -2,7 +2,7 @@
   "updated": "2026-12-07",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 901,
+  "count": 907,
   "servers": [
     {
       "name": "Context7",
@@ -11716,6 +11716,84 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://mcp.qonvert.ai/mcp"
+    },
+    {
+      "name": "Revenue Scout",
+      "slug": "revenue-scout",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/revenue-scout",
+      "github_url": "https://github.com/akii-technologies/revenue-scout-plugins",
+      "blurb": "Review saved sales leads and their original public sources in your AI assistant with an authorized Revenue Scout account.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": null
+    },
+    {
+      "name": "Arteon Tools",
+      "slug": "arteon-tools",
+      "shelf": "developer-tools",
+      "plugmcp_url": "https://plugmcp.ai/mcp/arteon-tools",
+      "github_url": "https://github.com/OskarWiktor/arteontools",
+      "blurb": "Free remote server to convert units, count words, score readability, check WCAG contrast and convert colors, no API key.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": null
+    },
+    {
+      "name": "Frank AI Researcher",
+      "slug": "ai.hifrank-frank",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/ai.hifrank-frank",
+      "github_url": "https://github.com/nar-vardanyan/frank-mcp",
+      "blurb": "Hosted MCP server for short AI-moderated voice interviews with your own customers.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://api.hifrank.ai/mcp"
+    },
+    {
+      "name": "i2v.ai",
+      "slug": "i2v-ai-mcp-server",
+      "shelf": "developer-tools",
+      "plugmcp_url": "https://plugmcp.ai/mcp/i2v-ai-mcp-server",
+      "github_url": "https://github.com/i2v-ai/i2v-mcp",
+      "blurb": "Generate images and videos across 12 image and 16 video models from one hosted MCP server, with a USD quote before every paid task and a caller-set spending ceiling.",
+      "official": false,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": null
+    },
+    {
+      "name": "Social Fetch",
+      "slug": "social-fetch",
+      "shelf": "browser",
+      "plugmcp_url": "https://plugmcp.ai/mcp/social-fetch",
+      "github_url": "https://github.com/social-freak-ltd/socialfetch-mcp",
+      "blurb": "Public social media posts, profiles, comments, transcripts and search results as JSON for AI agents.",
+      "official": true,
+      "remote": true,
+      "stars": 1,
+      "quality": 0,
+      "install": null
+    },
+    {
+      "name": "Call Me",
+      "slug": "com.serdaroztetik-call-me",
+      "shelf": "mobile",
+      "plugmcp_url": "https://plugmcp.ai/mcp/com.serdaroztetik-call-me",
+      "github_url": "https://github.com/radres/call-me",
+      "blurb": "Your AI agent rings your iPhone or Android phone, reads its question aloud and gets your spoken answer back as text.",
+      "official": false,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://callmemcp.com/mcp"
     }
   ]
 }
