@@ -34,10 +34,12 @@ Hosted endpoints you can connect without a local install. Full list index: [READ
   `remote https://mcp.coinpaprika.com/streamable-http`
 - [Spree Commerce Developer Docs For AI Agents](https://plugmcp.ai/mcp/io.github.spree-ecommerce-docs) · [repo](https://github.com/spree/spree) — · · · · · · Build commerce the way you want it. Spree is an open-source headless commerce platform with complete REST APIs, TypeScript. · official, remote, Cursor, Claude, VS Code
   `remote https://spreecommerce.org/docs/mcp`
-- [Figma MCP Server](https://plugmcp.ai/mcp/com.figma.mcp-mcp) · [repo](https://github.com/figma/mcp-server-guide) — Generate code from selected frames. Extract design context. Code smarter with Code Connect · official, remote, Cursor, Claude, VS Code
-  `remote https://mcp.figma.com/mcp`
+- [Himalayas Remote Jobs](https://plugmcp.ai/mcp/app.himalayas-mcp) · [repo](https://github.com/Himalayas-App/himalayas-mcp) — Remote jobs: job search, salary data and application tracking, or post a job and hire candidates # Himalayas Remote Jobs MCP Server Remote. · official, remote, Cursor, Claude, VS Code
+  `remote https://mcp.himalayas.app/mcp`
 - [Firecrawl MCP Server](https://plugmcp.ai/mcp/io.github.firecrawl-firecrawl-mcp-server) · [repo](https://github.com/firecrawl/firecrawl-mcp-server.git) — Search the web, optionally with full page content for each result. Search indexes for developer sources (GitHub issues, merged pull. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.firecrawl.dev/v2/mcp`
+- [Figma MCP Server](https://plugmcp.ai/mcp/com.figma.mcp-mcp) · [repo](https://github.com/figma/mcp-server-guide) — Generate code from selected frames. Extract design context. Code smarter with Code Connect · official, remote, Cursor, Claude, VS Code
+  `remote https://mcp.figma.com/mcp`
 - [Oya Browser](https://plugmcp.ai/mcp/io.github.oyadotai-oya-browser) · [repo](https://github.com/OyadotAI/oya-browser) — The browser for regulated industries (community version). People and AI agents work together in one browser, with control over where it. · official, remote, Cursor, Claude, VS Code
   `remote https://oyabrowser.com/mcp/pool`
 - [Runx](https://plugmcp.ai/mcp/ai.runx-runx) · [repo](https://github.com/runxhq/runx) — runx The governed runtime for agent skills Quickstart · Workflows · Write a skill · Receipts · Build on Runx --- text A skill is a URL. A. · official, remote, Cursor, Claude, VS Code
@@ -48,10 +50,10 @@ Hosted endpoints you can connect without a local install. Full list index: [READ
   `remote https://ai-game.dev/mcp`
 - [X (Twitter) MCP Server By Xquik](https://plugmcp.ai/mcp/com.xquik-mcp) · [repo](https://github.com/Xquik-dev/x-twitter-scraper) — Structured X data with 1 API key. Server-side Tweet and profile filters. Per-result billing and pre-run estimates · official, remote, Cursor, Claude, VS Code
   `remote https://xquik.com/mcp`
-- [ElevenLabs](https://plugmcp.ai/mcp/io.elevenlabs-mcp) · [repo](https://github.com/elevenlabs/plugin) — Manage ElevenLabs voice agents and generate speech, music, sound effects, images, and video. · official, remote, Cursor, Claude, VS Code
-  `remote https://api.us.elevenlabs.io/v1/mcp`
 - [PlaywrightGen](https://plugmcp.ai/mcp/com.playwrightgen-playwrightgen) · [repo](https://github.com/hmamut39/playwrightgen) — Prompt → Playwright test generation. Component → Playwright test generation. Component → unit test generation · official, remote, Cursor, Claude, VS Code
   `remote https://playwrightgen.com/api/mcp`
+- [ElevenLabs](https://plugmcp.ai/mcp/io.elevenlabs-mcp) · [repo](https://github.com/elevenlabs/plugin) — Manage ElevenLabs voice agents and generate speech, music, sound effects, images, and video. · official, remote, Cursor, Claude, VS Code
+  `remote https://api.us.elevenlabs.io/v1/mcp`
 - [Openstatus](https://plugmcp.ai/mcp/dev.openstatus-mcp) · [repo](https://github.com/openstatusHQ/openstatus) — openstatus The open-source status page, incident response and uptime monitoring platform. Learn more » Documentation · Website · Discord · official, remote, Cursor, Claude, VS Code
   `remote https://api.openstatus.dev/mcp`
 - [WHOIS](https://plugmcp.ai/mcp/io.github.kincaidyang-whois) · [repo](https://github.com/KincaidYang/whois) — Query WHOIS/RDAP information for domains, IP addresses, CIDR prefixes and ASNs. Self-hostable. [![Go. · official, remote, Cursor, Claude, VS Code
@@ -72,13 +74,11 @@ Hosted endpoints you can connect without a local install. Full list index: [READ
   `remote https://mcp.tradingmcp.ai/mcp`
 - [Three.ws For Grok](https://plugmcp.ai/mcp/io.github.nirholas-threews-grok) · [repo](https://github.com/nirholas/three.ws) — Free text/image to 3D for Grok Bot, plus your three.ws agents once signed in. Never spends. # three.ws <!-- mcp-name:. · official, remote, Cursor, Claude, VS Code
   `remote https://three.ws/api/mcp-grok`
-- [Three.ws 3D Studio (free)](https://plugmcp.ai/mcp/io.github.nirholas-threews-3d-studio-free) · [repo](https://github.com/nirholas/three.ws) — Free text/image → 3D: generate, rig, avatar-ify, and refine GLB models. No auth, no payment. # three.ws [**Website**](https://three.ws) ·. · official, remote, Cursor, Claude, VS Code
-  `remote https://three.ws/api/mcp-studio`
 - [Three.ws Pump.fun MCP](https://plugmcp.ai/mcp/io.github.nirholas-threews-pumpfun) · [repo](https://github.com/nirholas/three.ws) — Free pump.fun and Solana token discovery and on-chain analysis tools, by three.ws. # three.ws <!-- mcp-name: io.github.nirholas/three.ws. · official, remote, Cursor, Claude, VS Code
   `remote https://three.ws/api/pump-fun-mcp`
+- [Three.ws 3D Studio (free)](https://plugmcp.ai/mcp/io.github.nirholas-threews-3d-studio-free) · [repo](https://github.com/nirholas/three.ws) — Free text/image → 3D: generate, rig, avatar-ify, and refine GLB models. No auth, no payment. # three.ws [**Website**](https://three.ws) ·. · official, remote, Cursor, Claude, VS Code
+  `remote https://three.ws/api/mcp-studio`
 - [Neon](https://plugmcp.ai/mcp/com.neon-mcp) · [repo](https://github.com/neondatabase/mcp-server-neon) — Official Neon MCP server for managing Neon projects and Lakebase Postgres databases. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.neon.tech/mcp`
 - [Solana MCP By Vybe](https://plugmcp.ai/mcp/io.github.vybenetwork-vybe-solana-api) · [repo](https://github.com/vybenetwork/solana-mcp-vybe) — Solana MCP for wallets, trades, markets, PnL, transfers, onchain data, signable swaps and API tools. # Solana MCP by Vybe Solana MCP by. · official, remote, Cursor, Claude, VS Code
   `remote https://docs.vybenetwork.com/mcp`
-- [Solana MCP By Vybe](https://plugmcp.ai/mcp/io.github.vybenetwork-solana-mcp-vybe) · [repo](https://github.com/vybenetwork/solana-mcp-vybe) — Solana MCP developer toolkit: wallets, trades, markets, PnL, transfers, onchain, swaps & API tools. # Solana MCP by Vybe Solana MCP by. · official, remote, Cursor, Claude, VS Code
-  `remote https://mcp.vybenetwork.xyz`
