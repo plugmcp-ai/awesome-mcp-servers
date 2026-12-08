@@ -11807,6 +11807,19 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://mcp.graviola.dev/api/mcp"
+    },
+    {
+      "name": "Improvado MCP",
+      "slug": "io.improvado-mcp",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/io.improvado-mcp",
+      "github_url": "https://github.com/tekliner/improvado-mcp",
+      "blurb": "Hosted OAuth MCP server for comparing ad spend and conversions across connected marketing sources.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/"
     }
   ]
 }
