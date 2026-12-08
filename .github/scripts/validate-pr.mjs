@@ -9,6 +9,7 @@ const SITE = "https://plugmcp.ai";
 const ALLOWED_PATH_PREFIXES = ["catalog/servers.json", "community/"];
 const SHELF_IDS = new Set([
   "official-core",
+  "mcp-apps",
   "browser",
   "databases",
   "design",
