@@ -32,15 +32,22 @@ jobs:
             });
             if (comments.some((c) => c.body && c.body.includes(marker))) return;
             const bodyText = (pr.body || '') + '\n' + (pr.title || '');
-            const slugMatch = bodyText.match(/plugmcp\.ai\/mcp\/([a-z0-9-]+)/i) || bodyText.match(/mcp\/([a-z0-9-]+)/i);
-            const listing = slugMatch ? ('https://plugmcp.ai/mcp/' + slugMatch[1]) : 'https://plugmcp.ai/mcp';
+            const slugMatch = bodyText.match(/plugmcp\.ai\/mcp\/([a-z0-9][a-z0-9._-]*)/i)
+              || bodyText.match(/["']slug["']\s*:\s*["']([a-z0-9][a-z0-9._-]*)["']/i)
+              || bodyText.match(/mcp\/([a-z0-9][a-z0-9._-]*)/i);
+            const slug = slugMatch ? slugMatch[1] : null;
+            const listing = slug ? ('https://plugmcp.ai/mcp/' + slug) : 'https://plugmcp.ai/mcp';
+            const claim = slug ? ('https://plugmcp.ai/mcp/' + slug + '/claim') : 'https://plugmcp.ai/mcp/submit';
             const body = [
               marker,
               'Thanks for contributing to the PlugMCP shelf.',
               '',
-              '- Listing: ' + listing,
+              'Two quick next steps:',
+              '1. **Claim your listing** so you can edit it and unlock the owner score: ' + claim,
+              '2. **Star this repo** so others find curated installs: https://github.com/' + owner + '/' + repo,
+              '',
+              '- Live page: ' + listing,
               '- Curated markdown shelves refresh daily from PlugMCP; your catalog entry stays as long as the listing exists.',
-              '- Star the repo and share it if this helped: https://github.com/' + owner + '/' + repo,
               '- Nominate more servers in Discussions or submit at https://plugmcp.ai/mcp/submit',
             ].join('\n');
             await github.rest.issues.createComment({
