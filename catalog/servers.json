@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 900,
+  "count": 901,
   "servers": [
     {
       "name": "Context7",
@@ -11703,6 +11703,19 @@
       "stars": 46,
       "quality": 42,
       "install": "npx -y ghost-qa@2.1.2"
+    },
+    {
+      "name": "Kling AI Global Plugin",
+      "slug": "io.github.klingai-dev-kling-ai",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/io.github.klingai-dev-kling-ai",
+      "github_url": "https://github.com/klingai-tech/claude-plugin",
+      "blurb": "Official hosted Kling AI Global Plugin for image and video generation through OAuth with Global account credits.",
+      "official": true,
+      "remote": true,
+      "stars": 7,
+      "quality": 0,
+      "install": "remote https://kling.ai/mcp/plugin"
     }
   ]
 }
