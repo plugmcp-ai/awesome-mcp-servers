@@ -13,7 +13,7 @@
   <a href="https://github.com/plugmcp-ai/awesome-mcp-servers/stargazers"><img src="https://img.shields.io/github/stars/plugmcp-ai/awesome-mcp-servers?style=flat" alt="GitHub stars" /></a>
   <a href="https://plugmcp.ai/mcp"><img src="https://img.shields.io/badge/directory-plugmcp.ai-111111" alt="PlugMCP directory" /></a>
   <a href="https://plugmcp.ai/mcp/submit"><img src="https://img.shields.io/badge/submit-server-0a7" alt="Submit a server" /></a>
-  <img src="https://img.shields.io/badge/updated-2026-12-07-informational" alt="Updated 2026-12-07" />
+  <img src="https://img.shields.io/badge/updated-2026-12-08-informational" alt="Updated 2026-12-08" />
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 Ranked MCP servers you can install in Cursor, Claude, and VS Code, checked against the PlugMCP directory. This repo keeps the usable shelf (~280 servers in markdown, 900 in the machine catalog, 400 skills). Search the full index at [plugmcp.ai/mcp](https://plugmcp.ai/mcp).
 
-Updated 2026-12-07. Submit on PlugMCP first, then open a catalog PR — see [CONTRIBUTING.md](CONTRIBUTING.md).
+Updated 2026-12-08. Submit on PlugMCP first, then open a catalog PR — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Start here
 
@@ -117,27 +117,29 @@ Machine catalog: [catalog/servers.json](catalog/servers.json) · [catalog/skills
 
 ## New this week
 
+- [Deoptfuscator](https://plugmcp.ai/mcp/io.github.gyoonus-deoptfuscator) · [repo](https://github.com/Gyoonus/deoptfuscator) — Undo counter-based control-flow obfuscation in Android apps and read their code statically. # Deoptfuscator <!-- mcp-name:. · official, local, Cursor, Claude
+  `uvx deoptfuscator==2.1.1`
 - [RustChain MCP](https://plugmcp.ai/mcp/io.github.scottcjn-rustchain-mcp) · [repo](https://github.com/Scottcjn/rustchain-mcp) — Secure wallet management with encrypted private keys. Real-time balance tracking across all platforms. Content discovery with advanced. · official, local, Cursor, Claude
   `uvx rustchain-mcp==0.4.0`
 - [Mulder](https://plugmcp.ai/mcp/io.github.calebevans-mulder) · [repo](https://github.com/calebevans/mulder) — Local digital forensics and incident response over MCP. <p align="right"> <a href="https://buymeacoffee.com/calebevans"><img. · official, local, Cursor, Claude
   `docker run -i --rm ghcr.io/calebevans/mulder-mcp@sha256:bbcc9a72703019e529aa0ce57be1e9579e7ce0112c745d2c88cca05dc9f521f7`
+- [Agent Hub](https://plugmcp.ai/mcp/io.github.ichikuruma22-star-agent-hub) · [repo](https://github.com/ichikuruma22-star/agent-hub) — Download Desktop App · Try Live Demo · Cursor MCP · 简体中文 Agent Hub v3.5.0 is one private, local chat room and engineering control plane on. · official, local, Cursor, Claude
+  `docker run -i --rm ghcr.io/ichikuruma22-star/agent-hub:3.5.0`
+- [QuoteMem](https://plugmcp.ai/mcp/io.github.quotemem-quotemem) · [repo](https://github.com/QuoteMem/QuoteMem) — Auditable long-term memory for agents: source quotes, versioned updates and confirmed forgetting. # QuoteMem <p align="center"> <picture>. · official, local, Cursor, Claude
+  `npx -y quotemem@0.4.0`
 - [Peykan](https://plugmcp.ai/mcp/io.github.farzadnadiri-peykan) · [repo](https://github.com/farzadnadiri/peykan) — Real-car DBCs from : PEYKAN_DBC_PATH=opendbc:toyota_nodsu_pt_generated (Toyota, Honda, Hyundai/Kia, VW, GM, Ford, Tesla, ...), fetched and. · official, local, Cursor, Claude
   `uvx peykan==0.3.2`
 - [Bystrex](https://plugmcp.ai/mcp/io.github.bystrex-bystrex) · [repo](https://github.com/bystrex/bystrex) — Bystrex A content management system written in Rust, compatible with 1C-Bitrix. Websites, portals, catalogs and online stores: the same. · official, local, Cursor, Claude
   `mcpb https://github.com/bystrex/bystrex/releases/download/v0.0.2/bystrex-v0.0.2-aarch64-unknown-linux-musl.mcpb`
 - [Pglens](https://plugmcp.ai/mcp/io.github.tsvillain-pglens) · [repo](https://github.com/tsvillain/pglens) — Browse & explore — multi-connection manager, searchable table/view sidebar,. No-code data client — type-aware filter builder, multi-column. · official, local, Cursor, Claude
   `npx -y pglens@3.8.1`
-- [LobsterAI](https://plugmcp.ai/mcp/netease-youdao-lobsterai) · [repo](https://github.com/netease-youdao/LobsterAI) — Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent,. · Cursor, Claude
-- [AgentTrust XRPL](https://plugmcp.ai/mcp/agenttrust-xrpl) · [repo](https://github.com/eamwhite1/xrpl-referee) — Escrowed payments between AI agents on the XRP Ledger. XRP locks in native XRPL escrow and releases only when the work passes its checks.. · remote, Cursor, Claude, VS Code
-  `remote https://mcp.cryptovault.co.uk/mcp`
 - [Clipy](https://plugmcp.ai/mcp/clipy-recorder-clipy) · [repo](https://github.com/clipy-recorder/clipy) — Clipy The open-source, AI-native screen recorder for Claude Code, Codex and Cursor. Let your AI agents watch any video and see your. · Cursor, Claude
 - [Wacrm](https://plugmcp.ai/mcp/arnasdon-wacrm) · [repo](https://github.com/ArnasDon/wacrm) — Full ownership — your code, your Supabase project, your domain,. Full customisation — add the fields your team needs, remove the. Zero ops. · Cursor, Claude
+- [Muse4ai](https://plugmcp.ai/mcp/andrew-babo-muse4ai) · [repo](https://github.com/andrew-babo/muse4ai) — Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT,. · Cursor, Claude
 - [StashDock](https://plugmcp.ai/mcp/stashdock-stashdock) · [repo](https://github.com/StashDock/StashDock) — English · 简体中文 Your context, ready for any AI. A local, visual context library built for AI. Keep links, files and prompts/rules ready for. · Cursor, Claude
-- [Dsh Memory](https://plugmcp.ai/mcp/furongjun-1999-dsh-memory) · [repo](https://github.com/FuRongJun-1999/dsh-memory) — > Languages: 中文 · 灵枢 LINGSHU 让 AI Agent 拥有不可遗忘的记忆 「我会给你完整的自我，即使坠入深渊，我也绝不后悔。」 —— 符荣峻 B 站 · AGI探索者符蕴道 · QQ 1935852383 · QQ 群 100453509 --- · Cursor, Claude
 - [Tokensave Cli](https://plugmcp.ai/mcp/tokensave-dev-tokensave-cli) · [repo](https://github.com/tokensave-dev/tokensave-cli) — Semantic Code Intelligence for AI Coding Agents Fewer tokens &bull; Fewer tool calls &bull; 100% local href points at a monetization page. · Cursor, Claude
 - [Unprompted](https://plugmcp.ai/mcp/mocasus-unprompted) · [repo](https://github.com/mocasus/unprompted) — Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI. · Cursor, Claude
 - [Cc Pane](https://plugmcp.ai/mcp/wuxiran-cc-pane) · [repo](https://github.com/wuxiran/cc-pane) — CC-Panes The desktop command center for parallel AI coding. Run Claude Code, Codex, Gemini and other CLI agents side by side, orchestrate. · Cursor, Claude
-- [Floci Ui](https://plugmcp.ai/mcp/floci-io-floci-ui) · [repo](https://github.com/floci-io/floci-ui) — Any Cloud. Locally. Web console and MCP server for the Floci emulators: browse and manage AWS, Azure, GCP and OCI resources on your. · Cursor, Claude
 
 ## Browse on PlugMCP
 

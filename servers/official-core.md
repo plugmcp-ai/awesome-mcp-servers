@@ -52,8 +52,6 @@ Vendor-backed and high-signal MCP servers. Full list index: [README](../README.m
   `remote https://mcp.himalayas.app/mcp`
 - [Firecrawl MCP Server](https://plugmcp.ai/mcp/io.github.firecrawl-firecrawl-mcp-server) · [repo](https://github.com/firecrawl/firecrawl-mcp-server.git) — Search the web, optionally with full page content for each result. Search indexes for developer sources (GitHub issues, merged pull. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.firecrawl.dev/v2/mcp`
-- [Figma MCP Server](https://plugmcp.ai/mcp/com.figma.mcp-mcp) · [repo](https://github.com/figma/mcp-server-guide) — Generate code from selected frames. Extract design context. Code smarter with Code Connect · official, remote, Cursor, Claude, VS Code
-  `remote https://mcp.figma.com/mcp`
 - [Oya Browser](https://plugmcp.ai/mcp/io.github.oyadotai-oya-browser) · [repo](https://github.com/OyadotAI/oya-browser) — The browser for regulated industries (community version). People and AI agents work together in one browser, with control over where it. · official, remote, Cursor, Claude, VS Code
   `remote https://oyabrowser.com/mcp/pool`
 - [Runx](https://plugmcp.ai/mcp/ai.runx-runx) · [repo](https://github.com/runxhq/runx) — runx The governed runtime for agent skills Quickstart · Workflows · Write a skill · Receipts · Build on Runx --- text A skill is a URL. A. · official, remote, Cursor, Claude, VS Code
@@ -64,10 +62,8 @@ Vendor-backed and high-signal MCP servers. Full list index: [README](../README.m
   `remote https://ai-game.dev/mcp`
 - [X (Twitter) MCP Server By Xquik](https://plugmcp.ai/mcp/com.xquik-mcp) · [repo](https://github.com/Xquik-dev/x-twitter-scraper) — Structured X data with 1 API key. Server-side Tweet and profile filters. Per-result billing and pre-run estimates · official, remote, Cursor, Claude, VS Code
   `remote https://xquik.com/mcp`
-- [PlaywrightGen](https://plugmcp.ai/mcp/com.playwrightgen-playwrightgen) · [repo](https://github.com/hmamut39/playwrightgen) — Prompt → Playwright test generation. Component → Playwright test generation. Component → unit test generation · official, remote, Cursor, Claude, VS Code
-  `remote https://playwrightgen.com/api/mcp`
-- [ElevenLabs](https://plugmcp.ai/mcp/io.elevenlabs-mcp) · [repo](https://github.com/elevenlabs/plugin) — Manage ElevenLabs voice agents and generate speech, music, sound effects, images, and video. · official, remote, Cursor, Claude, VS Code
-  `remote https://api.us.elevenlabs.io/v1/mcp`
+- [Sato Hub: Build Onchain & Crypto Agents](https://plugmcp.ai/mcp/ai.satohub-onchain-agents) · [repo](https://github.com/satohubai/onchain-agents) — Build any crypto agent: x402, ERC-8004, wallets. Does a server take your key? Hosted? Maintained? # Onchain Agents **A scored index of 486. · official, remote, Cursor, Claude, VS Code
+  `remote https://satohub.ai/api/mcp`
 - [MCP Server For OSCAL](https://plugmcp.ai/mcp/io.github.awslabs-mcp-server-for-oscal) · [repo](https://github.com/awslabs/mcp-server-for-oscal) — [pypi-badge]: https://img.shields.io/pypi/v/mcp-server-for-oscal.svg [pypi-url]: https://pypi.org/project/mcp-server-for-oscal/. · official, local, Cursor, Claude, VS Code
   `uvx mcp-server-for-oscal==0.4.0`
 - [Openstatus](https://plugmcp.ai/mcp/dev.openstatus-mcp) · [repo](https://github.com/openstatusHQ/openstatus) — openstatus The open-source status page, incident response and uptime monitoring platform. Learn more » Documentation · Website · Discord · official, remote, Cursor, Claude, VS Code
@@ -82,3 +78,7 @@ Vendor-backed and high-signal MCP servers. Full list index: [README](../README.m
   `remote https://api.everyinfra.com/mcp`
 - [AgentRQ](https://plugmcp.ai/mcp/io.github.agentrq-agentrq) · [repo](https://github.com/agentrq/agentrq) — Multi-Workspace Management: List, create, and update workspaces.. Global Task View: Fetch tasks from all workspaces in a single call. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.agentrq.com/mcp`
+- [OpenAccountants](https://plugmcp.ai/mcp/io.github.openaccountants-openaccountants) · [repo](https://github.com/openaccountants/openaccountants) — Tax skills in 190+ jurisdictions. Sources and accountant approval status shown per skill. # OpenAccountants **Open tax skills for AI.**. · official, remote, Cursor, Claude, VS Code
+  `remote https://www.openaccountants.com/api/mcp`
+- [Zotero MCP](https://plugmcp.ai/mcp/io.github.54yyyu-zotero-mcp) · [repo](https://github.com/54yyyu/zotero-mcp) — Zotero MCP: Chat with your Research Library in Claude, ChatGPT, and more Your Zotero library, in every AI agent. Search, read, cite and. · official, local, Cursor, Claude, VS Code
+  `uvx zotero-mcp-server==0.17.5`
