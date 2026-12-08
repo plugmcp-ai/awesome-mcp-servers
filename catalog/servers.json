@@ -2,7 +2,7 @@
   "updated": "2026-12-08",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 902,
+  "count": 904,
   "servers": [
     {
       "name": "Context7",
@@ -11729,6 +11729,32 @@
       "stars": 0,
       "quality": 0,
       "install": "npx -y @imba_wallet/agent-mcp-docs@0.1.5"
+    },
+    {
+      "name": "Improvado MCP",
+      "slug": "io.improvado-mcp",
+      "shelf": "productivity",
+      "plugmcp_url": "https://plugmcp.ai/mcp/io.improvado-mcp",
+      "github_url": "https://github.com/tekliner/improvado-mcp",
+      "blurb": "Hosted OAuth MCP server for comparing ad spend and conversions across connected marketing sources.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/"
+    },
+    {
+      "name": "Airmerce",
+      "slug": "airmerce",
+      "shelf": "productivity",
+      "plugmcp_url": "https://plugmcp.ai/mcp/airmerce",
+      "github_url": null,
+      "blurb": "Find Temu products, check eBay fees and margins, and prepare listing drafts in Claude or ChatGPT.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://mcp.airmerce.software/mcp"
     }
   ]
 }
