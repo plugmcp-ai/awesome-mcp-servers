@@ -1,4 +1,4 @@
-name: Welcome merged PR
+﻿name: Welcome merged PR
 
 on:
   pull_request:
@@ -38,23 +38,35 @@ jobs:
             const slug = slugMatch ? slugMatch[1] : null;
             const listing = slug ? ('https://plugmcp.ai/mcp/' + slug) : 'https://plugmcp.ai/mcp';
             const claim = slug ? ('https://plugmcp.ai/mcp/' + slug + '/claim') : 'https://plugmcp.ai/mcp/submit';
-            const body = [
+            const badge = slug
+              ? ('[![Listed on PlugMCP](https://plugmcp.ai/api/badge/' + slug + '.svg)](https://plugmcp.ai/mcp/' + slug + ')')
+              : null;
+            const lines = [
               marker,
               'Thanks for contributing to the PlugMCP shelf.',
               '',
-              'Two quick next steps:',
+              'Three quick next steps:',
               '1. **Claim your listing** so you can edit it and unlock the owner score: ' + claim,
-              '2. **Star this repo** so others find curated installs: https://github.com/' + owner + '/' + repo,
-              '',
-              '- Live page: ' + listing,
-              '- Curated markdown shelves refresh daily from PlugMCP; your catalog entry stays as long as the listing exists.',
-              '- Nominate more servers in Discussions or submit at https://plugmcp.ai/mcp/submit',
-            ].join('\n');
+            ];
+            if (badge) {
+              lines.push('2. **Optional README badge** (paste near your other shields):');
+              lines.push('');
+              lines.push('```md');
+              lines.push(badge);
+              lines.push('```');
+            } else {
+              lines.push('2. **Optional README badge:** https://plugmcp.ai/docs/badge');
+            }
+            lines.push('3. **Star this repo** so others find curated installs: https://github.com/' + owner + '/' + repo);
+            lines.push('');
+            lines.push('- Live page: ' + listing);
+            lines.push('- Curated markdown shelves refresh daily from PlugMCP; your catalog entry stays as long as the listing exists.');
+            lines.push('- Nominate more servers in Discussions or submit at https://plugmcp.ai/mcp/submit');
             await github.rest.issues.createComment({
               owner,
               repo,
               issue_number: pr.number,
-              body,
+              body: lines.join('\n'),
             });
 
   welcome-noop:
