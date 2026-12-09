@@ -34,10 +34,10 @@ Hosted endpoints you can connect without a local install. Full list index: [READ
   `remote https://mcp.coinpaprika.com/streamable-http`
 - [Spree Commerce Developer Docs For AI Agents](https://plugmcp.ai/mcp/io.github.spree-ecommerce-docs) · [repo](https://github.com/spree/spree) — · · · · · · Build commerce the way you want it. Spree is an open-source headless commerce platform with complete REST APIs, TypeScript. · official, remote, Cursor, Claude, VS Code
   `remote https://spreecommerce.org/docs/mcp`
-- [Himalayas Remote Jobs](https://plugmcp.ai/mcp/app.himalayas-mcp) · [repo](https://github.com/Himalayas-App/himalayas-mcp) — Remote jobs: job search, salary data and application tracking, or post a job and hire candidates # Himalayas Remote Jobs MCP Server Remote. · official, remote, Cursor, Claude, VS Code
-  `remote https://mcp.himalayas.app/mcp`
 - [Firecrawl MCP Server](https://plugmcp.ai/mcp/io.github.firecrawl-firecrawl-mcp-server) · [repo](https://github.com/firecrawl/firecrawl-mcp-server.git) — Search the web, optionally with full page content for each result. Search indexes for developer sources (GitHub issues, merged pull. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.firecrawl.dev/v2/mcp`
+- [Himalayas Remote Jobs](https://plugmcp.ai/mcp/app.himalayas-mcp) · [repo](https://github.com/Himalayas-App/himalayas-mcp) — Remote jobs: job search, salary data and application tracking, or post a job and hire candidates # Himalayas Remote Jobs MCP Server Remote. · official, remote, Cursor, Claude, VS Code
+  `remote https://mcp.himalayas.app/mcp`
 - [Oya Browser](https://plugmcp.ai/mcp/io.github.oyadotai-oya-browser) · [repo](https://github.com/OyadotAI/oya-browser) — The browser for regulated industries (community version). People and AI agents work together in one browser, with control over where it. · official, remote, Cursor, Claude, VS Code
   `remote https://oyabrowser.com/mcp/pool`
 - [Runx](https://plugmcp.ai/mcp/ai.runx-runx) · [repo](https://github.com/runxhq/runx) — runx The governed runtime for agent skills Quickstart · Workflows · Write a skill · Receipts · Build on Runx --- text A skill is a URL. A. · official, remote, Cursor, Claude, VS Code
@@ -68,12 +68,12 @@ Hosted endpoints you can connect without a local install. Full list index: [READ
   `remote https://financetoolkit.jeroenbouma.com/mcp`
 - [TradingMCP](https://plugmcp.ai/mcp/io.github.atilaahmettaner-tradingview-mcp) · [repo](https://github.com/atilaahmettaner/tradingview-mcp) — Real-time market data, screeners, technical analysis & backtesting for stocks, crypto and forex. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.tradingmcp.ai/mcp`
-- [Three.ws 3D Studio (free)](https://plugmcp.ai/mcp/io.github.nirholas-threews-3d-studio-free) · [repo](https://github.com/nirholas/three.ws) — Free text/image → 3D: generate, rig, avatar-ify, and refine GLB models. No auth, no payment. # three.ws [**Website**](https://three.ws) ·. · official, remote, Cursor, Claude, VS Code
-  `remote https://three.ws/api/mcp-studio`
 - [Three.ws For Grok](https://plugmcp.ai/mcp/io.github.nirholas-threews-grok) · [repo](https://github.com/nirholas/three.ws) — Free text/image to 3D for Grok Bot, plus your three.ws agents once signed in. Never spends. # three.ws <!-- mcp-name:. · official, remote, Cursor, Claude, VS Code
   `remote https://three.ws/api/mcp-grok`
 - [Three.ws Pump.fun MCP](https://plugmcp.ai/mcp/io.github.nirholas-threews-pumpfun) · [repo](https://github.com/nirholas/three.ws) — Free pump.fun and Solana token discovery and on-chain analysis tools, by three.ws. # three.ws <!-- mcp-name: io.github.nirholas/three.ws. · official, remote, Cursor, Claude, VS Code
   `remote https://three.ws/api/pump-fun-mcp`
+- [Three.ws 3D Studio (free)](https://plugmcp.ai/mcp/io.github.nirholas-threews-3d-studio-free) · [repo](https://github.com/nirholas/three.ws) — Free text/image → 3D: generate, rig, avatar-ify, and refine GLB models. No auth, no payment. # three.ws [**Website**](https://three.ws) ·. · official, remote, Cursor, Claude, VS Code
+  `remote https://three.ws/api/mcp-studio`
 - [Solana MCP By Vybe](https://plugmcp.ai/mcp/io.github.vybenetwork-solana-mcp-vybe) · [repo](https://github.com/vybenetwork/solana-mcp-vybe) — Solana MCP developer toolkit: wallets, trades, markets, PnL, transfers, onchain, swaps & API tools. # Solana MCP by Vybe Solana MCP by. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.vybenetwork.xyz`
 - [Solana MCP By Vybe](https://plugmcp.ai/mcp/io.github.vybenetwork-vybe-solana-api) · [repo](https://github.com/vybenetwork/solana-mcp-vybe) — Solana MCP for wallets, trades, markets, PnL, transfers, onchain data, signable swaps and API tools. # Solana MCP by Vybe Solana MCP by. · official, remote, Cursor, Claude, VS Code

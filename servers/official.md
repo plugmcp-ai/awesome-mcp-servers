@@ -48,10 +48,10 @@ Published by the product they connect to. Full list index: [README](../README.md
   `remote https://mcp.coinpaprika.com/streamable-http`
 - [Spree Commerce Developer Docs For AI Agents](https://plugmcp.ai/mcp/io.github.spree-ecommerce-docs) · [repo](https://github.com/spree/spree) — · · · · · · Build commerce the way you want it. Spree is an open-source headless commerce platform with complete REST APIs, TypeScript. · official, remote, Cursor, Claude, VS Code
   `remote https://spreecommerce.org/docs/mcp`
-- [Himalayas Remote Jobs](https://plugmcp.ai/mcp/app.himalayas-mcp) · [repo](https://github.com/Himalayas-App/himalayas-mcp) — Remote jobs: job search, salary data and application tracking, or post a job and hire candidates # Himalayas Remote Jobs MCP Server Remote. · official, remote, Cursor, Claude, VS Code
-  `remote https://mcp.himalayas.app/mcp`
 - [Firecrawl MCP Server](https://plugmcp.ai/mcp/io.github.firecrawl-firecrawl-mcp-server) · [repo](https://github.com/firecrawl/firecrawl-mcp-server.git) — Search the web, optionally with full page content for each result. Search indexes for developer sources (GitHub issues, merged pull. · official, remote, Cursor, Claude, VS Code
   `remote https://mcp.firecrawl.dev/v2/mcp`
+- [Himalayas Remote Jobs](https://plugmcp.ai/mcp/app.himalayas-mcp) · [repo](https://github.com/Himalayas-App/himalayas-mcp) — Remote jobs: job search, salary data and application tracking, or post a job and hire candidates # Himalayas Remote Jobs MCP Server Remote. · official, remote, Cursor, Claude, VS Code
+  `remote https://mcp.himalayas.app/mcp`
 - [Oya Browser](https://plugmcp.ai/mcp/io.github.oyadotai-oya-browser) · [repo](https://github.com/OyadotAI/oya-browser) — The browser for regulated industries (community version). People and AI agents work together in one browser, with control over where it. · official, remote, Cursor, Claude, VS Code
   `remote https://oyabrowser.com/mcp/pool`
 - [Runx](https://plugmcp.ai/mcp/ai.runx-runx) · [repo](https://github.com/runxhq/runx) — runx The governed runtime for agent skills Quickstart · Workflows · Write a skill · Receipts · Build on Runx --- text A skill is a URL. A. · official, remote, Cursor, Claude, VS Code
@@ -80,5 +80,5 @@ Published by the product they connect to. Full list index: [README](../README.md
   `remote https://mcp.agentrq.com/mcp`
 - [OpenAccountants](https://plugmcp.ai/mcp/io.github.openaccountants-openaccountants) · [repo](https://github.com/openaccountants/openaccountants) — Tax skills in 190+ jurisdictions. Sources and accountant approval status shown per skill. # OpenAccountants **Open tax skills for AI.**. · official, remote, Cursor, Claude, VS Code
   `remote https://www.openaccountants.com/api/mcp`
-- [Zotero MCP](https://plugmcp.ai/mcp/io.github.54yyyu-zotero-mcp) · [repo](https://github.com/54yyyu/zotero-mcp) — Zotero MCP: Chat with your Research Library in Claude, ChatGPT, and more Your Zotero library, in every AI agent. Search, read, cite and. · official, local, Cursor, Claude, VS Code
-  `uvx zotero-mcp-server==0.17.5`
+- [XERJ](https://plugmcp.ai/mcp/io.github.xerj-org-xerj) · [repo](https://github.com/xerj-org/xerj) — XERJ | | | | | | The search engine for AI, now with XERJ Query-1: a model that turns your question into a small program over facts you. · official, local, Cursor, Claude
+  `mcpb https://github.com/xerj-org/xerj/releases/download/mcpb-v1.0.0-rc.99/xerj-mcp-1.0.0-rc.99.mcpb@1.0.0-rc.99`
