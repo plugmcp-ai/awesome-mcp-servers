@@ -11716,6 +11716,19 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://mcp.unhidea.com/mcp"
+    },
+    {
+      "name": "OursMeme Perpetual DEX MCP",
+      "slug": "oursmeme-perpetual-dex-mcp",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/oursmeme-perpetual-dex-mcp",
+      "github_url": "https://github.com/muranwirebaugh-cmyk/ours-mcp",
+      "blurb": "Hosted Streamable HTTP MCP server with 48 perpetual futures tools on BNB Chain Testnet covering 11 Pyth feeds including 24/7 Gold (XAU) and Silver (XAG) with 0.02%/0.035% OI-balanced fees, 0% profit haircut, and zero LP lockup.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://devapi.ours.meme/api/mcp"
     }
   ]
 }
