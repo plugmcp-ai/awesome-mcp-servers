@@ -11716,6 +11716,19 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://mcp.unhidea.com/mcp"
+    },
+    {
+      "name": "G Maps Crawl MCP",
+      "slug": "g-maps-crawl-mcp",
+      "shelf": "browser",
+      "plugmcp_url": "https://plugmcp.ai/mcp/g-maps-crawl-mcp",
+      "github_url": "https://github.com/gmapscrawl/gmapscrawl-mcp",
+      "blurb": "Search public Google Maps business listings by keyword and location over Streamable HTTP using a G Maps Crawl workspace API key.",
+      "official": false,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": null
     }
   ]
 }
