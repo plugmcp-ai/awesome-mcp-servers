@@ -11716,6 +11716,19 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://mcp.unhidea.com/mcp"
+    },
+    {
+      "name": "Ultra",
+      "slug": "com.ultramcp-ultra",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/com.ultramcp-ultra",
+      "github_url": "https://github.com/ultramcp/ultra-plugins",
+      "blurb": "Hosted remote MCP server for a team's Ultra workspace: search and update team knowledge, find and run shared skills, and create or find work cards.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://www.ultramcp.com/mcp"
     }
   ]
 }
