@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/skills",
-  "count": 400,
+  "count": 426,
   "skills": [
     {
       "name": "agent-browser",
@@ -3203,6 +3203,214 @@
       "github_url": "https://github.com/coreyhaines31/marketingskills",
       "blurb": "When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to.",
       "stars": 64831
+    },
+    {
+      "name": "govisit-get-blog-post",
+      "slug": "inhotel-io-govisit-get-blog-post",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-get-blog-post",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Read the current GoVisit blog article or a selected section. Use it to extract the article's published content and context, including...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-get-category-overview",
+      "slug": "inhotel-io-govisit-get-category-overview",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-get-category-overview",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Identify a place category on a GoVisit destination page. Use it to confirm the category and its destination before browsing the places listed...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-get-category-section",
+      "slug": "inhotel-io-govisit-get-category-section",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-get-category-section",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Read a section of a GoVisit destination category page. Use it to understand the category or inspect the place cards the page presents...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-get-collection-overview",
+      "slug": "inhotel-io-govisit-get-collection-overview",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-get-collection-overview",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Read the published introduction to a GoVisit destination collection. Use it to understand the collection's theme, confirm which destination...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-get-collection-section",
+      "slug": "inhotel-io-govisit-get-collection-section",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-get-collection-section",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Read one section of a GoVisit destination collection. Use it to inspect the collection introduction or the place cards gathered under its...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-get-destination-overview",
+      "slug": "inhotel-io-govisit-get-destination-overview",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-get-destination-overview",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Read the published overview of a GoVisit destination. Use it to identify the destination, understand its geographic context, and get an...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-get-destination-section",
+      "slug": "inhotel-io-govisit-get-destination-section",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-get-destination-section",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Read one published section of a GoVisit destination page. Use it to explore the part that matches the traveler's question, such as...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-get-documentation-page",
+      "slug": "inhotel-io-govisit-get-documentation-page",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-get-documentation-page",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Read a specific GoVisit documentation article or one of its sections. Use it to retrieve instructions or reference material after identifying...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-get-page-faq",
+      "slug": "inhotel-io-govisit-get-page-faq",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-get-page-faq",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Read the published questions and answers on the current GoVisit blog or documentation page. Use it to find an answer already provided by that...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-get-place-overview",
+      "slug": "inhotel-io-govisit-get-place-overview",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-get-place-overview",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Read the published profile for a GoVisit place. Use it to understand what the place is, where it is, and what the profile says about it...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-get-place-section",
+      "slug": "inhotel-io-govisit-get-place-section",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-get-place-section",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Read one section of a published GoVisit place profile. Use it when a traveler needs detail on a particular part of the profile, such as...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-get-place-visit-facts",
+      "slug": "inhotel-io-govisit-get-place-visit-facts",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-get-place-visit-facts",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Read the practical facts GoVisit publishes for a visit to this place. Use it to plan a visit or answer logistics questions about getting...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-get-policies",
+      "slug": "inhotel-io-govisit-get-policies",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-get-policies",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Read current published policies for a facility. Choose a language and filter by category or booking channel. Each matching document includes...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-get-statistics",
+      "slug": "inhotel-io-govisit-get-statistics",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-get-statistics",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Read published GoVisit catalog coverage counts for the world or the destination in scope. Use it to answer how much of the catalog is covered...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-list-category-places",
+      "slug": "inhotel-io-govisit-list-category-places",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-list-category-places",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Browse or filter the place cards shown for one category within a GoVisit destination. Use it to shortlist places from that category page and...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-list-collection-places",
+      "slug": "inhotel-io-govisit-list-collection-places",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-list-collection-places",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Browse or filter the published place cards in a named GoVisit destination collection. Use it to pick entries that fit the traveler's needs...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-list-destination-activities",
+      "slug": "inhotel-io-govisit-list-destination-activities",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-list-destination-activities",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Browse the activities featured on a GoVisit destination page. Use it to discover experiences the destination presents and follow their links...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-list-destination-categories",
+      "slug": "inhotel-io-govisit-list-destination-categories",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-list-destination-categories",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "List the categories shown on a GoVisit destination page. Use it to see how that destination organizes its places and choose a category to...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-list-destination-highlights",
+      "slug": "inhotel-io-govisit-list-destination-highlights",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-list-destination-highlights",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Read the highlights featured on a GoVisit destination page. Use it to get a quick orientation or start a shortlist of notable places to...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-list-destination-places",
+      "slug": "inhotel-io-govisit-list-destination-places",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-list-destination-places",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Browse or filter the place cards shown on a GoVisit destination page. Use it to build a shortlist from the places featured on that page and...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-list-related-places",
+      "slug": "inhotel-io-govisit-list-related-places",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-list-related-places",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Browse or filter the related place cards shown on a GoVisit place profile. Use it to discover published nearby suggestions around the...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-search-availability",
+      "slug": "inhotel-io-govisit-search-availability",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-search-availability",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Find bookable options for supported hotels, restaurants, tours, activities and experiences, and transport services. Search using the...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-search-blog-posts",
+      "slug": "inhotel-io-govisit-search-blog-posts",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-search-blog-posts",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Find articles among the posts shown on the current GoVisit blog index. Use it to identify relevant articles by topic, title, or author...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-search-destinations",
+      "slug": "inhotel-io-govisit-search-destinations",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-search-destinations",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Find GoVisit destinations by name or travel intent. Use it to identify the right geographic area before exploring its places, activities, or...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-search-documentation",
+      "slug": "inhotel-io-govisit-search-documentation",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-search-documentation",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Find relevant published documentation linked from the current GoVisit documentation index. Use it to locate a guide or reference before...",
+      "stars": 9
+    },
+    {
+      "name": "govisit-search-places",
+      "slug": "inhotel-io-govisit-search-places",
+      "plugmcp_url": "https://plugmcp.ai/skills/inhotel-io-govisit-search-places",
+      "github_url": "https://github.com/inhotel-io/govisit-toolkit",
+      "blurb": "Find GoVisit places by name or by what the traveler wants to do. Use it to identify a specific place or build a shortlist within the...",
+      "stars": 9
     }
   ]
 }
