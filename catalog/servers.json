@@ -11716,6 +11716,19 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://mcp.unhidea.com/mcp"
+    },
+    {
+      "name": "SoldFetch",
+      "slug": "io.github.ricciflow-api-soldfetch",
+      "shelf": "developer-tools",
+      "plugmcp_url": "https://plugmcp.ai/mcp/io.github.ricciflow-api-soldfetch",
+      "github_url": "https://github.com/ecom-crawl/soldfetch-mcp",
+      "blurb": "Search public eBay sold and active listings, browse categories, and retrieve item details through a hosted MCP server that requires a SoldFetch API key.",
+      "official": false,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": null
     }
   ]
 }
