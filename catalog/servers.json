@@ -2,7 +2,7 @@
   "updated": "2026-12-11",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 906,
+  "count": 907,
   "servers": [
     {
       "name": "Context7",
@@ -11781,6 +11781,19 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://api.vidmoat.com/api/mcp"
+    },
+    {
+      "name": "RunningCompass",
+      "slug": "runningcompass",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/runningcompass",
+      "github_url": "https://github.com/blogmojo/runningcompass-connectors",
+      "blurb": "Search public running events at https://www.runningcompass.com/ and retrieve race details.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 22,
+      "install": "remote https://mcp.runningcompass.com/mcp"
     }
   ]
 }
