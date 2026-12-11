@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 900,
+  "count": 906,
   "servers": [
     {
       "name": "Context7",
@@ -11716,6 +11716,71 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://mcp.unhidea.com/mcp"
+    },
+    {
+      "name": "G Maps Crawl MCP",
+      "slug": "g-maps-crawl-mcp",
+      "shelf": "browser",
+      "plugmcp_url": "https://plugmcp.ai/mcp/g-maps-crawl-mcp",
+      "github_url": "https://github.com/gmapscrawl/gmapscrawl-mcp",
+      "blurb": "Search public Google Maps business listings by keyword and location over Streamable HTTP using a G Maps Crawl workspace API key.",
+      "official": false,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": null
+    },
+    {
+      "name": "Ultra",
+      "slug": "com.ultramcp-ultra",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/com.ultramcp-ultra",
+      "github_url": "https://github.com/ultramcp/ultra-plugins",
+      "blurb": "Hosted remote MCP server for a team's Ultra workspace: search and update team knowledge, find and run shared skills, and create or find work cards.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://www.ultramcp.com/mcp"
+    },
+    {
+      "name": "LeadMagic",
+      "slug": "leadmagic",
+      "shelf": "developer-tools",
+      "plugmcp_url": "https://plugmcp.ai/mcp/leadmagic",
+      "github_url": "https://github.com/LeadMagic/leadmagic-openai",
+      "blurb": "Research B2B accounts, find and validate work emails, and enrich LeadMagic Tables through OAuth.",
+      "official": false,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://mcp.leadmagic.io/mcp"
+    },
+    {
+      "name": "SoldFetch",
+      "slug": "io.github.ricciflow-api-soldfetch",
+      "shelf": "developer-tools",
+      "plugmcp_url": "https://plugmcp.ai/mcp/io.github.ricciflow-api-soldfetch",
+      "github_url": "https://github.com/ecom-crawl/soldfetch-mcp",
+      "blurb": "Search public eBay sold and active listings, browse categories, and retrieve item details through a hosted MCP server that requires a SoldFetch API key.",
+      "official": false,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": null
+    },
+    {
+      "name": "Vidmoat",
+      "slug": "vidmoat",
+      "shelf": "design",
+      "plugmcp_url": "https://plugmcp.ai/mcp/vidmoat",
+      "github_url": "https://github.com/fredabila/vidmoat-recipes",
+      "blurb": "Hosted AI video editor with a remote MCP server: agents edit a real multi-track timeline with captions, colour, audio and AI shots, then render MP4.",
+      "official": false,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://api.vidmoat.com/api/mcp"
     }
   ]
 }
