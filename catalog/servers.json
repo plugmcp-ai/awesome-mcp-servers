@@ -2,7 +2,7 @@
   "updated": "2026-12-11",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 906,
+  "count": 907,
   "servers": [
     {
       "name": "Context7",
@@ -11742,6 +11742,19 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://www.ultramcp.com/mcp"
+    },
+    {
+      "name": "Lead Scorer",
+      "slug": "lead-scorer",
+      "shelf": "developer-tools",
+      "plugmcp_url": "https://plugmcp.ai/mcp/lead-scorer",
+      "github_url": "https://github.com/nymphar-ai/lead-scorer-plugin",
+      "blurb": "Connect an AI agent over OAuth to monitor markets, schedule approved LinkedIn content, qualify prospects, and track sales opportunities through close.",
+      "official": false,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://mcp.lead-scorer.com/mcp"
     },
     {
       "name": "LeadMagic",
