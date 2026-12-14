@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 906,
+  "count": 910,
   "servers": [
     {
       "name": "Context7",
@@ -11781,6 +11781,58 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://api.vidmoat.com/api/mcp"
+    },
+    {
+      "name": "OursMeme Perpetual DEX MCP",
+      "slug": "oursmeme-perpetual-dex-mcp",
+      "shelf": "developer-tools",
+      "plugmcp_url": "https://plugmcp.ai/mcp/oursmeme-perpetual-dex-mcp",
+      "github_url": "https://github.com/muranwirebaugh-cmyk/ours-mcp",
+      "blurb": "Hosted Streamable HTTP MCP server for perpetual futures on BNB Chain testnet.",
+      "official": false,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://devapi.ours.meme/api/mcp"
+    },
+    {
+      "name": "RunningCompass",
+      "slug": "runningcompass",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/runningcompass",
+      "github_url": "https://github.com/blogmojo/runningcompass-connectors",
+      "blurb": "Search public running events and retrieve race details.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 22,
+      "install": "remote https://mcp.runningcompass.com/mcp"
+    },
+    {
+      "name": "Lead Scorer",
+      "slug": "lead-scorer",
+      "shelf": "developer-tools",
+      "plugmcp_url": "https://plugmcp.ai/mcp/lead-scorer",
+      "github_url": "https://github.com/nymphar-ai/lead-scorer-plugin",
+      "blurb": "Connect an AI agent over OAuth to monitor markets, schedule approved LinkedIn content, qualify prospects, and track sales opportunities through close.",
+      "official": false,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://mcp.lead-scorer.com/mcp"
+    },
+    {
+      "name": "MARBLE.SUPPLY — Portuguese Stone",
+      "slug": "marble.supply-portuguese-stone",
+      "shelf": "design",
+      "plugmcp_url": "https://plugmcp.ai/mcp/marble.supply-portuguese-stone",
+      "github_url": "https://github.com/m123k-2/marble-supply-mcp",
+      "blurb": "Compare Portuguese marble and limestone, estimate quantities and prepare sample or quote requests.",
+      "official": false,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://mcp.marble.supply/mcp"
     }
   ]
 }
