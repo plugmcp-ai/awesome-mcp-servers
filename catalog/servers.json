@@ -2,7 +2,7 @@
   "updated": "2026-12-14",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 910,
+  "count": 911,
   "servers": [
     {
       "name": "Context7",
@@ -11833,6 +11833,19 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://mcp.marble.supply/mcp"
+    },
+    {
+      "name": "Keenable Web Search",
+      "slug": "ai.keenable-web-search",
+      "shelf": "browser",
+      "plugmcp_url": "https://plugmcp.ai/mcp/ai.keenable-web-search",
+      "github_url": "https://github.com/keenableai/keenable-mcp",
+      "blurb": "Hosted MCP server for web search and page fetch over Keenable's own index, returning ranked results and pages as clean markdown.",
+      "official": false,
+      "remote": true,
+      "stars": 10,
+      "quality": 0,
+      "install": "remote https://api.keenable.ai/mcp"
     }
   ]
 }
