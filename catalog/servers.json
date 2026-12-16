@@ -2,7 +2,7 @@
   "updated": "2026-12-14",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 910,
+  "count": 911,
   "servers": [
     {
       "name": "Context7",
@@ -11833,6 +11833,19 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://mcp.marble.supply/mcp"
+    },
+    {
+      "name": "Moltskin Browser",
+      "slug": "yushui2022-moltskin-browser",
+      "shelf": "browser",
+      "plugmcp_url": "https://plugmcp.ai/mcp/yushui2022-moltskin-browser",
+      "github_url": "https://github.com/yushui2022/Moltskin-Browser",
+      "blurb": "Run browser checks in separate local Chromium profiles through the Moltskin desktop service.",
+      "official": false,
+      "remote": false,
+      "stars": 78,
+      "quality": 0,
+      "install": "uvx --from moltskin moltskin-mcp"
     }
   ]
 }
