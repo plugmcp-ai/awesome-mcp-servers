@@ -9742,17 +9742,17 @@
       "install": "uvx screaming-frog-mcp==0.4.4"
     },
     {
-      "name": "ICloud MCP",
+      "name": "iCloud MCP",
       "slug": "io.github.mrgo2-icloud-mcp",
       "shelf": "official-core",
       "plugmcp_url": "https://plugmcp.ai/mcp/io.github.mrgo2-icloud-mcp",
       "github_url": "https://github.com/MrGo2/icloud-mcp",
-      "blurb": "icloud-mcp covers seven Apple services with two interchangeable backends, and as far as we know it is the only MCP server that does. In.",
+      "blurb": "Use 51 tools across seven Apple apps on macOS, or access iCloud Mail, Calendar and Contacts on Windows and Linux. Requires Node.js 24 or newer.",
       "official": true,
       "remote": false,
       "stars": 94,
       "quality": 44,
-      "install": "npx -y mcp-icloud@2.2.2"
+      "install": "npx -y mcp-icloud@3.0.0"
     },
     {
       "name": "Optuna",
