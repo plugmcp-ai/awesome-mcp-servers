@@ -147,6 +147,7 @@ Machine catalog: [catalog/servers.json](catalog/servers.json) · [catalog/skills
 | [Agent skills](https://plugmcp.ai/skills) | SKILL.md packs |
 | [Host](https://plugmcp.ai/host) | Run a server with keys and logs |
 | [Submit](https://plugmcp.ai/mcp/submit) | Add a server we missed |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. |
 
 ## Install a server
 
