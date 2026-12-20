@@ -9747,12 +9747,12 @@
       "shelf": "official-core",
       "plugmcp_url": "https://plugmcp.ai/mcp/io.github.mrgo2-icloud-mcp",
       "github_url": "https://github.com/MrGo2/icloud-mcp",
-      "blurb": "Use 65 tools by default or 36 in read-only mode across seven Apple apps on macOS, with iCloud Mail, Calendar and Contacts also available on Windows and Linux via Node.js 24 or newer.",
+      "blurb": "With Node.js 24 or newer, use 66 tools by default or 37 in read-only mode across seven Apple apps on macOS, or access iCloud Mail, Calendar and Contacts on Windows and Linux.",
       "official": true,
       "remote": false,
       "stars": 94,
       "quality": 44,
-      "install": "npx -y mcp-icloud@3.4.0"
+      "install": "npx -y mcp-icloud@3.5.0"
     },
     {
       "name": "Optuna",
