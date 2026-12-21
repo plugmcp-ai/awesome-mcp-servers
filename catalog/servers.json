@@ -2,7 +2,7 @@
   "updated": "2026-12-16",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 913,
+  "count": 914,
   "servers": [
     {
       "name": "Context7",
@@ -11872,6 +11872,19 @@
       "stars": 0,
       "quality": 0,
       "install": "uvx --from git+https://github.com/Pocketaigc/seedtopic-mcp.git@v0.2.0 seedtopic-mcp --demo"
+    },
+    {
+      "name": "Magic Hour",
+      "slug": "io.github.magichourhq-magic-hour",
+      "shelf": "design",
+      "plugmcp_url": "https://plugmcp.ai/mcp/io.github.magichourhq-magic-hour",
+      "github_url": "https://github.com/magichourhq/magic-hour-mcp",
+      "blurb": "Official remote Streamable HTTP MCP server for AI video, image, and audio generation and editing, including text-to-video, image-to-video, lip sync, and voice generation.",
+      "official": true,
+      "remote": true,
+      "stars": 10,
+      "quality": 0,
+      "install": null
     }
   ]
 }
