@@ -2,7 +2,7 @@
   "updated": "2026-12-16",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 915,
+  "count": 916,
   "servers": [
     {
       "name": "Context7",
@@ -11898,6 +11898,19 @@
       "stars": 28,
       "quality": 0,
       "install": "remote https://longevityworldcup.com/mcp"
+    },
+    {
+      "name": "DIYPets",
+      "slug": "smresponsibilities-diypets",
+      "shelf": "developer-tools",
+      "plugmcp_url": "https://plugmcp.ai/mcp/smresponsibilities-diypets",
+      "github_url": "https://github.com/smresponsibilities/diypets",
+      "blurb": "Local MCP server that creates, rigs and animates native desktop mascots from SVG, with pet reaction and herd-management tools.",
+      "official": false,
+      "remote": false,
+      "stars": 10,
+      "quality": 0,
+      "install": "diypets mcp"
     }
   ]
 }
