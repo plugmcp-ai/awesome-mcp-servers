@@ -11872,6 +11872,19 @@
       "stars": 0,
       "quality": 0,
       "install": "uvx --from git+https://github.com/Pocketaigc/seedtopic-mcp.git@v0.2.0 seedtopic-mcp --demo"
+    },
+    {
+      "name": "DIYPets",
+      "slug": "smresponsibilities-diypets",
+      "shelf": "developer-tools",
+      "plugmcp_url": "https://plugmcp.ai/mcp/smresponsibilities-diypets",
+      "github_url": "https://github.com/smresponsibilities/diypets",
+      "blurb": "Local MCP server that creates, rigs and animates native desktop mascots from SVG, with pet reaction and herd-management tools.",
+      "official": false,
+      "remote": false,
+      "stars": 10,
+      "quality": 0,
+      "install": "diypets mcp"
     }
   ]
 }
