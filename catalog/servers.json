@@ -2,7 +2,7 @@
   "updated": "2026-12-16",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 913,
+  "count": 916,
   "servers": [
     {
       "name": "Context7",
@@ -9747,12 +9747,12 @@
       "shelf": "official-core",
       "plugmcp_url": "https://plugmcp.ai/mcp/io.github.mrgo2-icloud-mcp",
       "github_url": "https://github.com/MrGo2/icloud-mcp",
-      "blurb": "Use 51 tools across seven Apple apps on macOS, or access iCloud Mail, Calendar and Contacts on Windows and Linux. Requires Node.js 24 or newer.",
+      "blurb": "With Node.js 24 or newer, use 66 tools by default or 37 in read-only mode across seven Apple apps on macOS, or access iCloud Mail, Calendar and Contacts on Windows and Linux.",
       "official": true,
       "remote": false,
       "stars": 94,
       "quality": 44,
-      "install": "npx -y mcp-icloud@3.0.0"
+      "install": "npx -y mcp-icloud@3.5.0"
     },
     {
       "name": "Optuna",
@@ -11872,6 +11872,32 @@
       "stars": 0,
       "quality": 0,
       "install": "uvx --from git+https://github.com/Pocketaigc/seedtopic-mcp.git@v0.2.0 seedtopic-mcp --demo"
+    },
+    {
+      "name": "Magic Hour",
+      "slug": "io.github.magichourhq-magic-hour",
+      "shelf": "design",
+      "plugmcp_url": "https://plugmcp.ai/mcp/io.github.magichourhq-magic-hour",
+      "github_url": "https://github.com/magichourhq/magic-hour-mcp",
+      "blurb": "Official remote Streamable HTTP MCP server for AI video, image, and audio generation and editing, including text-to-video, image-to-video, lip sync, and voice generation.",
+      "official": true,
+      "remote": true,
+      "stars": 10,
+      "quality": 0,
+      "install": null
+    },
+    {
+      "name": "Longevity World Cup",
+      "slug": "longevity-world-cup",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/longevity-world-cup",
+      "github_url": "https://github.com/nopara73/LongevityWorldCup",
+      "blurb": "Check live Longevity World Cup standings, compare athletes and flag teams, and look up past season results.",
+      "official": true,
+      "remote": true,
+      "stars": 28,
+      "quality": 0,
+      "install": "remote https://longevityworldcup.com/mcp"
     },
     {
       "name": "DIYPets",
