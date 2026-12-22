@@ -11911,6 +11911,19 @@
       "stars": 10,
       "quality": 0,
       "install": "diypets mcp"
+    },
+    {
+      "name": "XRechnung Pro",
+      "slug": "de.xrechnung-pro-e-rechnung",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/de.xrechnung-pro-e-rechnung",
+      "github_url": "https://github.com/xrechnung-pro/xrechnung-mcp",
+      "blurb": "Create, validate and check German e-invoices (XRechnung and ZUGFeRD / Factur-X) with the official KoSIT validator.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://xrechnung-pro.de/mcp"
     }
   ]
 }
