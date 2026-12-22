@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 916,
+  "count": 917,
   "servers": [
     {
       "name": "Context7",
@@ -11911,6 +11911,19 @@
       "stars": 10,
       "quality": 0,
       "install": "diypets mcp"
+    },
+    {
+      "name": "MartLLM",
+      "slug": "com.martllm-mcp",
+      "shelf": "design",
+      "plugmcp_url": "https://plugmcp.ai/mcp/com.martllm-mcp",
+      "github_url": "https://github.com/AL-Global-Org/martllm",
+      "blurb": "Hosted video, image, music and speech generation over 600+ models with a price quoted before each call; a keyless read-only path covers model and price lookups.",
+      "official": true,
+      "remote": true,
+      "stars": 1,
+      "quality": 0,
+      "install": "remote https://api.martllm.com/mcp/connect"
     }
   ]
 }
