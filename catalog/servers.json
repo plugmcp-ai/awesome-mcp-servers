@@ -2,7 +2,7 @@
   "updated": "2026-12-16",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 916,
+  "count": 917,
   "servers": [
     {
       "name": "Context7",
@@ -11911,6 +11911,19 @@
       "stars": 10,
       "quality": 0,
       "install": "diypets mcp"
+    },
+    {
+      "name": "CorpusIQ",
+      "slug": "io.corpusiq-multi-source-mcp",
+      "shelf": "databases",
+      "plugmcp_url": "https://plugmcp.ai/mcp/io.corpusiq-multi-source-mcp",
+      "github_url": "https://github.com/CorpusIQ/mcp-manifest",
+      "blurb": "Remote MCP server that connects AI agents to 40+ business systems such as QuickBooks, Stripe, GA4, Shopify and HubSpot for source-cited revenue, order and customer answers.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://mcp2.corpusiq.io/mcp"
     }
   ]
 }
