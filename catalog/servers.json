@@ -2,7 +2,7 @@
   "updated": "2026-12-16",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 916,
+  "count": 917,
   "servers": [
     {
       "name": "Context7",
@@ -11911,6 +11911,21 @@
       "stars": 10,
       "quality": 0,
       "install": "diypets mcp"
+    },
+    {
+      "name": "Mooncatcher Wire",
+      "slug": "com.mooncatcherwire-wire",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/com.mooncatcherwire-wire",
+      "github_url": "https://github.com/TEA-Core/mooncatcherwire-mcp",
+      "blurb": "Free, keyless remote MCP server for crypto news ranked by AI market-impact score, with search, topics, AI digest and Bitcoin signals.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 20,
+      "install": "remote https://mooncatcherwire.com/mcp"
     }
   ]
 }
+
+
