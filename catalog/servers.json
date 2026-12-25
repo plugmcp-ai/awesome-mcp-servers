@@ -2,7 +2,7 @@
   "updated": "2026-12-16",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 916,
+  "count": 917,
   "servers": [
     {
       "name": "Context7",
@@ -11911,6 +11911,19 @@
       "stars": 10,
       "quality": 0,
       "install": "diypets mcp"
+    },
+    {
+      "name": "Routara LLM Gateway",
+      "slug": "io.github.36412749-collab-routara-mcp",
+      "shelf": "developer-tools",
+      "plugmcp_url": "https://plugmcp.ai/mcp/io.github.36412749-collab-routara-mcp",
+      "github_url": "https://github.com/36412749-collab/routara-mcp",
+      "blurb": "List models, send chat requests and run image or video jobs over the Routara API from a local MCP client.",
+      "official": false,
+      "remote": false,
+      "stars": 1,
+      "quality": 0,
+      "install": "npx -y routara-mcp"
     }
   ]
 }
