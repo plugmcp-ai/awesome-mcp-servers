@@ -11911,6 +11911,19 @@
       "stars": 10,
       "quality": 0,
       "install": "diypets mcp"
+    },
+    {
+      "name": "GSC PAP",
+      "slug": "gsc-pap",
+      "shelf": "developer-tools",
+      "plugmcp_url": "https://plugmcp.ai/mcp/gsc-pap",
+      "github_url": "https://github.com/aliarifsoydas/gsc-pap-claude-plugin",
+      "blurb": "Hosted MCP server for reading your own Google Search Console, GA4 and Bing Webmaster Tools data after a Google sign-in.",
+      "official": false,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": null
     }
   ]
 }
