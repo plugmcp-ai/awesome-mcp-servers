@@ -2,7 +2,7 @@
   "updated": "2026-12-16",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 916,
+  "count": 917,
   "servers": [
     {
       "name": "Context7",
@@ -11911,6 +11911,19 @@
       "stars": 10,
       "quality": 0,
       "install": "diypets mcp"
+    },
+    {
+      "name": "OpeningsFirst",
+      "slug": "com.openingsfirst-jobs",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/com.openingsfirst-jobs",
+      "github_url": "https://github.com/arpitpatel25/openingsfirst-mcp",
+      "blurb": "Lists open jobs from employers' own career pages, mainly in the US and India, with the posting date and apply link.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://openingsfirst.com/mcp"
     }
   ]
 }
