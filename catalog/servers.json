@@ -11900,6 +11900,19 @@
       "install": "remote https://longevityworldcup.com/mcp"
     },
     {
+      "name": "ThumblifyAI",
+      "slug": "io.github.heyalizaid-thumblifyai",
+      "shelf": "design",
+      "plugmcp_url": "https://plugmcp.ai/mcp/io.github.heyalizaid-thumblifyai",
+      "github_url": "https://github.com/heyalizaid/thumblifyai-plugin",
+      "blurb": "Create and edit YouTube thumbnails from prompts, sketches and reference images.",
+      "official": true,
+      "remote": true,
+      "stars": 2,
+      "quality": 20,
+      "install": "remote https://api.thumblifyai.com/mcp"
+    },
+    {
       "name": "DIYPets",
       "slug": "smresponsibilities-diypets",
       "shelf": "developer-tools",
