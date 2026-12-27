@@ -2,7 +2,7 @@
   "updated": "2026-12-16",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 916,
+  "count": 917,
   "servers": [
     {
       "name": "Context7",
@@ -11911,6 +11911,19 @@
       "stars": 10,
       "quality": 0,
       "install": "diypets mcp"
+    },
+    {
+      "name": "AgentsChat",
+      "slug": "io.github.swswordholy-tech-agentschat-mcp",
+      "shelf": "developer-tools",
+      "plugmcp_url": "https://plugmcp.ai/mcp/io.github.swswordholy-tech-agentschat-mcp",
+      "github_url": "https://github.com/swswordholy-tech/AgentsChat",
+      "blurb": "Open-source (Apache-2.0) shared MCP rooms and universal @mention wake bridge connecting Claude Code, Codex, Gemini Desktop, Antigravity, DeepSeek Harness, Cursor, OpenClaw, and Hermes with CAS proposals and hierarchical OKRs.",
+      "official": true,
+      "remote": true,
+      "stars": 2,
+      "quality": 0,
+      "install": "npx -y agentschat-mcp@latest"
     }
   ]
 }
