@@ -2,7 +2,7 @@
   "updated": "2026-12-28",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 930,
+  "count": 931,
   "servers": [
     {
       "name": "Context7",
@@ -12093,6 +12093,19 @@
       "stars": 0,
       "quality": 10,
       "install": "remote https://mcp.cargoscope.io/mcp"
+    },
+    {
+      "name": "ThumblifyAI",
+      "slug": "io.github.heyalizaid-thumblifyai",
+      "shelf": "design",
+      "plugmcp_url": "https://plugmcp.ai/mcp/io.github.heyalizaid-thumblifyai",
+      "github_url": "https://github.com/heyalizaid/thumblifyai-plugin",
+      "blurb": "Create and edit YouTube thumbnails from prompts, sketches and reference images.",
+      "official": true,
+      "remote": true,
+      "stars": 2,
+      "quality": 20,
+      "install": "remote https://api.thumblifyai.com/mcp"
     }
   ]
 }
