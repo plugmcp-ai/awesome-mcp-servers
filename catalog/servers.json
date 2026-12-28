@@ -2,7 +2,7 @@
   "updated": "2026-12-28",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 921,
+  "count": 922,
   "servers": [
     {
       "name": "Context7",
@@ -11976,6 +11976,19 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://mcp.sofia-post.com"
+    },
+    {
+      "name": "SpriteAI.io",
+      "slug": "io.spriteai-spriteai",
+      "shelf": "developer-tools",
+      "plugmcp_url": "https://plugmcp.ai/mcp/io.spriteai-spriteai",
+      "github_url": "https://github.com/spriteai-org/spriteai-mcp",
+      "blurb": "Quote and generate sprite sheets, tilesets and frame-synced WAV effects from a coding agent.",
+      "official": false,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://spriteai.io/api/mcp"
     }
   ]
 }
