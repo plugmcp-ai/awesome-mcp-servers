@@ -1,11 +1,15 @@
 ﻿name: Welcome merged PR
 
+# Runs on push to main so the token can comment on pull requests merged from forks.
 on:
-  pull_request:
-    types: [closed]
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      pr:
+        description: Merged pull request number to preview (no comment is posted)
+        required: true
+        type: number
 
 permissions:
   pull-requests: write
@@ -14,63 +18,113 @@ permissions:
 
 jobs:
   welcome:
-    if: github.event_name == 'pull_request' && github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     steps:
       - name: Thank the contributor
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
+          retries: 3
           script: |
             const marker = '<!-- plugmcp-welcome -->';
             const { owner, repo } = context.repo;
-            const pr = context.payload.pull_request;
-            const { data: comments } = await github.rest.issues.listComments({
-              owner,
-              repo,
-              issue_number: pr.number,
-              per_page: 100,
-            });
-            if (comments.some((c) => c.body && c.body.includes(marker))) return;
-            const bodyText = (pr.body || '') + '\n' + (pr.title || '');
-            const slugMatch = bodyText.match(/plugmcp\.ai\/mcp\/([a-z0-9][a-z0-9._-]*)/i)
-              || bodyText.match(/["']slug["']\s*:\s*["']([a-z0-9][a-z0-9._-]*)["']/i)
-              || bodyText.match(/mcp\/([a-z0-9][a-z0-9._-]*)/i);
-            const slug = slugMatch ? slugMatch[1] : null;
-            const listing = slug ? ('https://plugmcp.ai/mcp/' + slug) : 'https://plugmcp.ai/mcp';
-            const claim = slug ? ('https://plugmcp.ai/mcp/' + slug + '/claim') : 'https://plugmcp.ai/mcp/submit';
-            const badge = slug
-              ? ('[![Listed on PlugMCP](https://plugmcp.ai/api/badge/' + slug + '.svg)](https://plugmcp.ai/mcp/' + slug + ')')
-              : null;
-            const lines = [
-              marker,
-              'Thanks for contributing to the PlugMCP shelf.',
-              '',
-              'Three quick next steps:',
-              '1. **Claim your listing** so you can edit it and unlock the owner score: ' + claim,
-            ];
-            if (badge) {
-              lines.push('2. **Optional README badge** (paste near your other shields):');
-              lines.push('');
-              lines.push('```md');
-              lines.push(badge);
-              lines.push('```');
-            } else {
-              lines.push('2. **Optional README badge:** https://plugmcp.ai/docs/badge');
-            }
-            lines.push('3. **Star this repo** so others find curated installs: https://github.com/' + owner + '/' + repo);
-            lines.push('');
-            lines.push('- Live page: ' + listing);
-            lines.push('- Curated markdown shelves refresh daily from PlugMCP; your catalog entry stays as long as the listing exists.');
-            lines.push('- Nominate more servers in Discussions or submit at https://plugmcp.ai/mcp/submit');
-            await github.rest.issues.createComment({
-              owner,
-              repo,
-              issue_number: pr.number,
-              body: lines.join('\n'),
-            });
+            const preview = context.eventName === 'workflow_dispatch';
+            const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-  welcome-noop:
-    if: github.event_name != 'pull_request'
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo ok
+            async function mergedPulls() {
+              if (preview) {
+                const { data } = await github.rest.pulls.get({ owner, repo, pull_number: Number(context.payload.inputs.pr) });
+                return data.merged_at ? [data] : [];
+              }
+              const found = new Map();
+              for (const commit of context.payload.commits || []) {
+                for (let attempt = 0; attempt < 5; attempt++) {
+                  const { data } = await github.rest.repos.listPullRequestsAssociatedWithCommit({ owner, repo, commit_sha: commit.id });
+                  const pr = data.find((p) => p.merged_at && p.merge_commit_sha === commit.id && p.base.ref === 'main');
+                  if (pr) {
+                    found.set(pr.number, pr);
+                    break;
+                  }
+                  // GitHub can take a few seconds to mark the pull request merged.
+                  if (!data.some((p) => p.state === 'open' && p.base.ref === 'main')) break;
+                  await sleep(5000);
+                }
+              }
+              return [...found.values()];
+            }
+
+            async function catalogSlugs(sha) {
+              const { data } = await github.rest.repos.getContent({
+                owner,
+                repo,
+                path: 'catalog/servers.json',
+                ref: sha,
+                mediaType: { format: 'raw' },
+              });
+              const parsed = typeof data === 'string' ? JSON.parse(data) : data;
+              return (parsed.servers || []).map((s) => s.slug).filter(Boolean);
+            }
+
+            async function addedSlug(sha) {
+              try {
+                const { data: commit } = await github.rest.git.getCommit({ owner, repo, commit_sha: sha });
+                const before = new Set(await catalogSlugs(commit.parents[0].sha));
+                const added = (await catalogSlugs(sha)).filter((s) => !before.has(s));
+                return added.length === 1 ? added[0] : null;
+              } catch (err) {
+                core.info('Could not read the catalog diff: ' + err.message);
+                return null;
+              }
+            }
+
+            const pulls = await mergedPulls();
+            if (!pulls.length) core.info('No merged pull request in this push.');
+
+            for (const pr of pulls) {
+              const comments = await github.paginate(github.rest.issues.listComments, {
+                owner,
+                repo,
+                issue_number: pr.number,
+                per_page: 100,
+              });
+              if (!preview && comments.some((c) => c.body && c.body.includes(marker))) continue;
+              const bodyText = (pr.body || '') + '\n' + (pr.title || '');
+              const slugMatch = bodyText.match(/plugmcp\.ai\/mcp\/([a-z0-9][a-z0-9._-]*[a-z0-9])/i)
+                || bodyText.match(/["']slug["']\s*:\s*["']([a-z0-9][a-z0-9._-]*)["']/i);
+              const slug = (await addedSlug(pr.merge_commit_sha)) || (slugMatch ? slugMatch[1] : null);
+              const listing = slug ? ('https://plugmcp.ai/mcp/' + slug) : 'https://plugmcp.ai/mcp';
+              const claim = slug ? ('https://plugmcp.ai/mcp/' + slug + '/claim') : 'https://plugmcp.ai/mcp/submit';
+              const badge = slug
+                ? ('[![Listed on PlugMCP](https://plugmcp.ai/api/badge/' + slug + '.svg)](https://plugmcp.ai/mcp/' + slug + ')')
+                : null;
+              const lines = [
+                marker,
+                'Thanks for contributing to the PlugMCP shelf.',
+                '',
+                'Three quick next steps:',
+                '1. **Claim your listing** so you can edit it and unlock the owner score: ' + claim,
+              ];
+              if (badge) {
+                lines.push('2. **Optional README badge** (paste near your other shields):');
+                lines.push('');
+                lines.push('```md');
+                lines.push(badge);
+                lines.push('```');
+              } else {
+                lines.push('2. **Optional README badge:** https://plugmcp.ai/docs/badge');
+              }
+              lines.push('3. **Star this repo** so others find curated installs: https://github.com/' + owner + '/' + repo);
+              lines.push('');
+              lines.push('- Live page: ' + listing);
+              lines.push('- Curated markdown shelves refresh daily from PlugMCP; your catalog entry stays as long as the listing exists.');
+              lines.push('- Nominate more servers in Discussions or submit at https://plugmcp.ai/mcp/submit');
+              if (preview) {
+                core.info(lines.join('\n'));
+                continue;
+              }
+              await github.rest.issues.createComment({
+                owner,
+                repo,
+                issue_number: pr.number,
+                body: lines.join('\n'),
+              });
+            }

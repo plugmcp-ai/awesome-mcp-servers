@@ -229,7 +229,10 @@ for (const entry of added) {
       labels.add("missing-plugmcp");
     } else {
       const html = await probe.text();
-      if (/Not listed|does not list adult|gambling|alcohol/i.test(html)) {
+      if (/<title>Page not found/i.test(html)) {
+        problems.push(`${name}: ${SITE}/mcp/${slug} is not a live listing — submit on PlugMCP first.`);
+        labels.add("missing-plugmcp");
+      } else if (/Not listed|does not list adult|gambling|alcohol/i.test(html)) {
         problems.push(`${name}: PlugMCP marks this listing as restricted.`);
         labels.add("restricted");
       } else {
