@@ -2,7 +2,7 @@
   "updated": "2026-12-28",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 925,
+  "count": 926,
   "servers": [
     {
       "name": "Context7",
@@ -12028,6 +12028,19 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://mcp.tenderline.uk/mcp"
+    },
+    {
+      "name": "whichprogram",
+      "slug": "whichprogram",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/whichprogram",
+      "github_url": "https://github.com/blogmojo/whichprogram-connectors",
+      "blurb": "Find affiliate programs by country or network and compare commissions and cookie windows.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://www.whichprogram.com/mcp"
     }
   ]
 }
