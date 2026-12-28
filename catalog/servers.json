@@ -2,7 +2,7 @@
   "updated": "2026-12-28",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 933,
+  "count": 934,
   "servers": [
     {
       "name": "Context7",
@@ -11768,6 +11768,17 @@
       "stars": 0,
       "quality": 0,
       "install": null
+    },
+    {
+      "name": "APIMaster",
+      "slug": "io.github.apimaster-ai-apimaster-mcp",
+      "shelf": "design",
+      "plugmcp_url": "https://plugmcp.ai/mcp/io.github.apimaster-ai-apimaster-mcp",
+      "github_url": "https://github.com/apimaster-ai/apimaster-mcp",
+      "blurb": "Generate images and video clips, list available models, and check jobs by task ID over a hosted OAuth connection.",
+      "official": true,
+      "remote": true,
+      "install": "remote https://apimaster.ai/mcp"
     },
     {
       "name": "Vidmoat",
