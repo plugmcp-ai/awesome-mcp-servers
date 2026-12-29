@@ -2,7 +2,7 @@
   "updated": "2026-12-28",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 933,
+  "count": 934,
   "servers": [
     {
       "name": "Context7",
@@ -12132,6 +12132,19 @@
       "stars": 2,
       "quality": 0,
       "install": "npx -y agentschat-mcp@latest"
+    },
+    {
+      "name": "Octobooks",
+      "slug": "ai.octobooks-octobooks",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/ai.octobooks-octobooks",
+      "github_url": "https://github.com/Octobooks-AI/Octobooks-AI",
+      "blurb": "Hosted double-entry accounting for UK, German and Austrian companies: read the books, propose and post journal entries and upload receipts under OAuth scopes.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://mcp.octobooks.ai/octobooks/mcp"
     }
   ]
 }
