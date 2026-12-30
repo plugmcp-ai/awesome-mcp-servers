@@ -12132,6 +12132,19 @@
       "stars": 2,
       "quality": 0,
       "install": "npx -y agentschat-mcp@latest"
+    },
+    {
+      "name": "FieldGrid MCP",
+      "slug": "fieldgrid-mcp",
+      "shelf": "browser",
+      "plugmcp_url": "https://plugmcp.ai/mcp/fieldgrid-mcp",
+      "github_url": "https://github.com/fieldgridapi/fieldgrid-mcp",
+      "blurb": "Key-free remote MCP server (18 read-only public web data tools: App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky).",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": null
     }
   ]
 }
