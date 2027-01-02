@@ -2,7 +2,7 @@
   "updated": "2027-01-02",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 938,
+  "count": 939,
   "servers": [
     {
       "name": "Context7",
@@ -12197,6 +12197,19 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://fg-api.viewcourier.com/mcp"
+    },
+    {
+      "name": "Eventtia",
+      "slug": "com.eventtia-connect",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/com.eventtia-connect",
+      "github_url": "https://github.com/Eventtia/connect-mcp-server",
+      "blurb": "Official hosted Eventtia MCP server to manage events, attendees, registrations, agendas, check-ins and payments from any AI assistant (Streamable HTTP, OAuth 2.1).",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://connect-mcp.eventtia.com/mcp"
     }
   ]
 }
