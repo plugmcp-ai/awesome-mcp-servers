@@ -2,7 +2,7 @@
   "updated": "2027-01-02",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 934,
+  "count": 935,
   "servers": [
     {
       "name": "Context7",
@@ -12145,6 +12145,19 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://apimaster.ai/mcp"
+    },
+    {
+      "name": "Grades.com Reviews MCP",
+      "slug": "grades.com-reviews-mcp",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/grades.com-reviews-mcp",
+      "github_url": "https://github.com/smart-sites/grades-reviews-mcp",
+      "blurb": "Official hosted MCP server from Grades.com: read and search a business's reviews across review sites and locations, draft and post replies, send review requests, and see what AI assistants say about the business. OAuth sign-in.",
+      "official": true,
+      "remote": true,
+      "stars": 0,
+      "quality": 0,
+      "install": "remote https://mcp.grades.com/mcp"
     }
   ]
 }
