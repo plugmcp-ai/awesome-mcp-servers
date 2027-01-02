@@ -2,7 +2,7 @@
   "updated": "2027-01-02",
   "source": "https://github.com/plugmcp-ai/awesome-mcp-servers",
   "directory": "https://plugmcp.ai/mcp",
-  "count": 936,
+  "count": 937,
   "servers": [
     {
       "name": "Context7",
@@ -12171,6 +12171,19 @@
       "stars": 0,
       "quality": 0,
       "install": "remote https://mcp.octobooks.ai/octobooks/mcp"
+    },
+    {
+      "name": "AI K Stock Data (aikstockdata)",
+      "slug": "ai-k-stock-data-aikstockdata",
+      "shelf": "official-core",
+      "plugmcp_url": "https://plugmcp.ai/mcp/ai-k-stock-data-aikstockdata",
+      "github_url": "https://github.com/na77tech-creator/aikstockdata",
+      "blurb": "Free, keyless remote MCP server for Korean equities: T+1 confirmed KOSPI/KOSDAQ/KONEX closing prices, DART disclosure receipt times, earnings, rankings and market summaries in 12 read-only tools.",
+      "official": true,
+      "remote": true,
+      "stars": 7,
+      "quality": 0,
+      "install": "remote https://mcp.aikstockdata.com/mcp"
     }
   ]
 }
