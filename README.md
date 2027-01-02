@@ -136,6 +136,7 @@ Machine catalog: [catalog/servers.json](catalog/servers.json) · [catalog/skills
 - [Cc Pane](https://plugmcp.ai/mcp/wuxiran-cc-pane) · [repo](https://github.com/wuxiran/cc-pane) — CC-Panes The desktop command center for parallel AI coding. Run Claude Code, Codex, Gemini and other CLI agents side by side, orchestrate. · Cursor, Claude
 - [Floci Ui](https://plugmcp.ai/mcp/floci-io-floci-ui) · [repo](https://github.com/floci-io/floci-ui) — Any Cloud. Locally. Web console and MCP server for the Floci emulators: browse and manage AWS, Azure, GCP and OCI resources on your. · Cursor, Claude
 - [Suno2api Go](https://plugmcp.ai/mcp/flymuxdotdev-suno2api-go) · [repo](https://github.com/flymuxdotdev/suno2api-go) — Self-hosted multi-account Suno AI API gateway & MCP server in Go & React — session refresh, proxy pool, failover, S3 storage, voice. · Cursor, Claude
+- [Forbidden Peach](https://forbiddenpeach.adamland.net/mcp) - Free AI story videos.
 
 ## Browse on PlugMCP
 
