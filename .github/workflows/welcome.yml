@@ -37,15 +37,17 @@ jobs:
               }
               const found = new Map();
               for (const commit of context.payload.commits || []) {
-                for (let attempt = 0; attempt < 5; attempt++) {
+                const looksMerged = /#\d+/.test(commit.message || '');
+                for (let attempt = 0; attempt < 6; attempt++) {
                   const { data } = await github.rest.repos.listPullRequestsAssociatedWithCommit({ owner, repo, commit_sha: commit.id });
                   const pr = data.find((p) => p.merged_at && p.merge_commit_sha === commit.id && p.base.ref === 'main');
                   if (pr) {
                     found.set(pr.number, pr);
                     break;
                   }
-                  // GitHub can take a few seconds to mark the pull request merged.
-                  if (!data.some((p) => p.state === 'open' && p.base.ref === 'main')) break;
+                  // GitHub can take a few seconds to link the commit and mark the pull request merged.
+                  const pending = data.some((p) => p.state === 'open' && p.base.ref === 'main') || (!data.length && looksMerged);
+                  if (!pending) break;
                   await sleep(5000);
                 }
               }
